@@ -55,8 +55,8 @@ export function Header() {
     setIsOpen(false);
   };
 
-  // El blog está oculto por ahora: para volver a mostrarlo en el menú, pasar true
-  const navItems = buildNavLinks(locale, t, false);
+  // Incluye Proyectos al final (la página muestra un aviso mientras no haya ninguno publicado)
+  const navItems = buildNavLinks(locale, t, true);
   // En la home la cabecera va transparente sobre el hero oscuro (pantalla completa)
   const isHome = cleanPathname === '/';
 

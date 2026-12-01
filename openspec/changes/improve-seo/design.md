@@ -7,7 +7,7 @@ See `proposal.md` - Why. Key constraints from the existing codebase (per `AGENTS
 - `public/sitemap.xml` is committed and is currently a genuinely empty `<sitemapindex>` in production - confirmed live via `curl https://www.adimenai.com/sitemap.xml`.
 - A full duplicate, non-locale-prefixed route tree exists at the app root (`app/page.tsx`, `app/blog/*`, `app/contactar/*`, `app/contacto/*`, `app/hosteleria/*`, `app/privacidad/*`, `app/terminos/*`), byte-for-byte near-identical to `app/[locale]/*`. `proxy.ts`'s matcher (`'/((?!api|admin|seleccionar-cookies|_next|_vercel|.*\\..*).*)'`) covers all of these paths, so middleware rewrites them to `/[locale]/...` before Next's router picks a page - the root-level copies are normally unreachable, but they still get built, still get maintained by hand (as today's cookie-consent-email fix demonstrated - it had to be applied in both `app/privacidad/page.tsx` and `app/[locale]/privacidad/page.tsx`), and would silently start serving un-localized, metadata-less content if the middleware matcher or config ever changed.
 - `/contacto` (added 2026-05-20) and `/contactar` (added 2026-06-05) are two separate, near-identical contact pages. `/contacto` is linked from `Header.tsx` (desktop + mobile nav CTA, present on every page); `/contactar` is linked from `Footer.tsx` and `FaqSection.tsx`.
-- Sanity's `post` schema already has `title`, `excerpt`, `mainImage.alt`, `publishedAt` - enough for blog metadata without a schema change.
+- Blog posts are Markdown files whose frontmatter already has `title`, `excerpt`, `metaDescription`, `image`, `publishedAt` - enough for blog metadata.
 
 ## Goals / Non-Goals
 
@@ -19,7 +19,7 @@ See `proposal.md` - Why. Key constraints from the existing codebase (per `AGENTS
 
 **Non-Goals:**
 - No visual/design changes to any page beyond the hero background delivery mechanism.
-- No Sanity schema changes (existing `post` fields are sufficient).
+- No frontmatter changes (existing post fields are sufficient).
 - No changes to analytics/GA wiring.
 - No new i18n locales.
 
@@ -38,7 +38,7 @@ Keeps translation in the same place as all other UI copy (per `AGENTS.md`'s i18n
 Eliminates the apex-vs-www mismatch at its root instead of fixing each file independently.
 
 **5. Fix `next-sitemap` by driving it off `app/[locale]` route discovery instead of relying on default auto-discovery.**
-Investigate why the current run emits an empty index (likely App Router + `[locale]` dynamic segment isn't resolving via next-sitemap's default file-based discovery). If default discovery can't be made to work reliably, use `next-sitemap`'s `additionalPaths` in `next-sitemap.config.js` to explicitly enumerate `routing.locales × known static routes` plus Sanity-fetched blog slugs, guaranteeing correctness regardless of internal discovery behavior. This is the same list needed for JSON-LD breadcrumbs and is worth extracting into one shared route manifest.
+Investigate why the current run emits an empty index (likely App Router + `[locale]` dynamic segment isn't resolving via next-sitemap's default file-based discovery). If default discovery can't be made to work reliably, use `next-sitemap`'s `additionalPaths` in `next-sitemap.config.js` to explicitly enumerate `routing.locales × known static routes` plus the blog slugs found in `blogs/`, guaranteeing correctness regardless of internal discovery behavior. This is the same list needed for JSON-LD breadcrumbs and is worth extracting into one shared route manifest.
 
 **6. JSON-LD is rendered via a small `<JsonLd data={...} />` server component** (a `<script type="application/ld+json">` with `JSON.stringify`), composed per-page: `Organization` in the root layout (renders once, everywhere), `BreadcrumbList`/`Article`/`FAQPage` added by the specific pages that need them.
 

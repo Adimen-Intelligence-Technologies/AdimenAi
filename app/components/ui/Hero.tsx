@@ -9,6 +9,7 @@ import { toLocalePath } from "@/lib/locale-path";
 
 export function Hero() {
   const t = useTranslations("hero");
+  const tContact = useTranslations("contact");
   const locale = useLocale();
   return (
     <section className="relative flex items-center justify-center border-b border-zinc-200">
@@ -33,7 +34,7 @@ export function Hero() {
               className="flex flex-col sm:flex-row gap-4 mt-8 animate-hero-fade"
               style={{ animationDelay: "0.5s" }}
             >
-              <Button href="tel:+34641195184" color="purple">
+              <Button href={tContact("phoneHref")} color="purple">
                 {t("ctaPrimary")}
               </Button>
               <Button href={toLocalePath(locale, "/#servicios")} color="white">

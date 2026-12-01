@@ -8,7 +8,7 @@
     "herrikonektAppsDesc": "Kudeatu zuen negozioa edozein lekutatik",
     "herrikonektAppsAndroid": "Android App",
     "herrikonektAppsIos": "iOS App",
-    "blog": "Bloga",
+    "projects": "Proiektuak",
     "contact": "kontaktua",
     "menu": "Menua",
     "openMenu": "Ireki menua",
@@ -193,7 +193,7 @@
     "email": "Emaila",
     "emailPlaceholder": "jane@enpresa.com",
     "phone": "Telefonoa",
-    "phonePlaceholder": "+34 641 195184",
+    "phonePlaceholder": "{phone}",
     "subject": "Gaia",
     "subjectPlaceholder": "Hautatu gai bat...",
     "subjectOtherGroup": "Beste bat",
@@ -233,16 +233,17 @@
     "title": "Ostalaritza",
     "subtitle": "Salmenta puntuak (TPV), agindu elektronikoko gailuak, autozerbitzu kioskoak, balantza elektronikoak, sukalde robotak, pantaila elektronikoak, kudeaketa softwarea... Ezagutu gure produktu guztiak."
   },
-  "blogPage": {
-    "eyebrow": "Bloga",
-    "title": "IA eta automatizazio bloga",
-    "description": "Ezagutu negozioa agente adimendun eta automatizazioarekin bultzatu nahi duten liderrentzako edukia."
+  "projectsPage": {
+    "eyebrow": "Proiektuak",
+    "title": "Gure proiektuak",
+    "description": "Zuena bezalako enpresentzat egin ditugun lanetako batzuk: IA bidezko automatizazioa, webguneak, TPVak, aplikazioak eta gehiago.",
+    "empty": "Oraindik ez dago argitaratutako proiekturik. Itzuli laster."
   },
-  "blogPost": {
-    "back": "Itzuli blogera",
-    "readingTime": "{minutes} min irakurtzeko",
-    "related": "Lotutako artikuluak",
-    "allPosts": "Ikusi artikulu guztiak",
+  "projectPage": {
+    "breadcrumb": "Proiektuak",
+    "back": "Itzuli proiektuetara",
+    "related": "Beste proiektu batzuk",
+    "allProjects": "Ikusi proiektu guztiak",
     "contactBadge": "Zuen enpresarako egokia da?",
     "contactTitle": "Hitz egin dezagun zuen kasuaz",
     "contactDescription": "Kontaiguzu zer hobetu nahi duzun eta 24 ordu baino lehen erantzungo dizugu."
@@ -254,7 +255,7 @@
       "title": "Bisitak bezero bihurtzen dituzten",
       "titleHighlight": "webguneak",
       "description": "Web orri azkarrak, erakargarriak eta Googlen agertzeko prestatuak diseinatzen ditugu. Zuen egiten duzuen bilatzen duenak aurki zaitzan… eta dei zaitzan.",
-      "ctaCall": "Deitu: 641 195184",
+      "ctaCall": "Deitu: {phone}",
       "ctaQuote": "Eskatu doako aurrekontua",
       "trust": [
         "Aurrekontu itxia, ezustekorik gabe",
@@ -386,8 +387,6 @@
       "description": "Guztiek dakarte neurrira egindako diseinua, SEOa, mugikorreko bertsioa eta harreman zuzena. Behar duzunaren araberako aurrekontu itxia ematen dizugu.",
       "recommended": "Gomendatua",
       "cta": "Eskatu aurrekontua",
-      "priceNote": "Prezioen ideia bat egin nahi duzue?",
-      "priceGuide": "Irakurri gure gida: zenbat balio du webgune batek 2026an",
       "items": [
         {
           "name": "Webgune korporatiboa",
@@ -427,11 +426,7 @@
     "cta": {
       "title": "Zuen webgune berriaz hitz egingo dugu?",
       "description": "Kontaiguzu dei batean zer behar duzun eta nola egingo genukeen eta zenbat kostako litzatekeen esango dizugu. Konpromisorik gabe.",
-      "button": "Deitu 641 195184 zenbakira"
-    },
-    "related": {
-      "badge": "Bloga",
-      "title": "Erabaki aurretik, begiratu hau"
+      "button": "Deitu {phone} zenbakira"
     },
     "faq": {
       "badge": "Ohiko galderak",
@@ -442,7 +437,7 @@
       "items": [
         {
           "question": "Zenbat balio du web orri batek?",
-          "answer": "Webgune motaren eta barne hartzen duenaren araberakoa da. Lehen dei baten ondoren aurrekontu itxia ematen dizugu, ezkutuko kosturik gabe. Erreferentzia bat nahi baduzu, gure blogean 2026ko merkatuko prezioen gida bat duzue."
+          "answer": "Webgune motaren eta barne hartzen duenaren araberakoa da. Lehen dei baten ondoren aurrekontu itxia ematen dizugu, ezkutuko kosturik gabe."
         },
         {
           "question": "Zenbat denbora behar da webgune bat egiteko?",
@@ -475,7 +470,6 @@
       "explore": "Arakatu"
     },
     "other": {
-      "blog": "Bloga",
       "cookies": "Cookies",
       "privacy": "Pribatutasun politika",
       "terminos": "Termino eta kondizioak"
@@ -494,9 +488,9 @@
       "title": "AdimenAI | IArekin automatizazioa eta 360° soluzioak zuen negoziorako",
       "description": "IA automatizazio industrialak, negozio-kudeaketa softwarea, ecommerce, webguneak, branding, mugikorretarako appak, TPV, sare sozialen kudeaketa eta publizitatea. Guztia leku bakarrean."
     },
-    "blog": {
-      "title": "IA eta automatizazio bloga | AdimenAI",
-      "description": "Ezagutu negozioa agente adimendun eta automatizazioarekin bultzatu nahi duten liderrentzako edukia."
+    "projects": {
+      "title": "Proiektuak | AdimenAI",
+      "description": "Zuena bezalako enpresentzat egin ditugun IA bidezko automatizazio, webgune, TPV, aplikazio eta branding proiektuak."
     },
     "contacto": {
       "title": "Harremana | AdimenAI",
@@ -516,7 +510,7 @@
     },
     "webDesign": {
       "title": "Web orrien diseinua Gipuzkoan SEOarekin | AdimenAI",
-      "description": "Web orrien diseinua Gipuzkoan, SEOa barne: webgune azkarrak, mugikorrerako egokituak eta zuri deitzeko pentsatuak. Aurrekontu itxia. Deitu 641 195184."
+      "description": "Web orrien diseinua Gipuzkoan, SEOa barne: webgune azkarrak, mugikorrerako egokituak eta zuri deitzeko pentsatuak. Aurrekontu itxia. Deitu {phone}."
     }
   },
   "home": {
@@ -642,11 +636,11 @@
         }
       ]
     },
-    "blog": {
-      "badge": "Bloga",
-      "title": "IA eta <hl>automatizazio</hl> bloga",
-      "description": "Ideia praktikoak zure enpresak adimen artifizialarekin eta automatizazioarekin hobeto lan egin dezan.",
-      "button": "Ikusi artikulu guztiak"
+    "projects": {
+      "badge": "Proiektuak",
+      "title": "Gure <hl>proiektuak</hl>",
+      "description": "Zuena bezalako enpresentzat egin ditugun lanetako batzuk.",
+      "button": "Ikusi proiektu guztiak"
     }
   }
 }

@@ -15,6 +15,7 @@ interface CtaSectionProps {
 
 export function CtaSection({ namespace = "ctaSection", id = "comercios" }: CtaSectionProps = {}) {
   const t = useTranslations(namespace);
+  const tContact = useTranslations("contact");
   const locale = useLocale();
 
   return (
@@ -70,10 +71,10 @@ export function CtaSection({ namespace = "ctaSection", id = "comercios" }: CtaSe
             </Reveal>
             <Reveal delay={0.2} className="mt-8 flex justify-center">
               <Button
-                href="tel:+34641195184"
+                href={tContact("phoneHref")}
                 color="purple"
               >
-               {t("button")}
+               {t("button", { phone: tContact("phoneShort") })}
               </Button>
             </Reveal>
           </div>

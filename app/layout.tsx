@@ -8,16 +8,15 @@ import { cn } from "@/lib/utils";
 import { ChromeLayout } from "./components/ChromeLayout";
 import { JsonLd } from "./components/seo/JsonLd";
 import { SITE_NAME, SITE_URL, DEFAULT_OG_IMAGE } from "@/lib/seo";
+import { getContactSettings, phoneToE164 } from "@/lib/site-content";
 
-const organizationJsonLd = {
+const baseOrganizationJsonLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
   name: SITE_NAME,
   url: SITE_URL,
   logo: `${SITE_URL}${DEFAULT_OG_IMAGE}`,
   image: `${SITE_URL}${DEFAULT_OG_IMAGE}`,
-  email: "info@adimenai.com",
-  telephone: "+34641195184",
   areaServed: [
     { "@type": "AdministrativeArea", name: "Gipuzkoa" },
     { "@type": "AdministrativeArea", name: "Euskadi" },
@@ -63,6 +62,12 @@ export default async function RootLayout({
 }>) {
   const locale = await getLocale();
   const messages = await getMessages();
+  const contact = await getContactSettings();
+  const organizationJsonLd = {
+    ...baseOrganizationJsonLd,
+    email: contact.email,
+    telephone: phoneToE164(contact.phone),
+  };
 
   return (
     <html lang={locale} data-scroll-behavior="smooth" className={cn("h-full", "antialiased", lato.variable, playfair.variable, "font-sans", inter.variable)}>

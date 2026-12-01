@@ -12,6 +12,7 @@ const OG_LOCALE_MAP: Record<AppLocale, string> = {
 };
 
 function absoluteUrl(path: string): string {
+  if (/^https?:\/\//.test(path)) return path;
   return `${SITE_URL}${path.startsWith("/") ? path : `/${path}`}`;
 }
 
