@@ -198,6 +198,13 @@ body {
   }
 }
 
+/* La web es de una sola página: el menú baja a cada sección con scroll suave */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .animate-spin-slow,
   .animate-spin-slower,

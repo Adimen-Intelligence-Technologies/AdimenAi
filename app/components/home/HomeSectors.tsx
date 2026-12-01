@@ -1,0 +1,42 @@
+"use client";
+
+import { Building2, Factory, Landmark, Store, UtensilsCrossed, Wrench } from "lucide-react";
+import { useTranslations } from "next-intl";
+import { Wrapper } from "../Wrapper";
+import { Card } from "../ui/Card";
+import { SectionIntro } from "./SectionIntro";
+
+type Sector = { name: string; description: string };
+
+const ICONS = [Factory, UtensilsCrossed, Store, Building2, Wrench, Landmark];
+
+export function HomeSectors() {
+  const t = useTranslations("home.sectors");
+  const sectors = t.raw("items") as Sector[];
+
+  return (
+    <section id="sectores" className="border-b border-zinc-200">
+      <Wrapper>
+        <div
+          className="bg-cover bg-center bg-no-repeat bg-white/80 px-4 py-12 sm:px-8 sm:py-16 lg:py-24"
+          style={{ backgroundImage: "url('/background-06.jpg')" }}
+        >
+          <SectionIntro badge={t("badge")} title={t("title")} />
+
+          <div className="mt-12 grid gap-4 sm:grid-cols-2 sm:gap-5 xl:grid-cols-3">
+            {sectors.map((sector, index) => (
+              <Card
+                key={sector.name}
+                index={index}
+                title={sector.name}
+                description={sector.description}
+                icon={ICONS[index % ICONS.length]}
+                variant="icon"
+              />
+            ))}
+          </div>
+        </div>
+      </Wrapper>
+    </section>
+  );
+}

@@ -90,41 +90,41 @@
     ]
   },
   "useCasesSection": {
-    "badge": "Casos de uso",
-    "title": "¿Qué puede automatizar su empresa?",
+    "badge": "Automatizaciones",
+    "title": "¿Qué puede automatizar tu empresa?",
     "description": "Estos son algunos de los procesos más habituales que automatizamos para nuestros clientes.",
     "items": [
       {
         "title": "Gestión de pedidos",
-        "description": "El trabajador reenvía el PDF del proveedor y el agente lo registra automáticamente en el ERP."
+        "description": "Los pedidos entran, se validan y llegan a almacén sin tocar nada."
       },
       {
         "title": "Facturación automática",
-        "description": "Extracción de datos de facturas y registro automático en el sistema contable."
+        "description": "Facturas emitidas, enviadas y cumpliendo TicketBAI en segundos."
       },
       {
         "title": "Informes automáticos",
-        "description": "Generación y envío de informes semanales sin que nadie toque una hoja de cálculo."
+        "description": "Tus números clave en tu correo cada lunes, sin hojas de cálculo."
       },
       {
         "title": "Gestión de emails",
-        "description": "Clasificación, respuesta automática y derivación de emails según el tipo de consulta."
+        "description": "La IA lee, clasifica y responde los correos repetitivos."
       },
       {
         "title": "Seguimiento de leads",
-        "description": "Cualificación automática de contactos y actualización del CRM sin intervención manual."
+        "description": "Cada contacto recibe su seguimiento en el momento justo."
       },
       {
-        "title": "Alertas y notificaciones",
-        "description": "El sistema detecta anomalías o eventos clave y notifica al equipo en tiempo real."
+        "title": "Alertas",
+        "description": "Te avisamos cuando algo importa: un impago, un pico de ventas, un fallo."
       },
       {
         "title": "Control de stock",
-        "description": "Actualización automática del inventario y alertas de reposición cuando el stock baja del mínimo."
+        "description": "Stock al día y pedidos a proveedor cuando baja del mínimo."
       },
       {
         "title": "Atención al cliente",
-        "description": "Chatbot que responde preguntas frecuentes 24/7 y escala a un agente humano cuando es necesario."
+        "description": "Un asistente que responde 24/7 y pasa a tu equipo lo complejo."
       }
     ]
   },
@@ -143,31 +143,31 @@
     "button": "Ver cómo funciona"
   },
   "ctaSection": {
-    "title": "¿Está listo para dar el siguiente paso?",
-    "description": "Primera llamada gratuita. Sin compromiso. Con factura si decide seguir.",
+    "title": "¿Estás listo para dar el siguiente paso?",
+    "description": "Primera llamada gratuita. Sin compromiso. Con factura si decides seguir.",
     "button": "Reservar llamada gratuita"
   },
   "faqSection": {
     "badge": "Preguntas frecuentes",
-    "title": "Encuentre sus respuestas",
-    "description": "Respuestas rápidas sobre nuestras soluciones y cómo ayudamos a su equipo.",
-    "needHelp": "¿Todavía necesita ayuda?",
+    "title": "Encuentra tus respuestas",
+    "description": "Respuestas rápidas sobre nuestras soluciones y cómo ayudamos a tu equipo.",
+    "needHelp": "¿Todavía necesitas ayuda?",
     "button": "Contáctanos",
     "items": [
       {
         "question": "¿Necesito conocimientos técnicos para implementar IA en mi empresa?",
-        "answer": "No. Nos encargamos de todo el desarrollo e integración. Su equipo solo necesita saber usar el resultado final, que diseñamos para que sea lo más sencillo posible."
+        "answer": "No. Nos encargamos de todo el desarrollo e integración. Tu equipo solo necesita saber usar el resultado final, que diseñamos para que sea lo más sencillo posible."
       },
       {
-        "question": "¿Ofrecen consultoría presencial en la empresa?",
+        "question": "¿Ofrecéis consultoría presencial en la empresa?",
         "answer": "Sí. Nos desplazamos a las instalaciones del cliente para analizar los procesos internos en persona, detectar cuellos de botella y oportunidades de automatización que no son evidentes desde fuera."
       },
       {
-        "question": "¿Pueden crear una tienda online para mi comercio o restaurante?",
+        "question": "¿Podéis crear una tienda online para mi comercio o restaurante?",
         "answer": "Sí. Implementamos sistemas de pedidos online y páginas web para comercios y restaurantes con un panel de control muy sencillo para que cualquier persona del negocio lo gestione sin conocimientos técnicos."
       },
       {
-        "question": "¿Funcionan sus soluciones con cualquier ERP o sistema?",
+        "question": "¿Funcionan vuestras soluciones con cualquier ERP o sistema?",
         "answer": "Sí. Trabajamos con SAP, Dynamics AX, Holded, Sage y cualquier sistema con API o acceso a base de datos."
       },
       {
@@ -181,7 +181,7 @@
     ]
   },
   "contactBlock": {
-    "badge": "¿Necesita más información?",
+    "badge": "¿Necesitas más información?",
     "title": "Contacta con nosotros",
     "description": "",
     "emailLabel": "Email",
@@ -508,6 +508,136 @@
     "webDesign": {
       "title": "Diseño de páginas web en Gipuzkoa con SEO | AdimenAI",
       "description": "Diseño de páginas web en Gipuzkoa con SEO incluido: webs rápidas, adaptadas a móvil y pensadas para que le llamen. Presupuesto cerrado. Llama al 641 195184."
+    }
+  },
+  "home": {
+    "hero": {
+      "phrases": [
+        {
+          "before": "Optimizamos",
+          "word": "procesos",
+          "after": ""
+        },
+        {
+          "before": "Potenciamos su",
+          "word": "marca",
+          "after": ""
+        },
+        {
+          "before": "Aceleramos su",
+          "word": "negocio",
+          "after": ""
+        }
+      ],
+      "full": "Optimizamos procesos, potenciamos su marca y aceleramos su negocio",
+      "subtitle": "Construimos la industria del futuro"
+    },
+    "trust": "Empresas que ya confían en nosotros",
+    "services": {
+      "badge": "Nuestros servicios",
+      "title": "¿Qué hacemos?",
+      "description": "Unimos inteligencia artificial, software de gestión y apps a medida para que tu empresa trabaje menos, venda más y llegue más lejos.",
+      "chapters": [
+        {
+          "title": "Automatización con IA",
+          "description": "Agentes que contestan, clasifican y registran por ti, conectados a tu ERP.",
+          "items": [
+            "Agentes y chatbots de IA",
+            "Automatización de procesos RPA",
+            "Integración con SAP, Holded, Sage",
+            "IA privada en tu servidor"
+          ]
+        },
+        {
+          "title": "Digitalización de empresas",
+          "description": "Gestión, ventas y facturación en un solo sistema y cumpliendo TicketBAI.",
+          "items": [
+            "Software de gestión y TPV",
+            "TicketBAI y factura electrónica",
+            "CRM",
+            "Administraciones públicas"
+          ]
+        },
+        {
+          "title": "Apps web y móviles",
+          "description": "Aplicaciones a medida para tus clientes, tu equipo o tu municipio.",
+          "items": [
+            "Apps iOS y Android",
+            "Aplicaciones web a medida",
+            "Diseño web con SEO",
+            "Tiendas online"
+          ]
+        }
+      ]
+    },
+    "process": {
+      "badge": "Cómo trabajamos",
+      "title": "Cuatro pasos claros, sin letra pequeña",
+      "description": "Sabes qué vamos a hacer, cuánto cuesta y cuándo estará.",
+      "weeks": "semanas",
+      "steps": [
+        {
+          "title": "Diagnóstico gratis",
+          "description": "Llamada o visita en tus instalaciones."
+        },
+        {
+          "title": "Propuesta cerrada",
+          "description": "Precio y plazo por escrito."
+        },
+        {
+          "title": "Desarrollo",
+          "durations": [
+            {
+              "label": "Automatización sencilla",
+              "value": "2"
+            },
+            {
+              "label": "Agente con ERP",
+              "value": "4–8"
+            }
+          ]
+        },
+        {
+          "title": "Soporte y formación",
+          "description": "Monitorización continua."
+        }
+      ]
+    },
+    "sectors": {
+      "badge": "Sectores",
+      "title": "Sectores con los que trabajamos",
+      "items": [
+        {
+          "name": "Industria",
+          "description": "Control de producción, mantenimiento y pedidos conectados con tu ERP."
+        },
+        {
+          "name": "Hostelería",
+          "description": "TPV, reservas y pedidos que funcionan solos, también en hora punta."
+        },
+        {
+          "name": "Comercio",
+          "description": "Tienda física y online con el mismo stock, las mismas ventas y los mismos clientes."
+        },
+        {
+          "name": "Inmobiliarias",
+          "description": "Leads, visitas y documentación gestionados sin perseguir papeles."
+        },
+        {
+          "name": "Talleres",
+          "description": "Citas, presupuestos y aviso al cliente en cuanto el vehículo está listo."
+        },
+        {
+          "name": "Sector público",
+          "description": "Trámites digitales y una atención ciudadana más rápida y accesible."
+        }
+      ]
+    },
+    "blog": {
+      "badge": "Blog",
+      "title": "Blog de IA y automatización",
+      "description": "Ideas prácticas para que tu empresa trabaje mejor con inteligencia artificial y automatización.",
+      "button": "Ver todos los artículos"
     }
   }
 }
