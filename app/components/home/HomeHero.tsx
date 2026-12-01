@@ -5,7 +5,6 @@ import { AnimatePresence, motion } from "motion/react";
 import { useLocale, useTranslations } from "next-intl";
 import { Button } from "../ui/Button";
 import { Wrapper } from "../Wrapper";
-import { HeroBackgroundImage } from "../ui/HeroBackgroundImage";
 import { MagicRingsHero } from "../ui/MagicRingsHero";
 import { toLocaleAnchor } from "@/lib/locale-path";
 
@@ -27,7 +26,7 @@ function PhraseWords({ phrase, animated }: { phrase: Phrase; animated: boolean }
     <>
       {words.map(({ w, accent }, i) => {
         const className = `mr-[0.25em] inline-block last:mr-0 ${
-          accent ? "bg-gradient-to-r from-[#6C47FF] to-[#fc42ff] bg-clip-text pr-[0.04em] text-transparent" : ""
+          accent ? "bg-gradient-to-r from-[#a98bff] to-[#42FCFF] bg-clip-text pr-[0.04em] text-transparent" : ""
         }`;
 
         if (!animated) {
@@ -69,17 +68,13 @@ export function HomeHero() {
   return (
     <section className="relative border-b border-zinc-200">
       <Wrapper className="border-x-0">
-        <div className="relative isolate flex min-h-[72svh] items-center justify-center overflow-hidden border-x border-zinc-200 px-4 py-20 sm:px-8 lg:min-h-[calc(100svh-5.5rem)]">
-          <div className="absolute inset-0 -z-20">
-            <HeroBackgroundImage />
-          </div>
-
+        <div className="relative isolate flex min-h-[72svh] items-center justify-center overflow-hidden border-x border-zinc-200 bg-[#0B1437] px-4 py-20 sm:px-8 lg:min-h-[calc(100svh-5.5rem)]">
           <MagicRingsHero
             className="absolute! inset-0 -z-10"
-            theme="light"
+            theme="dark"
             motion="breathe"
-            color="#6C47FF"
-            colorTwo="#fc42ff"
+            color="#8C6CFF"
+            colorTwo="#1E3A8A"
             ringCount={12}
             speed={0.25}
             lineThickness={3}
@@ -90,8 +85,8 @@ export function HomeHero() {
             taper={1.1}
             rotation={35}
             spin={-0.45}
-            grain={0.1}
-            opacity={0.85}
+            grain={0.25}
+            opacity={0.9}
             hoverScale={1.12}
             hoverIntensity={1}
             parallax={0}
@@ -101,14 +96,14 @@ export function HomeHero() {
             intro
           />
 
-          {/* Velo claro en el centro para que el texto se lea sobre los anillos */}
+          {/* Viñeta: funde los bordes de los anillos con el azul oscuro */}
           <div
             aria-hidden
-            className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.7)_0%,rgba(255,255,255,0.35)_35%,transparent_65%)]"
+            className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_center,transparent_45%,#0B1437_100%)]"
           />
 
           <div className="relative z-10 flex max-w-5xl flex-col items-center gap-6 text-center">
-            <h1 className="text-4xl font-bold leading-tight tracking-tight text-black sm:text-5xl lg:text-6xl xl:text-7xl">
+            <h1 className="text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl xl:text-7xl">
               {/* Frase completa para lectores de pantalla y buscadores */}
               <span className="sr-only">{tHome("full")}</span>
 
@@ -135,7 +130,7 @@ export function HomeHero() {
             </h1>
 
             <p
-              className="max-w-2xl text-lg text-zinc-700 sm:text-xl animate-hero-fade"
+              className="max-w-2xl text-lg text-zinc-300 sm:text-xl animate-hero-fade"
               style={{ animationDelay: "0.45s" }}
             >
               {tHome("subtitle")}

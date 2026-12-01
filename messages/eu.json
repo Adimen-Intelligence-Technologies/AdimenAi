@@ -471,13 +471,22 @@
     "sections": {
       "pages": "Zerbitzuak",
       "other": "Beste orriak",
-      "contact": "Harremana"
+      "contact": "Harremana",
+      "explore": "Arakatu"
     },
     "other": {
       "blog": "Bloga",
       "cookies": "Cookies",
       "privacy": "Pribatutasun politika",
       "terminos": "Termino eta kondizioak"
+    },
+    "explore": {
+      "services": "Zer egiten dugu",
+      "automations": "Automatizazioak",
+      "process": "Nola lan egiten dugu",
+      "sectors": "Sektoreak",
+      "faq": "Ohiko galderak",
+      "contact": "Harremana"
     }
   },
   "seo": {

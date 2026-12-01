@@ -471,13 +471,22 @@
     "sections": {
       "pages": "Servicios",
       "other": "Otras páginas",
-      "contact": "Contacto"
+      "contact": "Contacto",
+      "explore": "Explora"
     },
     "other": {
       "blog": "Blog",
       "cookies": "Cookies",
       "privacy": "Política de privacidad",
       "terminos": "Términos y condiciones"
+    },
+    "explore": {
+      "services": "Qué hacemos",
+      "automations": "Automatizaciones",
+      "process": "Cómo trabajamos",
+      "sectors": "Sectores",
+      "faq": "Preguntas frecuentes",
+      "contact": "Contacto"
     }
   },
   "seo": {
