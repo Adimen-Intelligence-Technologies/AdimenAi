@@ -19,15 +19,15 @@ export function Footer() {
     { label: t("explore.automations"), href: toLocaleAnchor(locale, "automatizaciones") },
     { label: t("explore.process"), href: toLocaleAnchor(locale, "proceso") },
     { label: t("explore.sectors"), href: toLocaleAnchor(locale, "sectores") },
-    { label: t("other.blog"), href: toLocaleAnchor(locale, "blog") },
     { label: t("explore.faq"), href: toLocaleAnchor(locale, "faq") },
     { label: t("explore.contact"), href: toLocaleAnchor(locale, "contacto") },
   ];
 
   const otherPages = [
+    // La página de cookies solo existe en castellano (app/seleccionar-cookies)
     { label: t("other.cookies"), href: "/seleccionar-cookies" },
-    { label: t("other.privacy"), href: "/privacidad" },
-    { label: t("other.terminos"), href: "/terminos" },
+    { label: t("other.privacy"), href: toLocalePath(locale, "/privacidad") },
+    { label: t("other.terminos"), href: toLocalePath(locale, "/terminos") },
   ];
 
   const contactItems = [

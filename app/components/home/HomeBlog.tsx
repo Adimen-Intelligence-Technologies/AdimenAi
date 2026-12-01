@@ -5,6 +5,7 @@ import type { AppLocale } from "@/i18n/routing";
 import { Wrapper } from "../Wrapper";
 import { BlogCard } from "../ui/BlogCard";
 import { Button } from "../ui/Button";
+import { highlight } from "../ui/highlight";
 import { SectionIntro } from "./SectionIntro";
 
 /** Últimos artículos del blog dentro de la home (ancla #blog del menú) */
@@ -22,7 +23,7 @@ export async function HomeBlog({ locale }: { locale: AppLocale }) {
           className="bg-cover bg-center bg-no-repeat bg-white/80 px-4 py-12 sm:px-8 sm:py-16 lg:py-24"
           style={{ backgroundImage: "url('/background-05.jpg')" }}
         >
-          <SectionIntro badge={t("badge")} title={t("title")} description={t("description")} />
+          <SectionIntro badge={t("badge")} title={t.rich("title", { hl: highlight })} description={t("description")} />
 
           <div className="mt-12 grid items-stretch gap-6 md:grid-cols-2 xl:grid-cols-3">
             {posts.map((post, index) => (

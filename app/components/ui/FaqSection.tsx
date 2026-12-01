@@ -7,6 +7,8 @@ import { Plus } from "lucide-react";
 import { Wrapper } from "../Wrapper";
 import { Button } from "./Button";
 import { toLocaleAnchor } from "@/lib/locale-path";
+import { highlight } from "./highlight";
+import { Reveal } from "./Reveal";
 
 interface FaqSectionProps {
   namespace?: string;
@@ -39,14 +41,14 @@ export function FaqSection({ namespace = "faqSection", count = 6 }: FaqSectionPr
           <div className="pointer-events-none absolute top-[44%] right-[8%] z-0 h-28 w-44 rounded-full bg-white/60 blur-2xl" />
 
           <div className="relative z-10 grid gap-10 lg:grid-cols-[1fr_minmax(620px,1.35fr)] lg:gap-14">
-            <div className="max-w-md">
+            <Reveal className="max-w-md">
               <div className="mb-3 inline-flex items-center justify-start sm:justify-center gap-2 text-lg font-semibold text-zinc-900 tracking-tight">
                 <span className="leading-none text-[#6C47FF]">+</span>
                 {t("badge")}
               </div>
 
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight leading-tight text-balance text-black">
-                {t("title")}
+                {t.rich("title", { hl: highlight })}
               </h2>
 
               <p className="mt-4 max-w-sm text-lg leading-tight sm:text-base text-black tracking-tight">
@@ -58,15 +60,15 @@ export function FaqSection({ namespace = "faqSection", count = 6 }: FaqSectionPr
               <Button href={toLocaleAnchor(locale, "contacto")} color="purple" className="mt-4 text-2xl">
                 {t("button")}
               </Button>
-            </div>
+            </Reveal>
 
             <div className="space-y-2 sm:space-y-3 tracking-tight">
               {faqs.map((item, index) => {
                 const isOpen = openIndex === index;
 
                 return (
+                  <Reveal key={item.question} delay={index * 0.06}>
                   <article
-                    key={item.question}
                     className="overflow-hidden border p-3 tracking-tight"
                     style={{
                       borderWidth: 1,
@@ -99,6 +101,7 @@ export function FaqSection({ namespace = "faqSection", count = 6 }: FaqSectionPr
                       <p className="text-sm  text-black">{item.answer}</p>
                     </div>
                   </article>
+                  </Reveal>
                 );
               })}
             </div>

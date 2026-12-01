@@ -2,8 +2,9 @@
 
 import { useTranslations } from "next-intl";
 import { Wrapper } from "../Wrapper";
+import { highlight } from "../ui/highlight";
 import { SectionIntro } from "./SectionIntro";
-import { useRevealOnce } from "./useRevealOnce";
+import { revealClass, useRevealOnce } from "./useRevealOnce";
 
 type Step = {
   title: string;
@@ -17,12 +18,12 @@ function StepCard({ step, index, weeks }: { step: Step; index: number; weeks: st
   return (
     <li
       ref={ref}
-      className={`flex h-full flex-col border p-6 sm:p-7 ${isVisible ? "animate-hero-fade" : "opacity-0"}`}
+      className={`flex h-full flex-col border p-6 sm:p-7 ${revealClass(isVisible)}`}
       style={{
         borderColor: "rgba(255, 255, 255, 0.2)",
         backgroundColor: "rgba(255, 255, 255, 0.28)",
         borderRadius: 4,
-        animationDelay: isVisible ? `${index * 0.08}s` : undefined,
+        transitionDelay: `${index * 0.08}s`,
       }}
     >
       <span className="mb-10 flex h-12 w-12 items-center justify-center rounded-full bg-[#6C47FF] text-lg font-semibold text-white">
@@ -59,7 +60,7 @@ export function HomeProcess() {
           className="bg-cover bg-center bg-no-repeat bg-white/80 px-4 py-12 sm:px-8 sm:py-16 lg:py-24"
           style={{ backgroundImage: "url('/background-05.jpg')" }}
         >
-          <SectionIntro badge={t("badge")} title={t("title")} description={t("description")} />
+          <SectionIntro badge={t("badge")} title={t.rich("title", { hl: highlight })} description={t("description")} />
 
           <ol className="mt-12 grid gap-2 md:grid-cols-2 xl:grid-cols-4">
             {steps.map((step, index) => (

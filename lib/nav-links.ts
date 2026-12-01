@@ -1,4 +1,4 @@
-import { toLocaleAnchor } from "@/lib/locale-path";
+import { toLocaleAnchor, toLocalePath } from "@/lib/locale-path";
 
 export interface NavLink {
   id: string;
@@ -41,7 +41,7 @@ export function buildNavLinks(
     links.push({
       id: "blog",
       label: t("blog"),
-      href: toLocaleAnchor(locale, "blog"),
+      href: toLocalePath(locale, "/blog"),
     });
   }
 

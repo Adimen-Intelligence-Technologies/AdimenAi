@@ -3,8 +3,9 @@
 import { Bot, Check, Smartphone, Store, type LucideIcon } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Wrapper } from "../Wrapper";
+import { highlight } from "../ui/highlight";
 import { SectionIntro } from "./SectionIntro";
-import { useRevealOnce } from "./useRevealOnce";
+import { revealClass, useRevealOnce } from "./useRevealOnce";
 
 type Chapter = { title: string; description: string; items: string[] };
 
@@ -23,12 +24,12 @@ function ChapterCard({ id, icon: Icon, chapter, index }: { id: string; icon: Luc
       ref={ref}
       id={id}
       aria-labelledby={`${id}-titulo`}
-      className={`flex h-full scroll-mt-6 flex-col border p-6 sm:p-8 ${isVisible ? "animate-hero-fade" : "opacity-0"}`}
+      className={`flex h-full scroll-mt-6 flex-col border p-6 sm:p-8 ${revealClass(isVisible)}`}
       style={{
         borderColor: "rgba(255, 255, 255, 0.2)",
         backgroundColor: "rgba(255, 255, 255, 0.28)",
         borderRadius: 4,
-        animationDelay: isVisible ? `${index * 0.08}s` : undefined,
+        transitionDelay: `${index * 0.08}s`,
       }}
     >
       <div className="mb-8 flex h-12 w-12 items-center justify-center rounded-full bg-[#6C47FF] text-white">
@@ -61,7 +62,7 @@ export function HomeServices() {
           className="bg-cover bg-center bg-no-repeat bg-white/80 px-4 py-12 sm:px-8 sm:py-16 lg:py-24"
           style={{ backgroundImage: "url('/background-05.jpg')" }}
         >
-          <SectionIntro badge={t("badge")} title={t("title")} description={t("description")} />
+          <SectionIntro badge={t("badge")} title={t.rich("title", { hl: highlight })} description={t("description")} />
 
           <div className="mt-12 grid gap-2 lg:grid-cols-3">
             {CHAPTERS.map((c, index) => (

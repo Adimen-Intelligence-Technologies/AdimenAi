@@ -10,12 +10,12 @@ import { HomeHero } from "./HomeHero";
 import { HomeServices } from "./HomeServices";
 import { HomeProcess } from "./HomeProcess";
 import { HomeSectors } from "./HomeSectors";
-import { HomeBlog } from "./HomeBlog";
 
 /**
  * Home de una sola página. Cada sección tiene un id al que apuntan el menú y
  * el footer: #servicios (#automatizacion, #digitalizacion, #apps),
- * #automatizaciones, #proceso, #sectores, #blog, #faq y #contacto.
+ * #automatizaciones, #proceso, #sectores, #faq y #contacto.
+ * El blog va en su propia página (/blog).
  */
 export async function HomeContent({ locale }: { locale: AppLocale }) {
   const tFaq = await getTranslations({ locale, namespace: "faqSection" });
@@ -43,7 +43,7 @@ export async function HomeContent({ locale }: { locale: AppLocale }) {
       <HomeProcess />
       <HomeSectors />
       <CtaSection />
-      <HomeBlog locale={locale} />
+      {/* Sección de blog oculta por ahora: para mostrarla, importar HomeBlog y añadir <HomeBlog locale={locale} /> aquí */}
       <FaqSection />
       <ContactBlock />
     </div>

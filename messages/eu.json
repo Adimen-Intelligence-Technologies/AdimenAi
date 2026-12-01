@@ -91,7 +91,7 @@
   },
   "useCasesSection": {
     "badge": "Automatizazioak",
-    "title": "Zer automatiza dezake zure enpresak?",
+    "title": "Zer <hl>automatiza</hl> dezake zure enpresak?",
     "description": "Hauek dira gure bezeroentzat automatizatzen ditugun prozesu ohikoenetako batzuk.",
     "items": [
       {
@@ -143,13 +143,13 @@
     "button": "Ikusi nola funtzionatzen duen"
   },
   "ctaSection": {
-    "title": "Hurrengo pausoa emateko prest?",
+    "title": "Hurrengo <hl>pausoa</hl> emateko prest?",
     "description": "Lehen deia doan. Konpromisorik gabe. Aurrera eginez gero fakturarekin.",
     "button": "Erreserbatu doako deia"
   },
   "faqSection": {
     "badge": "Ohiko galderak",
-    "title": "Aurkitu zure erantzunak",
+    "title": "Aurkitu zure <hl>erantzunak</hl>",
     "description": "Gure irtenbideei eta zure taldeari nola laguntzen diogun buruzko erantzun azkarrak.",
     "needHelp": "Laguntza gehiago behar duzu?",
     "button": "Jarri gurekin harremanetan",
@@ -182,7 +182,7 @@
   },
   "contactBlock": {
     "badge": "Informazio gehiago behar duzu?",
-    "title": "Jarri gurekin harremanetan",
+    "title": "Jarri gurekin <hl>harremanetan</hl>",
     "description": "",
     "emailLabel": "Emaila",
     "phoneLabel": "Telefonoa"
@@ -544,7 +544,7 @@
     "trust": "Dagoeneko gugan konfiantza duten enpresak",
     "services": {
       "badge": "Gure zerbitzuak",
-      "title": "Zer egiten dugu?",
+      "title": "Zer <hl>egiten dugu</hl>?",
       "description": "Adimen artifiziala, kudeaketa-softwarea eta neurrira egindako aplikazioak uztartzen ditugu, zure enpresak gutxiago lan egin, gehiago saldu eta urrunago irits dadin.",
       "chapters": [
         {
@@ -581,7 +581,7 @@
     },
     "process": {
       "badge": "Nola lan egiten dugu",
-      "title": "Lau urrats argi, letra txikirik gabe",
+      "title": "Lau urrats argi, <hl>letra txikirik gabe</hl>",
       "description": "Badakizu zer egingo dugun, zenbat balio duen eta noiz egongo den prest.",
       "weeks": "aste",
       "steps": [
@@ -614,7 +614,7 @@
     },
     "sectors": {
       "badge": "Sektoreak",
-      "title": "Lan egiten dugun sektoreak",
+      "title": "Lan egiten dugun <hl>sektoreak</hl>",
       "items": [
         {
           "name": "Industria",
@@ -644,7 +644,7 @@
     },
     "blog": {
       "badge": "Bloga",
-      "title": "IA eta automatizazio bloga",
+      "title": "IA eta <hl>automatizazio</hl> bloga",
       "description": "Ideia praktikoak zure enpresak adimen artifizialarekin eta automatizazioarekin hobeto lan egin dezan.",
       "button": "Ikusi artikulu guztiak"
     }
