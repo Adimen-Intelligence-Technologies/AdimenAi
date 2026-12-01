@@ -5,6 +5,8 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
+  /* Azul oscuro de marca (fondo de la cabecera de la home). Úsalo también en hex: #0B1437 */
+  --color-brand-navy: #0B1437;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-sans);
@@ -195,6 +197,13 @@ body {
   }
   100% {
     background-position: 0% 50%;
+  }
+}
+
+/* La web es de una sola página: el menú baja a cada sección con scroll suave */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
   }
 }
 

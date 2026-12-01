@@ -8,7 +8,7 @@ import {usePathname} from 'next/navigation';
 import {Menu, X, Globe, Check, ChevronDown} from 'lucide-react';
 import {Button} from './Button';
 import {Wrapper} from '../Wrapper';
-import {toLocalePath, stripLocaleFromPath} from '@/lib/locale-path';
+import {toLocalePath, toLocaleAnchor, stripLocaleFromPath} from '@/lib/locale-path';
 import {buildNavLinks} from '@/lib/nav-links';
 
 export function Header() {
@@ -125,7 +125,7 @@ export function Header() {
                 </div>
               </div>
             </div>
-            <Button href={toLocalePath(locale, '/contacto')} color="white" className="text-sm px-4 py-1.5 lg:text-base lg:px-6 lg:py-1.5">{t('contact')}</Button>
+            <Button href={toLocaleAnchor(locale, 'contacto')} color="white" className="text-sm px-4 py-1.5 lg:text-base lg:px-6 lg:py-1.5">{t('contact')}</Button>
             <button
               type="button"
               onClick={() => setIsOpen((prev) => !prev)}
@@ -160,7 +160,7 @@ export function Header() {
               ))}
             </ul>
           </nav>
-          <Button href={toLocalePath(locale, '/contacto')} color="white" className="w-full text-center text-lg py-3.5">{t('contact')}</Button>
+          <Button href={toLocaleAnchor(locale, 'contacto')} color="white" className="w-full text-center text-lg py-3.5">{t('contact')}</Button>
         </Wrapper>
       </div>
     </>

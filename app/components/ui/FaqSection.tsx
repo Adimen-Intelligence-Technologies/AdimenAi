@@ -6,7 +6,7 @@ import { useLocale } from "next-intl";
 import { Plus } from "lucide-react";
 import { Wrapper } from "../Wrapper";
 import { Button } from "./Button";
-import { toLocalePath } from "@/lib/locale-path";
+import { toLocaleAnchor } from "@/lib/locale-path";
 
 interface FaqSectionProps {
   namespace?: string;
@@ -55,7 +55,7 @@ export function FaqSection({ namespace = "faqSection", count = 6 }: FaqSectionPr
 
               <p className="mt-8 text-lg sm:text-base font-medium text-black tracking-tight">{t("needHelp")}</p>
 
-              <Button href={toLocalePath(locale, "/contactar")} color="purple" className="mt-4 text-2xl">
+              <Button href={toLocaleAnchor(locale, "contacto")} color="purple" className="mt-4 text-2xl">
                 {t("button")}
               </Button>
             </div>

@@ -74,7 +74,7 @@ export function UseCasesSection() {
   const fadeClass = isVisible ? "animate-hero-fade" : "opacity-0";
 
   return (
-    <section id="casos-de-uso" className="border-b border-zinc-200">
+    <section id="automatizaciones" className="border-b border-zinc-200">
       <Wrapper>
         <div
           className="bg-cover bg-center bg-no-repeat bg-white/80 px-4 py-12 sm:px-8 sm:py-16 lg:py-24"

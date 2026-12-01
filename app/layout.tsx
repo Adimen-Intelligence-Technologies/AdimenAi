@@ -55,7 +55,7 @@ export default async function RootLayout({
   const messages = await getMessages();
 
   return (
-    <html lang={locale} className={cn("h-full", "antialiased", lato.variable, "font-sans", inter.variable)}>
+    <html lang={locale} data-scroll-behavior="smooth" className={cn("h-full", "antialiased", lato.variable, "font-sans", inter.variable)}>
       <body className="min-h-full flex min-h-screen flex-col bg-zinc-50 text-zinc-900 font-sans">
         <JsonLd data={organizationJsonLd} />
         <NextIntlClientProvider locale={locale} messages={messages}>

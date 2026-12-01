@@ -90,41 +90,41 @@
     ]
   },
   "useCasesSection": {
-    "badge": "Erabilera kasuak",
-    "title": "Zer automatiza dezake zuen enpresak?",
+    "badge": "Automatizazioak",
+    "title": "Zer automatiza dezake zure enpresak?",
     "description": "Hauek dira gure bezeroentzat automatizatzen ditugun prozesu ohikoenetako batzuk.",
     "items": [
       {
         "title": "Eskaeren kudeaketa",
-        "description": "Langileak hornitzailearen PDF-a birbidaltzen du eta agenteak ERP-an automatikoki erregistratzen du."
+        "description": "Eskaerak sartu, balidatu eta biltegira iristen dira ezer ukitu gabe."
       },
       {
         "title": "Fakturazio automatikoa",
-        "description": "Fakturen datuen erauzketa eta kontabilitate-sisteman erregistro automatikoa."
+        "description": "Fakturak segundotan igorri eta bidalita, TicketBAI betez."
       },
       {
         "title": "Txosten automatikoak",
-        "description": "Asteko txostenak sortu eta bidaltzea, inork kalkulu-orri bat ukitu gabe."
+        "description": "Zure zenbaki nagusiak zure postan astelehenero, kalkulu-orririk gabe."
       },
       {
         "title": "Emailen kudeaketa",
-        "description": "Kontsulta motaren arabera sailkapena, erantzun automatikoa eta bideratzea."
+        "description": "IAk mezu errepikakorrak irakurri, sailkatu eta erantzuten ditu."
       },
       {
         "title": "Lead-en jarraipena",
-        "description": "Kontaktuen kalifikazio automatikoa eta CRM eguneraketa eskuzko esku-hartzerik gabe."
+        "description": "Kontaktu bakoitzak bere jarraipena jasotzen du une egokian."
       },
       {
-        "title": "Alertak eta jakinarazpenak",
-        "description": "Sistemaren anomaliak edo gertaera gakoak detektatzen ditu eta taldeari momentuan abisatzen dio."
+        "title": "Alertak",
+        "description": "Garrantzizko zerbait gertatzen denean abisatzen dizugu: ordaindu gabeko faktura bat, salmenta-gorakada bat, akats bat."
       },
       {
         "title": "Stock kontrola",
-        "description": "Inbentarioaren eguneraketa automatikoa eta stocka minimoaren azpitik jaisten denean erosketa-alertak."
+        "description": "Stocka egunean, eta hornitzaileari eskaerak minimotik behera jaisten denean."
       },
       {
         "title": "Bezeroarentzako arreta",
-        "description": "Chatbot-ak 24/7 ohiko galderak erantzuten ditu eta behar denean pertsona batera eskalatzen du."
+        "description": "24/7 erantzuten duen laguntzailea, konplexuena zure taldeari pasatzen diona."
       }
     ]
   },
@@ -149,14 +149,14 @@
   },
   "faqSection": {
     "badge": "Ohiko galderak",
-    "title": "Aurkitu zuen erantzunak",
-    "description": "Gure irtenbideei eta zuen taldeari nola laguntzen diogun buruzko erantzun azkarrak.",
-    "needHelp": "Laguntza gehiago behar duzue?",
+    "title": "Aurkitu zure erantzunak",
+    "description": "Gure irtenbideei eta zure taldeari nola laguntzen diogun buruzko erantzun azkarrak.",
+    "needHelp": "Laguntza gehiago behar duzu?",
     "button": "Jarri gurekin harremanetan",
     "items": [
       {
         "question": "Beharrezkoa al da ezagutza teknikoa nire enpresan AA ezartzeko?",
-        "answer": "Ez. Garapen eta integrazio osoaz gu arduratzen gara. Zuen taldeak errez erabiltzeko, ahalik eta errazena izan dadin diseinatzen dugu."
+        "answer": "Ez. Garapen eta integrazio osoaz gu arduratzen gara. Zure taldeak azken emaitza erabiltzen jakitea besterik ez du behar, eta ahalik eta errazena izan dadin diseinatzen dugu."
       },
       {
         "question": "Enpresan bertan aurrez aurreko aholkularitza egiten duzue?",
@@ -181,7 +181,7 @@
     ]
   },
   "contactBlock": {
-    "badge": "Informazio gehiago behar duzue?",
+    "badge": "Informazio gehiago behar duzu?",
     "title": "Jarri gurekin harremanetan",
     "description": "",
     "emailLabel": "Emaila",
@@ -471,13 +471,22 @@
     "sections": {
       "pages": "Zerbitzuak",
       "other": "Beste orriak",
-      "contact": "Harremana"
+      "contact": "Harremana",
+      "explore": "Arakatu"
     },
     "other": {
       "blog": "Bloga",
       "cookies": "Cookies",
       "privacy": "Pribatutasun politika",
       "terminos": "Termino eta kondizioak"
+    },
+    "explore": {
+      "services": "Zer egiten dugu",
+      "automations": "Automatizazioak",
+      "process": "Nola lan egiten dugu",
+      "sectors": "Sektoreak",
+      "faq": "Ohiko galderak",
+      "contact": "Harremana"
     }
   },
   "seo": {
@@ -508,6 +517,136 @@
     "webDesign": {
       "title": "Web orrien diseinua Gipuzkoan SEOarekin | AdimenAI",
       "description": "Web orrien diseinua Gipuzkoan, SEOa barne: webgune azkarrak, mugikorrerako egokituak eta zuri deitzeko pentsatuak. Aurrekontu itxia. Deitu 641 195184."
+    }
+  },
+  "home": {
+    "hero": {
+      "phrases": [
+        {
+          "before": "",
+          "word": "Prozesuak",
+          "after": "optimizatzen ditugu"
+        },
+        {
+          "before": "Zure",
+          "word": "marka",
+          "after": "indartzen dugu"
+        },
+        {
+          "before": "Zure",
+          "word": "negozioa",
+          "after": "azkartzen dugu"
+        }
+      ],
+      "full": "Prozesuak optimizatzen ditugu, zure marka indartzen dugu eta zure negozioa azkartzen dugu",
+      "subtitle": "Etorkizuneko industria eraikitzen dugu"
+    },
+    "trust": "Dagoeneko gugan konfiantza duten enpresak",
+    "services": {
+      "badge": "Gure zerbitzuak",
+      "title": "Zer egiten dugu?",
+      "description": "Adimen artifiziala, kudeaketa-softwarea eta neurrira egindako aplikazioak uztartzen ditugu, zure enpresak gutxiago lan egin, gehiago saldu eta urrunago irits dadin.",
+      "chapters": [
+        {
+          "title": "IA bidezko automatizazioa",
+          "description": "Zure ordez erantzun, sailkatu eta erregistratzen duten agenteak, zure ERParekin konektatuta.",
+          "items": [
+            "IA agenteak eta chatbotak",
+            "RPA prozesuen automatizazioa",
+            "SAP, Holded eta Sagerekin integrazioa",
+            "IA pribatua zure zerbitzarian"
+          ]
+        },
+        {
+          "title": "Enpresen digitalizazioa",
+          "description": "Kudeaketa, salmentak eta fakturazioa sistema bakarrean, TicketBAI betez.",
+          "items": [
+            "Kudeaketa-softwarea eta TPVa",
+            "TicketBAI eta faktura elektronikoa",
+            "CRM",
+            "Administrazio publikoak"
+          ]
+        },
+        {
+          "title": "Web eta mugikor aplikazioak",
+          "description": "Neurrira egindako aplikazioak zure bezeroentzat, zure taldearentzat edo zure udalerriarentzat.",
+          "items": [
+            "iOS eta Android appak",
+            "Neurrira egindako web aplikazioak",
+            "Web diseinua SEOrekin",
+            "Online dendak"
+          ]
+        }
+      ]
+    },
+    "process": {
+      "badge": "Nola lan egiten dugu",
+      "title": "Lau urrats argi, letra txikirik gabe",
+      "description": "Badakizu zer egingo dugun, zenbat balio duen eta noiz egongo den prest.",
+      "weeks": "aste",
+      "steps": [
+        {
+          "title": "Doako diagnostikoa",
+          "description": "Deia edo bisita zure instalazioetan."
+        },
+        {
+          "title": "Proposamen itxia",
+          "description": "Prezioa eta epea idatziz."
+        },
+        {
+          "title": "Garapena",
+          "durations": [
+            {
+              "label": "Automatizazio sinplea",
+              "value": "2"
+            },
+            {
+              "label": "Agentea ERPrekin",
+              "value": "4–8"
+            }
+          ]
+        },
+        {
+          "title": "Laguntza eta prestakuntza",
+          "description": "Etengabeko monitorizazioa."
+        }
+      ]
+    },
+    "sectors": {
+      "badge": "Sektoreak",
+      "title": "Lan egiten dugun sektoreak",
+      "items": [
+        {
+          "name": "Industria",
+          "description": "Ekoizpenaren kontrola, mantentze-lanak eta eskaerak zure ERParekin konektatuta."
+        },
+        {
+          "name": "Ostalaritza",
+          "description": "TPVa, erreserbak eta eskaerak berez dabiltzanak, baita puntako orduetan ere."
+        },
+        {
+          "name": "Merkataritza",
+          "description": "Denda fisikoa eta online denda stock, salmenta eta bezero berberekin."
+        },
+        {
+          "name": "Higiezinak",
+          "description": "Leadak, bisitak eta dokumentazioa kudeatuta, paperen atzetik ibili gabe."
+        },
+        {
+          "name": "Tailerrak",
+          "description": "Hitzorduak, aurrekontuak eta bezeroari abisua ibilgailua prest dagoen unean."
+        },
+        {
+          "name": "Sektore publikoa",
+          "description": "Izapide digitalak eta herritarrentzako arreta azkarragoa eta irisgarriagoa."
+        }
+      ]
+    },
+    "blog": {
+      "badge": "Bloga",
+      "title": "IA eta automatizazio bloga",
+      "description": "Ideia praktikoak zure enpresak adimen artifizialarekin eta automatizazioarekin hobeto lan egin dezan.",
+      "button": "Ikusi artikulu guztiak"
     }
   }
 }
