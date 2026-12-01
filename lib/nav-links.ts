@@ -1,4 +1,4 @@
-import { toLocalePath } from "@/lib/locale-path";
+import { toLocaleAnchor, toLocalePath } from "@/lib/locale-path";
 
 export interface NavLink {
   id: string;
@@ -7,7 +7,8 @@ export interface NavLink {
 }
 
 /**
- * Lista única de secciones del sitio. La usan el header y el footer para que
+ * Lista única de secciones del sitio. La web es de una sola página: todos los
+ * enlaces son anclas a secciones de la home. La usan el header y el footer para que
  * ambos menús se mantengan sincronizados.
  *
  * `includeBlog` añade el blog al final. El header lo incluye; el footer lo
@@ -22,17 +23,17 @@ export function buildNavLinks(
     {
       id: "aiAutomation",
       label: t("pillars.aiAutomation"),
-      href: toLocalePath(locale, "/#servicios"),
+      href: toLocaleAnchor(locale, "automatizacion"),
     },
     {
       id: "digitalization",
       label: t("pillars.digitalization"),
-      href: toLocalePath(locale, "/#servicios"),
+      href: toLocaleAnchor(locale, "digitalizacion"),
     },
     {
       id: "apps",
       label: t("pillars.apps"),
-      href: toLocalePath(locale, "/diseno-web"),
+      href: toLocaleAnchor(locale, "apps"),
     },
   ];
 

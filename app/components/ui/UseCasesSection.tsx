@@ -5,6 +5,8 @@ import { useTranslations } from "next-intl";
 import { Bell, Box, FileText, Mail, MessageSquare, Truck, Users, BarChart3, Sparkles } from "lucide-react";
 import { Wrapper } from "../Wrapper";
 import { Card } from "./Card";
+import { highlight } from "./highlight";
+import { revealClass } from "../home/useRevealOnce";
 
 export function UseCasesSection() {
   const t = useTranslations("useCasesSection");
@@ -71,10 +73,10 @@ export function UseCasesSection() {
     return () => observer.disconnect();
   }, []);
 
-  const fadeClass = isVisible ? "animate-hero-fade" : "opacity-0";
+  const fadeClass = revealClass(isVisible);
 
   return (
-    <section id="casos-de-uso" className="border-b border-zinc-200">
+    <section id="automatizaciones" className="border-b border-zinc-200">
       <Wrapper>
         <div
           className="bg-cover bg-center bg-no-repeat bg-white/80 px-4 py-12 sm:px-8 sm:py-16 lg:py-24"
@@ -84,20 +86,20 @@ export function UseCasesSection() {
           <div ref={sectionRef} className="mx-auto max-w-3xl text-center">
             <div
               className={`mb-3 inline-flex items-center justify-center gap-2 text-lg font-semibold ${fadeClass}`}
-              style={{ animationDelay: "0.1s" }}
+              style={{ transitionDelay: "0.1s" }}
             >
              <Sparkles className="h-5 w-5 text-[#6C47FF]" />
               {t("badge")}
             </div>
             <h2
               className={`text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight leading-tight text-balance ${fadeClass}`}
-              style={{ animationDelay: "0.2s" }}
+              style={{ transitionDelay: "0.2s" }}
             >
-              {t("title")}
+              {t.rich("title", { hl: highlight })}
             </h2>
             <p
               className={`mx-auto mt-4 max-w-2xl text-lg leading-tight sm:text-base tracking-tight ${fadeClass}`}
-              style={{ animationDelay: "0.3s" }}
+              style={{ transitionDelay: "0.3s" }}
             >
               {t("description")}
             </p>

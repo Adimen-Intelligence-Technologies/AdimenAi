@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Lato, Inter } from "next/font/google";
+import { Lato, Inter, Playfair_Display } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getLocale, getMessages } from "next-intl/server";
 import { GoogleAnalytics } from "@next/third-parties/google";
@@ -29,8 +29,18 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
 
 const lato = Lato({
   variable: "--font-lato",
-  subsets: ["latin"],
-  weight: ["400", "700"],
+  subsets: ["latin", "latin-ext"],
+  weight: ["300", "400", "700", "900"],
+  style: ["normal", "italic"],
+});
+
+/** Serif en cursiva para las palabras destacadas con degradado (text-brand-gradient) */
+const playfair = Playfair_Display({
+  variable: "--font-playfair",
+  subsets: ["latin", "latin-ext"],
+  weight: ["400", "500"],
+  style: ["italic"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -39,7 +49,7 @@ export const metadata: Metadata = {
     default: SITE_NAME,
     template: `%s | ${SITE_NAME}`,
   },
-  description: "Automatiza su negocio con AdimenAI, la plataforma de inteligencia artificial que transforma sus datos en decisiones inteligentes. Optimiza procesos, mejora la eficiencia y toma decisiones informadas con nuestras soluciones de IA personalizadas.",
+  description: "Automatiza tu negocio con AdimenAI, la plataforma de inteligencia artificial que transforma tus datos en decisiones inteligentes. Optimiza procesos, mejora la eficiencia y toma decisiones informadas con nuestras soluciones de IA personalizadas.",
   openGraph: {
     siteName: SITE_NAME,
     images: [{ url: DEFAULT_OG_IMAGE }],
@@ -55,7 +65,7 @@ export default async function RootLayout({
   const messages = await getMessages();
 
   return (
-    <html lang={locale} className={cn("h-full", "antialiased", lato.variable, "font-sans", inter.variable)}>
+    <html lang={locale} data-scroll-behavior="smooth" className={cn("h-full", "antialiased", lato.variable, playfair.variable, "font-sans", inter.variable)}>
       <body className="min-h-full flex min-h-screen flex-col bg-zinc-50 text-zinc-900 font-sans">
         <JsonLd data={organizationJsonLd} />
         <NextIntlClientProvider locale={locale} messages={messages}>

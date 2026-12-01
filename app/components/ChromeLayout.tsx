@@ -19,7 +19,14 @@ export function ChromeLayout({ children }: ChromeLayoutProps) {
     if (typeof window !== "undefined" && "scrollRestoration" in window.history) {
       window.history.scrollRestoration = "manual";
     }
-    window.scrollTo(0, 0);
+    // Al llegar desde otra página a una sección de la home (/#apps), bajar a ella
+    const id = decodeURIComponent(window.location.hash.slice(1));
+    const target = id ? document.getElementById(id) : null;
+    if (target) {
+      target.scrollIntoView({ behavior: "instant" });
+      return;
+    }
+    window.scrollTo({ top: 0, behavior: "instant" });
   }, [pathname]);
 
   if (isStudioRoute) {

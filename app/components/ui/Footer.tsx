@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useLocale, useTranslations } from "next-intl";
 import { Wrapper } from "../Wrapper";
-import { toLocalePath } from "@/lib/locale-path";
+import { toLocaleAnchor, toLocalePath } from "@/lib/locale-path";
 import { buildNavLinks } from "@/lib/nav-links";
 
 export function Footer() {
@@ -13,11 +13,21 @@ export function Footer() {
   const locale = useLocale();
   const pages = buildNavLinks(locale, tNav);
 
+  // La web es de una sola página: "Explora" baja a cada sección de la home
+  const exploreItems = [
+    { label: t("explore.services"), href: toLocaleAnchor(locale, "servicios") },
+    { label: t("explore.automations"), href: toLocaleAnchor(locale, "automatizaciones") },
+    { label: t("explore.process"), href: toLocaleAnchor(locale, "proceso") },
+    { label: t("explore.sectors"), href: toLocaleAnchor(locale, "sectores") },
+    { label: t("explore.faq"), href: toLocaleAnchor(locale, "faq") },
+    { label: t("explore.contact"), href: toLocaleAnchor(locale, "contacto") },
+  ];
+
   const otherPages = [
-    { label: t("other.blog"), href: toLocalePath(locale, "/blog") },
+    // La página de cookies solo existe en castellano (app/seleccionar-cookies)
     { label: t("other.cookies"), href: "/seleccionar-cookies" },
-    { label: t("other.privacy"), href: "/privacidad" },
-    { label: t("other.terminos"), href: "/terminos" },
+    { label: t("other.privacy"), href: toLocalePath(locale, "/privacidad") },
+    { label: t("other.terminos"), href: toLocalePath(locale, "/terminos") },
   ];
 
   const contactItems = [
@@ -41,7 +51,20 @@ export function Footer() {
             </Link>
           </div>
 
-          <div className="grid flex-1 grid-cols-1 gap-6 sm:grid-cols-3 lg:ml-16">
+          <div className="grid flex-1 grid-cols-1 gap-6 sm:grid-cols-2 lg:ml-16 lg:grid-cols-4">
+            <div>
+              <h3 className="text-xl font-semibold  text-zinc-900">{t("sections.explore")}</h3>
+              <ul className="mt-2 text-base text-zinc-600">
+                {exploreItems.map((item) => (
+                  <li key={item.href}>
+                    <Link href={item.href} className="transition-colors hover:text-black">
+                      {item.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
             <div>
               <h3 className="text-xl font-semibold  text-zinc-900">{t("sections.pages")}</h3>
               <ul className="mt-2 text-base text-zinc-600">
