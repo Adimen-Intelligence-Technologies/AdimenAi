@@ -2,6 +2,7 @@ import { Wrapper } from "@/app/components/Wrapper";
 import { HeroBackgroundImage } from "@/app/components/ui/HeroBackgroundImage";
 import { JsonLd } from "@/app/components/seo/JsonLd";
 import { getLocale, getTranslations } from "next-intl/server";
+import { getContactSettings } from "@/lib/site-content";
 import type { Metadata } from "next";
 import type { AppLocale } from "@/i18n/routing";
 import { buildMetadata, buildBreadcrumbJsonLd, SITE_NAME } from "@/lib/seo";
@@ -22,6 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function LocalePrivacidadPage() {
+  const { email } = await getContactSettings();
   const locale = (await getLocale()) as AppLocale;
   const t = await getTranslations("privacyPage");
   const tSeo = await getTranslations({ locale, namespace: "seo.privacidad" });
@@ -65,7 +67,7 @@ export default async function LocalePrivacidadPage() {
                   <h2 className="text-xl font-semibold text-black">1. Responsable del tratamiento</h2>
                   <p className="mt-2">
                     Adimen Intelligence Technologies S.L. (en adelante, AdimenAI), con correo electrónico de contacto{" "}
-                    <a href="mailto:info@adimenai.com" className="text-[#6C47FF] hover:underline">info@adimenai.com</a>, es la entidad responsable del tratamiento de los datos personales que facilites a través de este sitio web.
+                    <a href={`mailto:${email}`} className="text-[#6C47FF] hover:underline">{email}</a>, es la entidad responsable del tratamiento de los datos personales que facilites a través de este sitio web.
                   </p>
                 </div>
 
@@ -139,7 +141,7 @@ export default async function LocalePrivacidadPage() {
                   </ul>
                   <p className="mt-2">
                     Para ejercer tus derechos, escribe a{" "}
-                    <a href="mailto:info@adimenai.com" className="text-[#6C47FF] hover:underline">info@adimenai.com</a>. Si consideras que no hemos atendido tus derechos, puedes presentar una reclamación ante la Autoridad de Control competente (AEPD en España).
+                    <a href={`mailto:${email}`} className="text-[#6C47FF] hover:underline">{email}</a>. Si consideras que no hemos atendido tus derechos, puedes presentar una reclamación ante la Autoridad de Control competente (AEPD en España).
                   </p>
                 </div>
 

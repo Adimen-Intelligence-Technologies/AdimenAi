@@ -8,7 +8,7 @@
     "herrikonektAppsDesc": "Gestiona tu negocio desde cualquier lugar",
     "herrikonektAppsAndroid": "App Android",
     "herrikonektAppsIos": "App iOS",
-    "blog": "Blog",
+    "projects": "Proyectos",
     "contact": "Contactar",
     "menu": "Menú",
     "openMenu": "Abrir menú",
@@ -193,7 +193,7 @@
     "email": "Email",
     "emailPlaceholder": "jane@empresa.com",
     "phone": "Teléfono",
-    "phonePlaceholder": "+34 641 195184",
+    "phonePlaceholder": "{phone}",
     "subject": "Asunto",
     "subjectPlaceholder": "Selecciona un asunto...",
     "subjectOtherGroup": "Otro",
@@ -233,16 +233,17 @@
     "title": "Hostelería",
     "subtitle": "Puntos de venta (TPV), Comanderos electrónicos, Kioscos autoservicio, balanzas electrónicas, robots de cocina, Pantallas electrónicas, software de gestión... Descubre todos nuestros productos."
   },
-  "blogPage": {
-    "eyebrow": "Blog",
-    "title": "Blog de IA y automatización",
-    "description": "Descubre contenido pensado para impulsar tu negocio con agentes inteligentes y automatización."
+  "projectsPage": {
+    "eyebrow": "Proyectos",
+    "title": "Nuestros proyectos",
+    "description": "Algunos de los trabajos que hemos hecho para empresas como la tuya: automatización con IA, webs, TPV, apps y más.",
+    "empty": "Todavía no hay proyectos publicados. Vuelve pronto."
   },
-  "blogPost": {
-    "back": "Volver al blog",
-    "readingTime": "{minutes} min de lectura",
-    "related": "Artículos relacionados",
-    "allPosts": "Ver todos los artículos",
+  "projectPage": {
+    "breadcrumb": "Proyectos",
+    "back": "Volver a proyectos",
+    "related": "Otros proyectos",
+    "allProjects": "Ver todos los proyectos",
     "contactBadge": "¿Te encaja en tu empresa?",
     "contactTitle": "Hablemos de tu caso",
     "contactDescription": "Cuéntanos qué quieres mejorar y te respondemos en menos de 24 horas."
@@ -254,7 +255,7 @@
       "title": "Webs que convierten visitas en",
       "titleHighlight": "clientes",
       "description": "Diseñamos páginas web rápidas, atractivas y preparadas para aparecer en Google. Para que quien busca lo que haces te encuentre… y te llame.",
-      "ctaCall": "Llámanos: 641 195184",
+      "ctaCall": "Llámanos: {phone}",
       "ctaQuote": "Pide presupuesto gratis",
       "trust": [
         "Presupuesto cerrado, sin sorpresas",
@@ -386,8 +387,6 @@
       "description": "Todas incluyen diseño a medida, SEO, versión móvil y contacto directo. Te damos un presupuesto cerrado según lo que necesites.",
       "recommended": "Recomendada",
       "cta": "Pedir presupuesto",
-      "priceNote": "¿Quieres hacerte una idea de precios?",
-      "priceGuide": "Lee nuestra guía: cuánto cuesta una web en 2026",
       "items": [
         {
           "name": "Web corporativa",
@@ -427,11 +426,7 @@
     "cta": {
       "title": "¿Hablamos de tu nueva web?",
       "description": "Cuéntanos qué necesitas en una llamada y te decimos cómo lo haríamos y cuánto costaría. Sin compromiso.",
-      "button": "Llamar al 641 195184"
-    },
-    "related": {
-      "badge": "Blog",
-      "title": "Antes de decidir, échale un ojo a esto"
+      "button": "Llamar al {phone}"
     },
     "faq": {
       "badge": "Preguntas frecuentes",
@@ -442,7 +437,7 @@
       "items": [
         {
           "question": "¿Cuánto cuesta una página web?",
-          "answer": "Depende del tipo de web y de lo que incluya. Tras una primera llamada te damos un presupuesto cerrado, sin costes ocultos. Si quieres una referencia, en nuestro blog tienes una guía con los precios del mercado en 2026."
+          "answer": "Depende del tipo de web y de lo que incluya. Tras una primera llamada te damos un presupuesto cerrado, sin costes ocultos."
         },
         {
           "question": "¿Cuánto se tarda en hacer una web?",
@@ -475,7 +470,6 @@
       "explore": "Explora"
     },
     "other": {
-      "blog": "Blog",
       "cookies": "Cookies",
       "privacy": "Política de privacidad",
       "terminos": "Términos y condiciones"
@@ -494,9 +488,9 @@
       "title": "AdimenAI | Automatización con IA y soluciones 360° para tu negocio",
       "description": "Automatizaciones de IA industriales, software de gestión empresarial, ecommerce, páginas web, branding, apps móviles, TPV, gestión de redes sociales y publicidad. Todo en un solo lugar."
     },
-    "blog": {
-      "title": "Blog de IA y automatización | AdimenAI",
-      "description": "Descubre contenido pensado para impulsar tu negocio con agentes inteligentes y automatización."
+    "projects": {
+      "title": "Proyectos | AdimenAI",
+      "description": "Proyectos de automatización con IA, páginas web, TPV, apps y branding que hemos hecho para empresas como la tuya."
     },
     "contacto": {
       "title": "Contacto | AdimenAI",
@@ -516,7 +510,7 @@
     },
     "webDesign": {
       "title": "Diseño de páginas web en Gipuzkoa con SEO | AdimenAI",
-      "description": "Diseño de páginas web en Gipuzkoa con SEO incluido: webs rápidas, adaptadas a móvil y pensadas para que te llamen. Presupuesto cerrado. Llama al 641 195184."
+      "description": "Diseño de páginas web en Gipuzkoa con SEO incluido: webs rápidas, adaptadas a móvil y pensadas para que te llamen. Presupuesto cerrado. Llama al {phone}."
     }
   },
   "home": {
@@ -642,11 +636,11 @@
         }
       ]
     },
-    "blog": {
-      "badge": "Blog",
-      "title": "Blog de IA y <hl>automatización</hl>",
-      "description": "Ideas prácticas para que tu empresa trabaje mejor con inteligencia artificial y automatización.",
-      "button": "Ver todos los artículos"
+    "projects": {
+      "badge": "Proyectos",
+      "title": "Nuestros <hl>proyectos</hl>",
+      "description": "Algunos de los trabajos que hemos hecho para empresas como la tuya.",
+      "button": "Ver todos los proyectos"
     }
   }
 }

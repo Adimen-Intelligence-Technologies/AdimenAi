@@ -11,13 +11,13 @@ export interface NavLink {
  * enlaces son anclas a secciones de la home. La usan el header y el footer para que
  * ambos menús se mantengan sincronizados.
  *
- * `includeBlog` añade el blog al final. El header lo incluye; el footer lo
- * muestra en el bloque "Otras páginas".
+ * `includeProjects` añade la página de proyectos al final. El header lo incluye;
+ * el footer la muestra en el bloque "Otras páginas".
  */
 export function buildNavLinks(
   locale: string,
   t: (key: string) => string,
-  includeBlog = false,
+  includeProjects = false,
 ): NavLink[] {
   const links: NavLink[] = [
     {
@@ -37,11 +37,11 @@ export function buildNavLinks(
     },
   ];
 
-  if (includeBlog) {
+  if (includeProjects) {
     links.push({
-      id: "blog",
-      label: t("blog"),
-      href: toLocalePath(locale, "/blog"),
+      id: "projects",
+      label: t("projects"),
+      href: toLocalePath(locale, "/proyectos"),
     });
   }
 

@@ -1,7 +1,9 @@
 import { Wrapper } from "../components/Wrapper";
 import { getTranslations } from "next-intl/server";
+import { getContactSettings } from "@/lib/site-content";
 
 export default async function PrivacidadPage() {
+  const { email } = await getContactSettings();
   const t = await getTranslations("privacyPage");
 
   return (
@@ -40,7 +42,7 @@ export default async function PrivacidadPage() {
                   <h2 className="text-xl font-semibold text-black">1. Responsable del tratamiento</h2>
                   <p className="mt-2">
                     Adimen Intelligence Technologies S.L. (en adelante, AdimenAI), con correo electrónico de contacto{" "}
-                    <a href="mailto:info@adimenai.com" className="text-[#6C47FF] hover:underline">info@adimenai.com</a>, es la entidad responsable del tratamiento de los datos personales que facilites a través de este sitio web.
+                    <a href={`mailto:${email}`} className="text-[#6C47FF] hover:underline">{email}</a>, es la entidad responsable del tratamiento de los datos personales que facilites a través de este sitio web.
                   </p>
                 </div>
 
@@ -114,7 +116,7 @@ export default async function PrivacidadPage() {
                   </ul>
                   <p className="mt-2">
                     Para ejercer tus derechos, escribe a{" "}
-                    <a href="mailto:info@adimenai.com" className="text-[#6C47FF] hover:underline">info@adimenai.com</a>. Si consideras que no hemos atendido tus derechos, puedes presentar una reclamación ante la Autoridad de Control competente (AEPD en España).
+                    <a href={`mailto:${email}`} className="text-[#6C47FF] hover:underline">{email}</a>. Si consideras que no hemos atendido tus derechos, puedes presentar una reclamación ante la Autoridad de Control competente (AEPD en España).
                   </p>
                 </div>
 

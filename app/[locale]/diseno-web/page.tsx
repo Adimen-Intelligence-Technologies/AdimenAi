@@ -3,13 +3,13 @@ import type { Metadata } from "next";
 import type { AppLocale } from "@/i18n/routing";
 import { buildMetadata, buildBreadcrumbJsonLd, SITE_NAME, SITE_URL } from "@/lib/seo";
 import { toLocalePath } from "@/lib/locale-path";
+import { getContactSettings, phoneToE164, phoneWithoutPrefix } from "@/lib/site-content";
 import { JsonLd } from "@/app/components/seo/JsonLd";
 import { WebDesignHero } from "@/app/components/web-design/WebDesignHero";
 import { WebDesignPainPoints } from "@/app/components/web-design/WebDesignPainPoints";
 import { WebDesignFeatures } from "@/app/components/web-design/WebDesignFeatures";
 import { WebDesignProcess } from "@/app/components/web-design/WebDesignProcess";
 import { WebDesignPlans } from "@/app/components/web-design/WebDesignPlans";
-import { WebDesignRelatedPosts } from "@/app/components/web-design/WebDesignRelatedPosts";
 import { SerpMockup } from "@/app/components/web-design/SerpMockup";
 import { InfoSection } from "@/app/components/ui/InfoSection";
 import { CtaSection } from "@/app/components/ui/CtaSection";
@@ -17,8 +17,6 @@ import { FaqSection } from "@/app/components/ui/FaqSection";
 import { ContactBlock } from "@/app/components/ui/ContactBlock";
 
 const PATH = "/diseno-web";
-const PRICE_GUIDE_SLUG = "cuanto-cuesta-pagina-web-espana-2026";
-const RELATED_POST_SLUGS = [PRICE_GUIDE_SLUG, "web-seo-local-roto", "agencia-seo-gipuzkoa-elegir"];
 const FAQ_COUNT = 6;
 
 type Props = {
@@ -32,7 +30,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     locale: locale as AppLocale,
     path: PATH,
     title: t("title"),
-    description: t("description"),
+    description: t("description", { phone: phoneWithoutPrefix((await getContactSettings()).phone) }),
   });
 }
 
@@ -41,6 +39,7 @@ export default async function WebDesignPage({ params }: Props) {
   const locale = rawLocale as AppLocale;
   const t = await getTranslations({ locale, namespace: "webDesignPage" });
   const tSeo = await getTranslations({ locale, namespace: "seo.webDesign" });
+  const contact = await getContactSettings();
 
   const breadcrumbJsonLd = buildBreadcrumbJsonLd(locale, [
     { name: SITE_NAME, path: "/" },
@@ -52,14 +51,14 @@ export default async function WebDesignPage({ params }: Props) {
     "@type": "Service",
     name: t("breadcrumb"),
     serviceType: t("breadcrumb"),
-    description: tSeo("description"),
+    description: tSeo("description", { phone: phoneWithoutPrefix(contact.phone) }),
     url: `${SITE_URL}${toLocalePath(locale, PATH)}`,
     provider: {
       "@type": "Organization",
       name: SITE_NAME,
       url: SITE_URL,
-      telephone: "+34641195184",
-      email: "info@adimenai.com",
+      telephone: phoneToE164(contact.phone),
+      email: contact.email,
     },
     areaServed: [
       { "@type": "AdministrativeArea", name: "Gipuzkoa" },
@@ -100,9 +99,8 @@ export default async function WebDesignPage({ params }: Props) {
         buttonHref="#contacto"
       />
       <WebDesignProcess />
-      <WebDesignPlans priceGuideSlug={PRICE_GUIDE_SLUG} />
+      <WebDesignPlans />
       <CtaSection namespace="webDesignPage.cta" id="llamanos" />
-      <WebDesignRelatedPosts locale={locale} slugs={RELATED_POST_SLUGS} />
       <FaqSection namespace="webDesignPage.faq" count={FAQ_COUNT} />
       <ContactBlock defaultSubject="web-presence" />
     </div>

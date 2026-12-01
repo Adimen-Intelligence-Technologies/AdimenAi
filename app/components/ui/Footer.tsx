@@ -10,6 +10,7 @@ import { buildNavLinks } from "@/lib/nav-links";
 export function Footer() {
   const t = useTranslations("footerSection");
   const tNav = useTranslations("nav");
+  const tContact = useTranslations("contact");
   const locale = useLocale();
   const pages = buildNavLinks(locale, tNav);
 
@@ -24,6 +25,7 @@ export function Footer() {
   ];
 
   const otherPages = [
+    { label: tNav("projects"), href: toLocalePath(locale, "/proyectos") },
     // La página de cookies solo existe en castellano (app/seleccionar-cookies)
     { label: t("other.cookies"), href: "/seleccionar-cookies" },
     { label: t("other.privacy"), href: toLocalePath(locale, "/privacidad") },
@@ -31,8 +33,8 @@ export function Footer() {
   ];
 
   const contactItems = [
-    { label: "info@adimenai.com", href: "mailto:info@adimenai.com" },
-    { label: "+34 641 195184", href: "tel:+34641195184" },
+    { label: tContact("email"), href: `mailto:${tContact("email")}` },
+    { label: tContact("phone"), href: tContact("phoneHref") },
   ];
 
   return (

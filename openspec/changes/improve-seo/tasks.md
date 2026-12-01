@@ -10,7 +10,7 @@
 ## 2. Sitemap and robots
 
 - [ ] 2.1 Diagnose why the current `next-sitemap` run produces an empty `sitemapindex` (check `.next` route manifest output for the `[locale]` App Router structure).
-- [ ] 2.2 Update `next-sitemap.config.js` to reliably enumerate every public route × `routing.locales` (via `additionalPaths` if default discovery can't be made to work), including dynamically fetching published blog post slugs from Sanity, and to use the canonical `www` host from `lib/seo.ts` for `siteUrl` and `alternateRefs`.
+- [ ] 2.2 Update `next-sitemap.config.js` to reliably enumerate every public route × `routing.locales` (via `additionalPaths` if default discovery can't be made to work), including reading the blog post slugs from `blogs/`, and to use the canonical `www` host from `lib/seo.ts` for `siteUrl` and `alternateRefs`.
 - [ ] 2.3 Update `robotsTxtOptions` / the `Host:` line to match the canonical `www` host.
 - [ ] 2.4 Run `next build` locally and confirm the regenerated `public/sitemap.xml` lists every route/locale combination with correct `hreflang`, and `public/robots.txt`'s `Sitemap:` line matches.
 - [ ] 2.5 Deploy to preview and confirm `https://<preview-url>/sitemap.xml` is non-empty.

@@ -5,6 +5,10 @@ import createNextIntlPlugin from 'next-intl/plugin';
 const withNextIntl = createNextIntlPlugin('./i18n.ts');
 
 const nextConfig: NextConfig = {
+  images: {
+    // Project images uploaded through the MCP server (Vercel Blob, public store).
+    remotePatterns: [{ protocol: "https", hostname: "*.public.blob.vercel-storage.com" }],
+  },
   turbopack: {
     root: path.resolve(__dirname),
   },
@@ -17,6 +21,9 @@ const nextConfig: NextConfig = {
       // read as a canonical move by search engines.
       { source: '/en', destination: '/', statusCode: 301 },
       { source: '/en/:path*', destination: '/:path*', statusCode: 301 },
+      // The blog became the projects section: old blog URLs (posts no longer exist) go to the list.
+      { source: '/blog/:path*', destination: '/proyectos', statusCode: 301 },
+      { source: '/eu/blog/:path*', destination: '/eu/proyectos', statusCode: 301 },
     ];
   },
   // WebMCP origin trial token (https://developer.chrome.com/origintrials), see app/components/WebMcpTools.tsx.
