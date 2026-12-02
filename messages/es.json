@@ -46,7 +46,8 @@
       "aiAutomation": "Automatización con IA",
       "digitalization": "Digitalización de empresas",
       "apps": "Apps web y móviles"
-    }
+    },
+    "training": "Formación IA"
   },
   "language": {
     "switch": "Cambiar idioma",
@@ -511,6 +512,10 @@
     "webDesign": {
       "title": "Diseño de páginas web en Gipuzkoa con SEO | AdimenAI",
       "description": "Diseño de páginas web en Gipuzkoa con SEO incluido: webs rápidas, adaptadas a móvil y pensadas para que te llamen. Presupuesto cerrado. Llama al {phone}."
+    },
+    "formacion": {
+      "title": "Formación en IA para empresas en el País Vasco | AdimenAI",
+      "description": "Cursos de IA para empresas: ChatGPT, Claude, Gemini, Copilot, agentes y n8n. Presencial en el País Vasco o en remoto. Bonificable por FUNDAE."
     }
   },
   "home": {
@@ -570,6 +575,16 @@
             "Diseño web con SEO",
             "Tiendas online"
           ]
+        },
+        {
+          "title": "Formación en IA",
+          "description": "Cursos para que tu equipo use la IA con criterio: ChatGPT, Claude, Gemini, Copilot, agentes y n8n. Presencial, remoto o mixto.",
+          "items": [
+            "14 paquetes por áreas",
+            "Contenidos, taller y resultado en cada paquete",
+            "Bonificable por FUNDAE"
+          ],
+          "linkLabel": "Ver formación en IA"
         }
       ]
     },
@@ -641,6 +656,461 @@
       "title": "Nuestros <hl>proyectos</hl>",
       "description": "Algunos de los trabajos que hemos hecho para empresas como la tuya.",
       "button": "Ver todos los proyectos"
+    }
+  },
+  "formacionPage": {
+    "breadcrumb": "Formación en IA",
+    "hero": {
+      "eyebrow": "Formación en IA para empresas",
+      "title": "Forma a tu equipo en <hl>IA</hl> y ahorra horas cada semana",
+      "subtitle": "Cursos prácticos de ChatGPT, Claude, Gemini, Copilot, agentes y n8n, pensados para el trabajo real de tu empresa. Presencial en el País Vasco o en remoto, y bonificable por FUNDAE.",
+      "cta": "Reserva tu diagnóstico gratuito"
+    },
+    "why": {
+      "badge": "Por qué ahora",
+      "title": "La IA ya está en tu sector. <hl>Tu equipo</hl> tiene que saber usarla",
+      "items": [
+        {
+          "title": "La IA ya está aquí",
+          "text": "Tus clientes, competidores y proveedores ya la usan. Quien no la conoce pierde ritmo."
+        },
+        {
+          "title": "Horas cada semana",
+          "text": "Tareas repetitivas como correos, informes o datos se pueden hacer en una fracción del tiempo."
+        },
+        {
+          "title": "Riesgo sin pautas",
+          "text": "Sin normas claras, cada persona usa la IA a su manera: se filtran datos y se toman decisiones sin revisar."
+        },
+        {
+          "title": "Reglamento Europeo de IA",
+          "text": "El artículo 4 del Reglamento Europeo de IA exige a las empresas garantizar que su personal tenga conocimientos suficientes sobre IA. Es una obligación, no una opción."
+        }
+      ]
+    },
+    "tools": {
+      "badge": "Herramientas",
+      "title": "Las herramientas con las que <hl>formamos</hl>",
+      "description": "Trabajamos con las herramientas que usan las empresas hoy y elegimos la que encaja con cada equipo y cada proceso.",
+      "items": [
+        {
+          "name": "Claude",
+          "text": "Proyectos, documentos largos y análisis con criterio. Ideal para redactar, revisar y resumir información compleja."
+        },
+        {
+          "name": "ChatGPT",
+          "text": "El asistente más extendido. Útil para redactar, investigar, crear contenido y automatizar tareas del día a día."
+        },
+        {
+          "name": "Gemini",
+          "text": "Integrado con Google Workspace: Gmail, Docs, Sheets y Drive."
+        },
+        {
+          "name": "Copilot",
+          "text": "Integrado con Microsoft 365: Word, Excel, Outlook y Teams."
+        },
+        {
+          "name": "Grok",
+          "text": "Asistente de xAI integrado en X. Útil para seguir tendencias y monitorizar la conversación pública."
+        },
+        {
+          "name": "n8n",
+          "text": "Plataforma para conectar aplicaciones y crear flujos automáticos, con control total de tus datos."
+        },
+        {
+          "name": "Supabase",
+          "text": "Base de datos y backend para guardar la información de tus herramientas y aplicaciones con IA."
+        },
+        {
+          "name": "Lovable",
+          "text": "Creación de aplicaciones y prototipos web a partir de una descripción, para validar ideas rápido."
+        }
+      ]
+    },
+    "packages": {
+      "badge": "Paquetes",
+      "title": "14 paquetes formativos, <hl>por áreas</hl>",
+      "description": "Cada paquete indica horas, nivel y a quién va dirigido. El desplegable incluye los contenidos, el taller práctico y el resultado esperado.",
+      "labels": {
+        "hours": "horas",
+        "level": "Nivel",
+        "audience": "Dirigido a",
+        "contents": "Contenidos",
+        "workshop": "Taller",
+        "result": "Resultado",
+        "toggle": "Ver contenidos, taller y resultado"
+      },
+      "groups": [
+        {
+          "id": "fundamentos",
+          "title": "Fundamentos y seguridad",
+          "items": [
+            {
+              "name": "IA para directivos",
+              "hours": "8",
+              "level": "Inicial",
+              "audience": "Dirección y mandos intermedios que quieren entender qué puede aportar la IA a su empresa.",
+              "contents": [
+                "Qué es la IA generativa y qué no es",
+                "Casos de uso por función de la empresa",
+                "Cómo priorizar proyectos y medir el retorno"
+              ],
+              "workshop": "Mapa de oportunidades de IA para tu empresa",
+              "result": "Una lista priorizada de 3 casos de uso con impacto y coste estimados."
+            },
+            {
+              "name": "Uso seguro y responsable de la IA",
+              "hours": "6",
+              "level": "Inicial",
+              "audience": "Toda la plantilla. Imprescindible para cumplir el Reglamento Europeo de IA y el RGPD.",
+              "contents": [
+                "Riesgos: datos personales, secretos empresariales y errores de la IA",
+                "Qué información no debe introducirse en una IA",
+                "Política de uso interno y revisión humana"
+              ],
+              "workshop": "Redacción de una política de uso de IA para tu empresa",
+              "result": "Un documento de uso aceptable y una plantilla de formación para el equipo."
+            },
+            {
+              "name": "Prompting profesional",
+              "hours": "6",
+              "level": "Inicial",
+              "audience": "Cualquier persona que use IA a diario y quiera mejores resultados.",
+              "contents": [
+                "Estructura de un buen prompt",
+                "Contexto, ejemplos y formato de salida",
+                "Comparación entre ChatGPT, Claude, Gemini, Copilot y Grok"
+              ],
+              "workshop": "Biblioteca de prompts para tus tareas habituales",
+              "result": "Un conjunto de 10 prompts probados para tu trabajo."
+            }
+          ]
+        },
+        {
+          "id": "asistentes",
+          "title": "Asistentes de IA",
+          "items": [
+            {
+              "name": "ChatGPT para equipos",
+              "hours": "8",
+              "level": "Inicial",
+              "audience": "Equipos de administración, marketing y ventas que quieren ganar tiempo en textos y análisis.",
+              "contents": [
+                "Chats, proyectos y GPT personalizados",
+                "Análisis de documentos, hojas de cálculo e imágenes",
+                "Buenas prácticas de privacidad en la versión para empresas"
+              ],
+              "workshop": "Creación de un asistente propio para una tarea de tu departamento",
+              "result": "Un GPT en funcionamiento y el equipo con pautas de uso."
+            },
+            {
+              "name": "Claude para equipos",
+              "hours": "8",
+              "level": "Inicial",
+              "audience": "Equipos que trabajan con documentos largos, contratos, informes o propuestas.",
+              "contents": [
+                "Proyectos con documentos de referencia",
+                "Revisión y resumen de informes largos",
+                "Redacción de propuestas con el tono de tu empresa"
+              ],
+              "workshop": "Revisión de un documento real de tu empresa con Claude",
+              "result": "Un flujo de trabajo documentado para tus informes o propuestas."
+            },
+            {
+              "name": "Gemini y Google Workspace",
+              "hours": "6",
+              "level": "Inicial",
+              "audience": "Empresas que trabajan con Gmail, Docs, Sheets y Drive.",
+              "contents": [
+                "Gemini en Gmail, Docs y Sheets",
+                "Resumen de reuniones y de hojas de cálculo",
+                "Organización de archivos en Drive"
+              ],
+              "workshop": "Automatizar un informe mensual en Sheets con Gemini",
+              "result": "Plantillas de Docs y Sheets que el equipo puede reutilizar."
+            },
+            {
+              "name": "Microsoft Copilot en Microsoft 365",
+              "hours": "6",
+              "level": "Inicial",
+              "audience": "Empresas que trabajan con Word, Excel, Outlook y Teams.",
+              "contents": [
+                "Copilot en Word, Excel y PowerPoint",
+                "Resumen de correos y de reuniones de Teams",
+                "Límites y permisos de Copilot en la empresa"
+              ],
+              "workshop": "Preparar una presentación y un análisis de datos con Copilot",
+              "result": "Rutinas de trabajo en Microsoft 365 con IA."
+            }
+          ]
+        },
+        {
+          "id": "agentes",
+          "title": "Agentes y automatización",
+          "items": [
+            {
+              "name": "Agentes de IA para empresas",
+              "hours": "12",
+              "level": "Intermedio",
+              "audience": "Empresas que quieren que la IA ejecute tareas completas: atender, clasificar o responder.",
+              "contents": [
+                "Qué es un agente y en qué se diferencia de un chatbot",
+                "Herramientas, permisos y límites",
+                "Supervisión humana y registro de acciones"
+              ],
+              "workshop": "Diseño de un agente para una tarea real de tu empresa",
+              "result": "Especificación de un agente lista para construir y probar."
+            },
+            {
+              "name": "Automatización con n8n",
+              "hours": "12",
+              "level": "Intermedio",
+              "audience": "Equipos técnicos o de operaciones que quieren conectar sus aplicaciones.",
+              "contents": [
+                "Nodos, disparadores y flujos",
+                "Conexión con correo, hojas de cálculo y CRM",
+                "Uso de IA dentro de los flujos"
+              ],
+              "workshop": "Automatizar la entrada de pedidos o solicitudes",
+              "result": "Un flujo automático en funcionamiento en tu empresa."
+            },
+            {
+              "name": "Datos e IA con Supabase",
+              "hours": "8",
+              "level": "Avanzado",
+              "audience": "Equipos que necesitan guardar y consultar datos de sus herramientas de IA.",
+              "contents": [
+                "Tablas, usuarios y permisos",
+                "Conexión con aplicaciones y automatizaciones",
+                "Buenas prácticas de seguridad"
+              ],
+              "workshop": "Diseñar la base de datos de un proceso de tu empresa",
+              "result": "Una base de datos sencilla y segura conectada a tus herramientas."
+            },
+            {
+              "name": "Prototipos con Lovable",
+              "hours": "8",
+              "level": "Inicial",
+              "audience": "Personas con ideas de producto o herramientas internas que quieren probarlas rápido.",
+              "contents": [
+                "Describir una aplicación para crearla",
+                "Revisión, pruebas y publicación",
+                "Cuándo conviene y cuándo no"
+              ],
+              "workshop": "Prototipo de una herramienta interna de tu equipo",
+              "result": "Un prototipo funcional para validar la idea."
+            }
+          ]
+        },
+        {
+          "id": "areas",
+          "title": "IA por área",
+          "items": [
+            {
+              "name": "IA para administración y finanzas",
+              "hours": "8",
+              "level": "Intermedio",
+              "audience": "Departamentos de administración, contabilidad y facturación.",
+              "contents": [
+                "Clasificación y extracción de datos de facturas",
+                "Informes y análisis con hojas de cálculo",
+                "Controles y revisión humana"
+              ],
+              "workshop": "Automatizar un proceso administrativo repetitivo",
+              "result": "Un proceso documentado y parcialmente automatizado."
+            },
+            {
+              "name": "IA para marketing y ventas",
+              "hours": "8",
+              "level": "Intermedio",
+              "audience": "Equipos comerciales y de marketing que producen contenido y buscan clientes.",
+              "contents": [
+                "Contenido para web, redes y campañas",
+                "Preparación de propuestas y seguimiento de contactos",
+                "Análisis de resultados"
+              ],
+              "workshop": "Plan de contenidos del trimestre con IA",
+              "result": "Calendario de contenidos y plantillas de propuesta."
+            },
+            {
+              "name": "IA para atención al cliente",
+              "hours": "8",
+              "level": "Intermedio",
+              "audience": "Equipos de atención, soporte y postventa.",
+              "contents": [
+                "Respuestas y plantillas con el tono de tu marca",
+                "Clasificación de consultas",
+                "Cuándo pasar la consulta a una persona"
+              ],
+              "workshop": "Diseño de un flujo de atención con IA y escalado",
+              "result": "Plantillas de respuesta y criterios de escalado."
+            }
+          ]
+        }
+      ]
+    },
+    "packs": {
+      "badge": "Packs recomendados",
+      "title": "Empieza por el <hl>pack</hl> que encaja con tu empresa",
+      "description": "Combinaciones de paquetes pensadas para cada etapa. Las ajustamos en el diagnóstico gratuito.",
+      "labels": {
+        "includes": "Incluye",
+        "forWhom": "Para quién es"
+      },
+      "items": [
+        {
+          "name": "Pack Arranque",
+          "includes": [
+            "IA para directivos",
+            "Uso seguro y responsable de la IA",
+            "Prompting profesional"
+          ],
+          "audience": "Empresas que empiezan con la IA y necesitan criterio y pautas comunes."
+        },
+        {
+          "name": "Pack Asistentes",
+          "includes": [
+            "ChatGPT para equipos",
+            "Claude para equipos",
+            "Microsoft Copilot en Microsoft 365"
+          ],
+          "audience": "Equipos que ya usan IA de forma suelta y quieren aprovecharla de verdad."
+        },
+        {
+          "name": "Pack Productividad",
+          "includes": [
+            "Gemini y Google Workspace",
+            "Prompting profesional",
+            "IA para administración y finanzas"
+          ],
+          "audience": "Equipos administrativos que quieren ganar horas en tareas de oficina."
+        },
+        {
+          "name": "Pack Automatización",
+          "includes": [
+            "Automatización con n8n",
+            "Agentes de IA para empresas",
+            "Datos e IA con Supabase"
+          ],
+          "audience": "Empresas técnicas o de operaciones con procesos repetitivos y sistemas conectados."
+        },
+        {
+          "name": "Pack Comercial",
+          "includes": [
+            "IA para marketing y ventas",
+            "IA para atención al cliente",
+            "ChatGPT para equipos"
+          ],
+          "audience": "Equipos comerciales, de marketing y de atención al cliente."
+        },
+        {
+          "name": "Pack Transformación",
+          "includes": [
+            "IA para directivos",
+            "Agentes de IA para empresas",
+            "Prototipos con Lovable"
+          ],
+          "audience": "Dirección que quiere un plan completo de adopción de IA en la empresa."
+        }
+      ]
+    },
+    "modes": {
+      "badge": "Modalidades",
+      "title": "Elige cómo <hl>formamos</hl> a tu equipo",
+      "items": [
+        {
+          "title": "Presencial",
+          "text": "En tu empresa o en un espacio de formación en el País Vasco. Práctica en directo con los equipos."
+        },
+        {
+          "title": "Remoto",
+          "text": "Sesiones en directo por videollamada, con práctica guiada y material descargable. Ideal para equipos repartidos."
+        },
+        {
+          "title": "Mixto",
+          "text": "Combina sesiones presenciales para la práctica con sesiones remotas para repasar y aplicar lo aprendido."
+        },
+        {
+          "title": "Mentoría",
+          "text": "Acompañamiento personalizado durante semanas para aplicar la IA a tus procesos reales, con seguimiento de resultados."
+        }
+      ]
+    },
+    "fundae": {
+      "badge": "Bonificable",
+      "title": "Formación <hl>bonificable por FUNDAE</hl>",
+      "text": "Las empresas pueden bonificar esta formación a través de FUNDAE con el crédito de formación de su cuenta de cotización. En el diagnóstico gratuito revisamos qué paquetes encajan con el crédito disponible de tu empresa."
+    },
+    "method": {
+      "badge": "Metodología",
+      "title": "Cinco pasos, de la idea a la <hl>práctica</hl>",
+      "steps": [
+        {
+          "title": "Diagnóstico",
+          "text": "Hablamos de tu empresa, tus procesos y tus objetivos. Es gratuito y dura 45 minutos."
+        },
+        {
+          "title": "Plan a medida",
+          "text": "Elegimos paquetes, modalidad y calendario según tu equipo y tus necesidades."
+        },
+        {
+          "title": "Formación práctica",
+          "text": "Sesiones con ejemplos de tu sector y ejercicios sobre tus propias tareas."
+        },
+        {
+          "title": "Aplicación en tu trabajo",
+          "text": "Entre sesiones, cada persona aplica lo aprendido a un caso real."
+        },
+        {
+          "title": "Seguimiento",
+          "text": "Revisamos resultados, resolvemos dudas y ajustamos el plan para que la formación se mantenga."
+        }
+      ],
+      "receives": {
+        "title": "Qué recibe la empresa",
+        "items": [
+          "Formación impartida por profesionales que usan la IA en proyectos reales",
+          "Material y plantillas para cada paquete",
+          "Pautas de uso seguro de la IA para toda la plantilla",
+          "Certificado de asistencia por participante",
+          "Informe de seguimiento con los siguientes pasos"
+        ]
+      }
+    },
+    "faq": {
+      "badge": "Preguntas frecuentes",
+      "title": "Lo que nos preguntan <hl>antes de empezar</hl>",
+      "items": [
+        {
+          "question": "¿Necesitamos conocimientos previos de IA?",
+          "answer": "No. Los paquetes de nivel inicial parten de cero. Los de nivel intermedio piden haber usado alguna herramienta de IA."
+        },
+        {
+          "question": "¿Se puede bonificar con FUNDAE?",
+          "answer": "Sí. La formación puede bonificarse con el crédito de formación de tu empresa a través de FUNDAE. Revisamos tu caso en el diagnóstico."
+        },
+        {
+          "question": "¿Cuántas personas pueden asistir?",
+          "answer": "Depende del paquete y la modalidad. Los grupos pequeños funcionan mejor para la práctica. Lo concretamos en el diagnóstico."
+        },
+        {
+          "question": "¿Nuestros datos están seguros al usar la IA?",
+          "answer": "Enseñamos a usar las herramientas con criterio: qué información no introducir, qué versiones contratar para empresas y cómo revisar los resultados."
+        },
+        {
+          "question": "¿Dais formación en euskera?",
+          "answer": "Consúltanos si el grupo prefiere euskera: lo valoramos en el diagnóstico."
+        },
+        {
+          "question": "¿Qué pasa después de la formación?",
+          "answer": "Puedes contratar mentoría o seguimiento para aplicar lo aprendido y revisar los resultados."
+        }
+      ]
+    },
+    "cta": {
+      "title": "¿Empezamos con un <hl>diagnóstico gratuito</hl>?",
+      "text": "45 minutos para entender tu empresa, detectar dónde la IA te ahorra más tiempo y proponerte un plan de formación. Sin compromiso.",
+      "button": "Reserva tu diagnóstico gratuito"
     }
   }
 }
