@@ -5,6 +5,14 @@ export const routing = defineRouting({
   defaultLocale: 'es',
   localePrefix: 'as-needed',
   localeDetection: false,
+  // Slugs traducidos (SEO). La clave es la ruta interna (app/[locale]/…); el valor, la URL pública por idioma.
+  // Las rutas que no aparecen aquí usan el mismo slug en los dos idiomas.
+  pathnames: {
+    '/formacion-ia-empresas': {
+      es: '/formacion-ia-empresas',
+      eu: '/ia-prestakuntza-enpresak',
+    },
+  },
 });
 
 export type AppLocale = (typeof routing.locales)[number];
