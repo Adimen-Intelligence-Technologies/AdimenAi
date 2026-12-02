@@ -35,6 +35,12 @@ export function buildNavLinks(
       label: t("pillars.apps"),
       href: toLocaleAnchor(locale, "apps"),
     },
+    // Página propia (no ancla): la formación en IA para empresas
+    {
+      id: "training",
+      label: t("training"),
+      href: toLocalePath(locale, "/formacion-ia-empresas"),
+    },
   ];
 
   if (includeProjects) {

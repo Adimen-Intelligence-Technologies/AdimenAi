@@ -46,7 +46,8 @@
       "aiAutomation": "IA bidezko automatizazioa",
       "digitalization": "Enpresen digitalizazioa",
       "apps": "Web eta mugikor aplikazioak"
-    }
+    },
+    "training": "IA prestakuntza"
   },
   "language": {
     "switch": "Hizkuntza aldatu",
@@ -511,6 +512,10 @@
     "webDesign": {
       "title": "Web orrien diseinua Gipuzkoan SEOarekin | AdimenAI",
       "description": "Web orrien diseinua Gipuzkoan, SEOa barne: webgune azkarrak, mugikorrerako egokituak eta zuri deitzeko pentsatuak. Aurrekontu itxia. Deitu {phone}."
+    },
+    "formacion": {
+      "title": "IA prestakuntza enpresentzat Euskadin | AdimenAI",
+      "description": "IA ikastaroak enpresentzat: ChatGPT, Claude, Gemini, Copilot, agenteak eta n8n. Aurrez aurre Euskadin edo urrunetik. FUNDAEren bidez hobaridun."
     }
   },
   "home": {
@@ -570,6 +575,16 @@
             "Web diseinua SEOrekin",
             "Online dendak"
           ]
+        },
+        {
+          "title": "IA prestakuntza",
+          "description": "Zure taldeak IA modu kritikoan erabil dezan ikastaroak: ChatGPT, Claude, Gemini, Copilot, agenteak eta n8n. Aurrez aurre, urrunetik edo mistoa.",
+          "items": [
+            "14 pakete arloka",
+            "Edukiak, tailerra eta emaitza pakete bakoitzean",
+            "FUNDAEren bidez hobaridun"
+          ],
+          "linkLabel": "Ikusi IA prestakuntza"
         }
       ]
     },
@@ -641,6 +656,461 @@
       "title": "Gure <hl>proiektuak</hl>",
       "description": "Zuena bezalako enpresentzat egin ditugun lanetako batzuk.",
       "button": "Ikusi proiektu guztiak"
+    }
+  },
+  "formacionPage": {
+    "breadcrumb": "IA prestakuntza",
+    "hero": {
+      "eyebrow": "IA prestakuntza enpresentzat",
+      "title": "Prestatu zure taldea <hl>IAn</hl> eta aurreztu orduak astero",
+      "subtitle": "ChatGPT, Claude, Gemini, Copilot, agenteen eta n8n-ren ikastaro praktikoak, enpresako benetako lanerako pentsatuak. Aurrez aurre Euskadin edo urrunetik, eta FUNDAEren bidez hobaridun.",
+      "cta": "Erreserbatu zure diagnostiko doakoa"
+    },
+    "why": {
+      "badge": "Zergatik orain",
+      "title": "IA dagoeneko hemen dago. <hl>Zure taldeak</hl> jakin behar du erabiltzen",
+      "items": [
+        {
+          "title": "IA dagoeneko hemen dago",
+          "text": "Zure bezeroek, lehiakideek eta hornitzaileek dagoeneko erabiltzen dute. Ezagutzen ez duenak erritmoa galtzen du."
+        },
+        {
+          "title": "Orduak astero",
+          "text": "Behin eta berriz egiten diren lanak, hala nola mezuak, txostenak edo datuak, denbora zati batean egin daitezke."
+        },
+        {
+          "title": "Arau gabeko arriskua",
+          "text": "Arau argirik gabe, pertsona bakoitzak nahi duen moduan erabiltzen du IA: datuak filtratzen dira eta erabakiak berrikusi gabe hartzen dira."
+        },
+        {
+          "title": "IAren Europako Erregelamendua",
+          "text": "IAren Europako Erregelamenduaren 4. artikuluak enpresei eskatzen die IA sistemak erabiltzen dituen langileek ezagutza nahikoa izatea bermatzea. Betebeharra da, ez aukera."
+        }
+      ]
+    },
+    "tools": {
+      "badge": "Tresnak",
+      "title": "Prestakuntzan erabiltzen ditugun <hl>tresnak</hl>",
+      "description": "Enpresek gaur egun erabiltzen dituzten tresnekin lan egiten dugu, eta taldeko eta prozesu bakoitzerako egokiena aukeratzen dugu.",
+      "items": [
+        {
+          "name": "Claude",
+          "text": "Proiektuak, dokumentu luzeak eta analisi zorrotza. Informazio konplexua idazteko, berrikusteko eta laburtzeko egokia."
+        },
+        {
+          "name": "ChatGPT",
+          "text": "Asistente hedatuena. Idazteko, ikertzeko, edukia sortzeko eta eguneroko lanak automatizatzeko erabilgarria."
+        },
+        {
+          "name": "Gemini",
+          "text": "Google Workspace-rekin integratua: Gmail, Docs, Sheets eta Drive."
+        },
+        {
+          "name": "Copilot",
+          "text": "Microsoft 365-ekin integratua: Word, Excel, Outlook eta Teams."
+        },
+        {
+          "name": "Grok",
+          "text": "xAI-ren asistentea, X-en integratua. Joerak jarraitzeko eta eztabaida publikoa monitorizatzeko erabilgarria."
+        },
+        {
+          "name": "n8n",
+          "text": "Aplikazioak konektatzeko eta fluxu automatikoak sortzeko plataforma, zure datuen kontrol osoarekin."
+        },
+        {
+          "name": "Supabase",
+          "text": "Datu-basea eta backend-a, IA tresnak eta aplikazioak dituzten informazioa gordetzeko."
+        },
+        {
+          "name": "Lovable",
+          "text": "Deskribapen batetik aplikazioak eta web prototipoak sortzea, ideiak azkar balioztatzeko."
+        }
+      ]
+    },
+    "packages": {
+      "badge": "Paketeak",
+      "title": "14 prestakuntza-pakete, <hl>arloka</hl>",
+      "description": "Pakete bakoitzak ordu kopurua, maila eta nori zuzendua dagoen adierazten du. Azpi-menuak edukiak, tailerra eta espero den emaitza ditu.",
+      "labels": {
+        "hours": "ordu",
+        "level": "Maila",
+        "audience": "Nori zuzendua",
+        "contents": "Edukiak",
+        "workshop": "Tailerra",
+        "result": "Emaitza",
+        "toggle": "Ikusi edukiak, tailerra eta emaitza"
+      },
+      "groups": [
+        {
+          "id": "fundamentos",
+          "title": "Oinarriak eta segurtasuna",
+          "items": [
+            {
+              "name": "IA zuzendarientzat",
+              "hours": "8",
+              "level": "Hasiera",
+              "audience": "Enpresarentzat IAk zer ekarri dezakeen ulertu nahi duten zuzendariei eta erdi-mailako arduradunei.",
+              "contents": [
+                "Zer den IA sortzailea eta zer ez den",
+                "Enpresaren funtzio bakoitzeko erabilera kasuak",
+                "Proiektuak nola lehenetsi eta itzulera nola neurtu"
+              ],
+              "workshop": "Zure enpresarentzako IA aukeren mapa",
+              "result": "3 erabilera kasuren zerrenda lehenetsia, eragin eta kostu kalkuluekin."
+            },
+            {
+              "name": "IA segurua eta arduratsua",
+              "hours": "6",
+              "level": "Hasiera",
+              "audience": "Plantilla osoa. Europako IA Erregelamendua eta RGPD betetzeko ezinbestekoa.",
+              "contents": [
+                "Arriskuak: datu pertsonalak, enpresa-sekretuak eta IAren akatsak",
+                "Zer informazio ez den IA batean sartu behar",
+                "Barne erabilera politika eta giza berrikuspena"
+              ],
+              "workshop": "Zure enpresarentzako IA erabilera politika idaztea",
+              "result": "Erabilera onargarriko dokumentua eta taldearentzako prestakuntza txantiloia."
+            },
+            {
+              "name": "Prompting profesionala",
+              "hours": "6",
+              "level": "Hasiera",
+              "audience": "Egunero IA erabiltzen duen eta emaitza hobeak nahi dituen edonor.",
+              "contents": [
+                "Prompt on baten egitura",
+                "Testuingurua, adibideak eta irteera formatua",
+                "ChatGPT, Claude, Gemini, Copilot eta Grok alderatzea"
+              ],
+              "workshop": "Zure ohiko lanetarako prompt liburutegia",
+              "result": "Zure lanerako probatutako 10 prompt multzoa."
+            }
+          ]
+        },
+        {
+          "id": "asistentes",
+          "title": "IA laguntzaileak",
+          "items": [
+            {
+              "name": "ChatGPT taldeentzat",
+              "hours": "8",
+              "level": "Hasiera",
+              "audience": "Administrazio, marketin eta salmenta taldeei, testuetan eta analisietan denbora irabazi nahi dutenei.",
+              "contents": [
+                "Txatak, proiektuak eta GPT pertsonalizatuak",
+                "Dokumentuen, kalkulu-orrien eta irudien analisia",
+                "Enpresa bertsioko pribatutasun praktika onak"
+              ],
+              "workshop": "Zure departamentuko zeregin baterako laguntzaile propioa sortzea",
+              "result": "Martxan dagoen GPT bat eta taldearentzako erabilera jarraibideak."
+            },
+            {
+              "name": "Claude taldeentzat",
+              "hours": "8",
+              "level": "Hasiera",
+              "audience": "Dokumentu luzeekin, kontratuekin, txostenekin edo proposamenekin lan egiten duten taldeei.",
+              "contents": [
+                "Erreferentzia dokumentuekin proiektuak",
+                "Txosten luzeen berrikuspena eta laburpena",
+                "Proposamenak enpresaren tonuarekin idaztea"
+              ],
+              "workshop": "Zure enpresako dokumentu erreal bat Claude-rekin berrikustea",
+              "result": "Zure txostenetarako edo proposamenetarako lan-fluxu dokumentatua."
+            },
+            {
+              "name": "Gemini eta Google Workspace",
+              "hours": "6",
+              "level": "Hasiera",
+              "audience": "Gmail, Docs, Sheets eta Drive erabiltzen dituzten enpresei.",
+              "contents": [
+                "Gemini Gmail, Docs eta Sheets-en",
+                "Bilerak eta kalkulu-orriak laburtzea",
+                "Fitxategiak Drive-n antolatzea"
+              ],
+              "workshop": "Hileko txosten bat Sheets-en Gemini-rekin automatizatzea",
+              "result": "Taldeak berrerabil ditzakeen Docs eta Sheets txantiloiak."
+            },
+            {
+              "name": "Microsoft Copilot Microsoft 365-en",
+              "hours": "6",
+              "level": "Hasiera",
+              "audience": "Word, Excel, Outlook eta Teams erabiltzen dituzten enpresei.",
+              "contents": [
+                "Copilot Word, Excel eta PowerPoint-en",
+                "Posta elektronikoak eta Teams bilerak laburtzea",
+                "Copilot-en mugak eta baimenak enpresan"
+              ],
+              "workshop": "Aurkezpen bat eta datu analisi bat Copilot-ekin prestatzea",
+              "result": "Microsoft 365-en IArekin lan-ohiturak."
+            }
+          ]
+        },
+        {
+          "id": "agentes",
+          "title": "Agenteak eta automatizazioa",
+          "items": [
+            {
+              "name": "IA agenteak enpresentzat",
+              "hours": "12",
+              "level": "Erdi-maila",
+              "audience": "IAk zeregin osoak exekutatzea nahi duten enpresei: arreta, sailkapena edo erantzunak.",
+              "contents": [
+                "Zer den agente bat eta nola desberdintzen den chatbot batetik",
+                "Tresnak, baimenak eta mugak",
+                "Giza gainbegiratzea eta ekintzen erregistroa"
+              ],
+              "workshop": "Zure enpresako benetako zeregin baterako agente bat diseinatzea",
+              "result": "Eraikitzeko eta probatzeko prest dagoen agentearen espezifikazioa."
+            },
+            {
+              "name": "n8n-rekin automatizazioa",
+              "hours": "12",
+              "level": "Erdi-maila",
+              "audience": "Aplikazioak konektatu nahi dituzten talde teknikoei edo eragiketa-taldeei.",
+              "contents": [
+                "Nodoak, abiarazleak eta fluxuak",
+                "Posta, kalkulu-orriak eta CRM-rekin konexioa",
+                "IA fluxuen barruan erabiltzea"
+              ],
+              "workshop": "Eskaerak edo eskariak automatikoki sartzea",
+              "result": "Zure enpresan martxan dagoen fluxu automatiko bat."
+            },
+            {
+              "name": "Datuak eta IA Supabase-rekin",
+              "hours": "8",
+              "level": "Aurreratua",
+              "audience": "IA tresnen datuak gorde eta kontsultatu behar dituzten taldeei.",
+              "contents": [
+                "Taulak, erabiltzaileak eta baimenak",
+                "Aplikazio eta automatizazioekin konexioa",
+                "Segurtasun praktika onak"
+              ],
+              "workshop": "Zure enpresako prozesu baten datu-basea diseinatzea",
+              "result": "Tresnei konektatutako datu-base sinple eta segurua."
+            },
+            {
+              "name": "Prototipoak Lovable-rekin",
+              "hours": "8",
+              "level": "Hasiera",
+              "audience": "Produktu-ideiak edo barne tresnak dituzten pertsonei, azkar probatu nahi dituztenei.",
+              "contents": [
+                "Aplikazio bat deskribatu eta sortzea",
+                "Berrikuspena, probak eta argitaratzea",
+                "Noiz komeni den eta noiz ez"
+              ],
+              "workshop": "Zure taldeko barne tresna baten prototipoa",
+              "result": "Ideia balioztatzeko prototipo funtzional bat."
+            }
+          ]
+        },
+        {
+          "id": "areas",
+          "title": "IA arloka",
+          "items": [
+            {
+              "name": "IA administrazioan eta finantzetan",
+              "hours": "8",
+              "level": "Erdi-maila",
+              "audience": "Administrazio, kontabilitate eta fakturazio sailei.",
+              "contents": [
+                "Fakturetako datuen sailkapena eta ateratzea",
+                "Txostenak eta analisia kalkulu-orrietan",
+                "Kontrolak eta giza berrikuspena"
+              ],
+              "workshop": "Errepikatzen den administrazio prozesu bat automatizatzea",
+              "result": "Dokumentatutako eta partzialki automatizatutako prozesua."
+            },
+            {
+              "name": "IA marketinean eta salmentan",
+              "hours": "8",
+              "level": "Erdi-maila",
+              "audience": "Edukia sortzen eta bezeroak bilatzen dituzten salmenta eta marketin taldeei.",
+              "contents": [
+                "Webrako, sare sozialetarako eta kanpainetarako edukia",
+                "Proposamenak prestatzea eta kontaktuen jarraipena",
+                "Emaitzen analisia"
+              ],
+              "workshop": "IArekin hiruhilabeteko edukien plana",
+              "result": "Edukien egutegia eta proposamen txantiloiak."
+            },
+            {
+              "name": "IA bezeroen arretan",
+              "hours": "8",
+              "level": "Erdi-maila",
+              "audience": "Arreta, laguntza eta salmentaren ondorengo taldeei.",
+              "contents": [
+                "Erantzunak eta txantiloiak marka tonuarekin",
+                "Kontsultak sailkatzea",
+                "Noiz pasatu kontsulta pertsona batera"
+              ],
+              "workshop": "IA eta eskalatzea duen arreta-fluxua diseinatzea",
+              "result": "Erantzun txantiloiak eta eskalatze irizpideak."
+            }
+          ]
+        }
+      ]
+    },
+    "packs": {
+      "badge": "Gomendatutako packak",
+      "title": "Hasi zure enpresarentzat egokia den <hl>packarekin</hl>",
+      "description": "Etapa bakoitzerako pentsatutako paketeen konbinazioak. Diagnostiko doakoan egokitzen ditugu.",
+      "labels": {
+        "includes": "Barne hartzen du",
+        "forWhom": "Nori egokia"
+      },
+      "items": [
+        {
+          "name": "Hasiera pakea",
+          "includes": [
+            "IA zuzendarientzat",
+            "IA segurua eta arduratsua",
+            "Prompting profesionala"
+          ],
+          "audience": "IAn hasi berri diren enpresei, irizpide eta jarraibide komunak behar dituztenei."
+        },
+        {
+          "name": "Laguntzaile pakea",
+          "includes": [
+            "ChatGPT taldeentzat",
+            "Claude taldeentzat",
+            "Microsoft Copilot Microsoft 365-en"
+          ],
+          "audience": "Dagoeneko IA modu sakabanatuan erabiltzen duten eta benetan aprobetxatu nahi dutenei."
+        },
+        {
+          "name": "Produktibitate pakea",
+          "includes": [
+            "Gemini eta Google Workspace",
+            "Prompting profesionala",
+            "IA administrazioan eta finantzetan"
+          ],
+          "audience": "Bulegoko lanetan orduak irabazi nahi dituzten administrazio taldeei."
+        },
+        {
+          "name": "Automatizazio pakea",
+          "includes": [
+            "n8n-rekin automatizazioa",
+            "IA agenteak enpresentzat",
+            "Datuak eta IA Supabase-rekin"
+          ],
+          "audience": "Prozesu errepikakorrak eta konektatutako sistemak dituzten enpresa teknikoei edo eragiketa-enpresei."
+        },
+        {
+          "name": "Salmenta pakea",
+          "includes": [
+            "IA marketinean eta salmentan",
+            "IA bezeroen arretan",
+            "ChatGPT taldeentzat"
+          ],
+          "audience": "Salmenta, marketin eta bezeroen arreta taldeei."
+        },
+        {
+          "name": "Eraldaketa pakea",
+          "includes": [
+            "IA zuzendarientzat",
+            "IA agenteak enpresentzat",
+            "Prototipoak Lovable-rekin"
+          ],
+          "audience": "Enpresarentzat IA hartzeko plan osoa nahi duen zuzendaritzari."
+        }
+      ]
+    },
+    "modes": {
+      "badge": "Modalitateak",
+      "title": "Aukeratu nola prestatu <hl>zure taldea</hl>",
+      "items": [
+        {
+          "title": "Aurrez aurre",
+          "text": "Zure enpresan edo Euskadiko prestakuntza gela batean. Taldearekin praktika zuzenean."
+        },
+        {
+          "title": "Urrutitik",
+          "text": "Bideo-deietan zuzeneko saioak, praktika gidatuarekin eta deskargatzeko materialarekin. Talde banatuentzat egokia."
+        },
+        {
+          "title": "Mistoa",
+          "text": "Aurrez aurreko saioak praktikarako eta urrutiko saioak ikasitakoa errepasatzeko eta aplikatzeko konbinatzen ditu."
+        },
+        {
+          "title": "Mentoretza",
+          "text": "Asteetan zehar jarraipen pertsonalizatua, zure benetako prozesuetan IA aplikatzeko eta emaitzak neurtzeko."
+        }
+      ]
+    },
+    "fundae": {
+      "badge": "Hobaridun",
+      "title": "<hl>FUNDAEren bidez hobaridun</hl> prestakuntza",
+      "text": "Enpresek prestakuntza hau FUNDAEren bidez hobaridun dezakete, kotizazioen prestakuntza-kredituarekin. Diagnostiko doakoan zure enpresaren kreditu erabilgarriarekin bat datozen paketeak berrikusiko ditugu."
+    },
+    "method": {
+      "badge": "Metodologia",
+      "title": "Bost urratsetan, ideatik <hl>praktikara</hl>",
+      "steps": [
+        {
+          "title": "Diagnostikoa",
+          "text": "Zure enpresaz, prozesuez eta helburuez hitz egiten dugu. Doakoa da eta 45 minutu irauten du."
+        },
+        {
+          "title": "Neurrira egindako plana",
+          "text": "Paketeak, modalitatea eta egutegia aukeratzen ditugu zure taldearen eta beharren arabera."
+        },
+        {
+          "title": "Prestakuntza praktikoa",
+          "text": "Zure sektoreko adibideekin eta zure zeregin propioekin egindako saioak."
+        },
+        {
+          "title": "Zure lanean aplikatzea",
+          "text": "Saioen artean, pertsona bakoitzak ikasitakoa kasu erreal batean aplikatzen du."
+        },
+        {
+          "title": "Jarraipena",
+          "text": "Emaitzak berrikusten ditugu, zalantzak argitzen ditugu eta plana egokitzen dugu prestakuntza mantendu dadin."
+        }
+      ],
+      "receives": {
+        "title": "Enpresak zer jasotzen duen",
+        "items": [
+          "Ikastaroak IA proiektu errealetan erabiltzen duten profesionalek ematen dituzte",
+          "Pakete bakoitzerako materiala eta txantiloiak",
+          "IA modu seguruan erabiltzeko jarraibideak plantilla osoarentzat",
+          "Parte-hartzaile bakoitzarentzako asistentzia-ziurtagiria",
+          "Hurrengo urratsak jasotzen dituen jarraipen-txostena"
+        ]
+      }
+    },
+    "faq": {
+      "badge": "Ohiko galderak",
+      "title": "Hasi aurretik <hl>galdetzen digutena</hl>",
+      "items": [
+        {
+          "question": "IAren aurretiazko ezagutzak behar ditugu?",
+          "answer": "Ez. Hasierako mailako paketeak zerotik hasten dira. Erdi-mailakoek IA tresnaren bat erabilia izatea eskatzen dute."
+        },
+        {
+          "question": "FUNDAEren bidez hobaridun daiteke?",
+          "answer": "Bai. Prestakuntza zure enpresaren prestakuntza-kredituarekin hobaridun daiteke FUNDAEren bidez. Zure kasua diagnostikoan aztertzen dugu."
+        },
+        {
+          "question": "Zenbat pertsona joan daitezke?",
+          "answer": "Paketearen eta modalitatearen araberakoa da. Talde txikiek hobeto funtzionatzen dute praktikarako. Diagnostikoan zehazten dugu."
+        },
+        {
+          "question": "Gure enpresaren datuak seguru daude IA erabiltzean?",
+          "answer": "Tresnak irizpidez erabiltzen irakasten dugu: zer informazio ez sartu, zein bertsio kontratatu enpresentzat eta nola berrikusi emaitzak."
+        },
+        {
+          "question": "Euskaraz ematen duzue prestakuntza?",
+          "answer": "Galdetu iezaiguzu taldeak euskara nahiago badu: diagnostikoan baloratzen dugu."
+        },
+        {
+          "question": "Zer gertatzen da prestakuntzaren ostean?",
+          "answer": "Mentoretza edo jarraipena kontratatu dezakezu ikasitakoa aplikatzeko eta emaitzak berrikusteko."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Hasi gaitezen <hl>diagnostiko doakoarekin</hl>?",
+      "text": "45 minutu zure enpresa ulertzeko, IAk non aurreztu dezakeen denbora gehien detektatzeko eta prestakuntza plan bat proposatzeko. Konpromisorik gabe.",
+      "button": "Erreserbatu zure diagnostiko doakoa"
     }
   }
 }

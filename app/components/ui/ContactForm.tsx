@@ -175,6 +175,7 @@ export function ContactForm({ defaultSubject = "" }: ContactFormProps = {}) {
                 <option value="graphic-solutions">{tNav("graphicSolutions")}</option>
                 <option value="management-software">{tNav("managementSoftware")}</option>
                 <option value="herrikonekt-apps">{tNav("herrikonektApps")}</option>
+                <option value="training">{tNav("training")}</option>
                 <option value="pos">{t("subjectPos")}</option>
                 <option value="other">{t("subjectOther")}</option>
               </select>

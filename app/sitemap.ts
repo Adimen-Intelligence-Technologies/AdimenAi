@@ -9,7 +9,16 @@ import { getAllProjects } from "@/lib/projects";
 export const dynamic = "force-dynamic";
 
 // Every static, publicly indexable route under app/[locale]/.
-const STATIC_ROUTES = ["/", "/proyectos", "/contacto", "/diseno-web", "/hosteleria", "/privacidad", "/terminos"];
+const STATIC_ROUTES = [
+  "/",
+  "/proyectos",
+  "/contacto",
+  "/diseno-web",
+  "/formacion-ia-empresas",
+  "/hosteleria",
+  "/privacidad",
+  "/terminos",
+];
 
 function entry(path: string, lastModified?: string): MetadataRoute.Sitemap[number][] {
   const languages: Record<string, string> = {};

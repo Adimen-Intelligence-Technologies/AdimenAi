@@ -1,22 +1,40 @@
 "use client";
 
-import { Bot, Check, Smartphone, Store, type LucideIcon } from "lucide-react";
-import { useTranslations } from "next-intl";
+import { ArrowRight, Bot, Check, GraduationCap, Smartphone, Store, type LucideIcon } from "lucide-react";
+import Link from "next/link";
+import { useLocale, useTranslations } from "next-intl";
 import { Wrapper } from "../Wrapper";
 import { highlight } from "../ui/highlight";
+import { toLocalePath } from "@/lib/locale-path";
 import { SectionIntro } from "./SectionIntro";
 import { revealClass, useRevealOnce } from "./useRevealOnce";
 
-type Chapter = { title: string; description: string; items: string[] };
+type Chapter = { title: string; description: string; items: string[]; linkLabel?: string };
 
-/** Cada bloque tiene su ancla: el menú de la cabecera baja directamente a él */
-const CHAPTERS: { id: string; icon: LucideIcon }[] = [
+/**
+ * Cada bloque tiene su ancla: el menú de la cabecera baja directamente a él.
+ * El cuarto (formación) es una página propia, así que enlaza en vez de tener ancla.
+ */
+const CHAPTERS: { id: string; icon: LucideIcon; page?: string }[] = [
   { id: "automatizacion", icon: Bot },
   { id: "digitalizacion", icon: Store },
   { id: "apps", icon: Smartphone },
+  { id: "formacion", icon: GraduationCap, page: "/formacion-ia-empresas" },
 ];
 
-function ChapterCard({ id, icon: Icon, chapter, index }: { id: string; icon: LucideIcon; chapter: Chapter; index: number }) {
+function ChapterCard({
+  id,
+  icon: Icon,
+  chapter,
+  index,
+  href,
+}: {
+  id: string;
+  icon: LucideIcon;
+  chapter: Chapter;
+  index: number;
+  href?: string;
+}) {
   const { ref, isVisible } = useRevealOnce<HTMLElement>();
 
   return (
@@ -47,12 +65,22 @@ function ChapterCard({ id, icon: Icon, chapter, index }: { id: string; icon: Luc
           </li>
         ))}
       </ul>
+      {href && chapter.linkLabel ? (
+        <Link
+          href={href}
+          className="mt-6 inline-flex items-center gap-2 font-semibold text-[#6C47FF] transition-colors hover:text-[#7252FF]"
+        >
+          {chapter.linkLabel}
+          <ArrowRight className="h-4 w-4" aria-hidden="true" />
+        </Link>
+      ) : null}
     </article>
   );
 }
 
 export function HomeServices() {
   const t = useTranslations("home.services");
+  const locale = useLocale();
   const chapters = t.raw("chapters") as Chapter[];
 
   return (
@@ -64,9 +92,16 @@ export function HomeServices() {
         >
           <SectionIntro badge={t("badge")} title={t.rich("title", { hl: highlight })} description={t("description")} />
 
-          <div className="mt-12 grid gap-2 lg:grid-cols-3">
+          <div className="mt-12 grid gap-2 md:grid-cols-2 xl:grid-cols-4">
             {CHAPTERS.map((c, index) => (
-              <ChapterCard key={c.id} id={c.id} icon={c.icon} chapter={chapters[index]} index={index} />
+              <ChapterCard
+                key={c.id}
+                id={c.id}
+                icon={c.icon}
+                chapter={chapters[index]}
+                index={index}
+                href={c.page ? toLocalePath(locale, c.page) : undefined}
+              />
             ))}
           </div>
         </div>
