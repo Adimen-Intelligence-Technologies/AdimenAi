@@ -215,8 +215,13 @@ export async function deleteProject(slug: string): Promise<void> {
 // Images (Vercel Blob, public store)
 // ---------------------------------------------------------------------------
 
+/** Token of the Blob store. Accepts the default name or a store created with a custom prefix. */
+export function blobToken(): string | undefined {
+  return process.env.BLOB_READ_WRITE_TOKEN || process.env.BLOB_WEB_ADIMEN_READ_WRITE_TOKEN || undefined;
+}
+
 export function isBlobConfigured(): boolean {
-  return Boolean(process.env.BLOB_READ_WRITE_TOKEN);
+  return Boolean(blobToken());
 }
 
 function isBlobUrl(url?: string): url is string {
@@ -231,7 +236,7 @@ function isBlobUrl(url?: string): url is string {
 async function deleteBlobIfOurs(url?: string) {
   if (!isBlobUrl(url) || !isBlobConfigured()) return;
   try {
-    await del(url);
+    await del(url, { token: blobToken() });
   } catch (error) {
     console.warn("[projects] Could not delete old image from Blob:", error);
   }
@@ -255,7 +260,7 @@ export async function assertOwnBlob(url: string, slug: string): Promise<void> {
   if (!isBlobUrl(url) || !new URL(url).pathname.startsWith(`/proyectos/${slug}/`)) {
     throw new UserError("La imagen no viene del almacén de la web.");
   }
-  await head(url); // throws if the blob isn't in the store this token belongs to
+  await head(url, { token: blobToken() }); // throws if the blob isn't in the store this token belongs to
 }
 
 function isPrivateHost(hostname: string): boolean {
@@ -299,6 +304,7 @@ export async function importImageFromUrl(slug: string, sourceUrl: string): Promi
     access: "public",
     contentType,
     addRandomSuffix: true,
+    token: blobToken(),
   });
   await setProjectImage(slug, blob.url);
   return blob.url;
