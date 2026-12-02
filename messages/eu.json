@@ -559,7 +559,8 @@
             "RPA prozesuen automatizazioa",
             "SAP, Holded eta Sagerekin integrazioa",
             "IA pribatua zure zerbitzarian"
-          ]
+          ],
+          "linkLabel": "Ikusi gehiago"
         },
         {
           "title": "Enpresen digitalizazioa",
@@ -569,7 +570,8 @@
             "TicketBAI eta faktura elektronikoa",
             "CRM",
             "Administrazio publikoak"
-          ]
+          ],
+          "linkLabel": "Ikusi gehiago"
         },
         {
           "title": "Web eta mugikor aplikazioak",
@@ -579,7 +581,8 @@
             "Neurrira egindako web aplikazioak",
             "Web diseinua SEOrekin",
             "Online dendak"
-          ]
+          ],
+          "linkLabel": "Ikusi gehiago"
         },
         {
           "title": "IA prestakuntza",
@@ -1116,6 +1119,438 @@
       "title": "Hasi gaitezen <hl>diagnostiko doakoarekin</hl>?",
       "text": "45 minutu zure enpresa ulertzeko, IAk non aurreztu dezakeen denbora gehien detektatzeko eta prestakuntza plan bat proposatzeko. Konpromisorik gabe.",
       "button": "Erreserbatu zure diagnostiko doakoa"
+    }
+  },
+  "servicePages": {
+    "agentes": {
+      "seo": {
+        "title": "IA eta ahots agenteak enpresentzat Euskadin",
+        "description": "Deiak, WhatsAppa eta txata 24/7 artatzen dituzten eta ERP edo CRMarekin lanak automatizatzen dituzten IA agenteak sortzen ditugu. Eibartik, Euskadi osorako."
+      },
+      "breadcrumb": "IA agenteak",
+      "hero": {
+        "eyebrow": "IA agenteak",
+        "title": "Zure ordez lan egiten duten <hl>IA agenteak</hl> enpresentzat",
+        "subtitle": "Deiak, WhatsAppa eta txata 24/7 artatzen dituzten, mezuak sailkatzen dituzten eta eskaerak eta fakturak zure ERPan erregistratzen dituzten IA eta ahots agenteak. Euskadiko enpresentzat neurrira diseinatuak.",
+        "cta": "Eskatu zure doako diagnostikoa"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "title": "IA agente batek ez du erantzun bakarrik egiten: <hl>ekin egiten du</hl>",
+          "text": "Chatbot batek galderei erantzuten die. IA agente batek eskatzen diotena ulertzen du, zer urrats egin erabakitzen du eta zure enpresaren tresnetan gauzatzen ditu: posta, egutegia, CRMa edo ERPa. Adibidez, bezero batek hitzordua eskatzeko deitzen duenean, agenteak agenda kontsultatzen du, ordua ematen dio, egutegian idazten du eta oroigarria bidaltzen dio. Konpontzen ez dakiena zure taldeko pertsona bati pasatzen dio."
+        },
+        {
+          "type": "cards",
+          "title": "IA agenteak <hl>kanal bakoitzerako</hl>",
+          "items": [
+            {
+              "title": "Ahots agenteak",
+              "text": "Telefonoa 24/7 artatzen dute: ohiko zalantzak argitzen dituzte, hitzorduak ematen dituzte, erreserbak eta eskaerak hartzen dituzte, eta behar denean deia pertsona bati pasatzen diote. Dei bat ere ez galtzeko."
+            },
+            {
+              "title": "WhatsApp eta web txateko agenteak",
+              "text": "Zure bezeroei berehala erantzuten diete WhatsAppen eta zure webean, zure markaren tonuarekin, eta kontaktu bakoitzaren datuak zure CRMan jasotzen dituzte."
+            },
+            {
+              "title": "Barne-agenteak",
+              "text": "Zure taldearentzat lan egiten dute: mezuak irakurri eta sailkatzen dituzte, fakturetako eta albaranetako datuak ateratzen dituzte, eskaerak erregistratzen dituzte eta garrantzizko zerbait gertatzen denean abisatzen dizute."
+            },
+            {
+              "title": "IA pribatua zure zerbitzarian",
+              "text": "Zure datuak ezin badira enpresatik atera, IA zure zerbitzari propioan instalatzen dugu."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Zer egin dezakeen IA agente batek <hl>zure sektorean</hl>",
+          "items": [
+            {
+              "title": "Ostalaritza",
+              "text": "Erreserbak eta eskaerak telefonoz edo WhatsAppez, baita puntako orduetan ere."
+            },
+            {
+              "title": "Tailerrak",
+              "text": "Hitzorduak, aurrekontuak eta bezeroari abisua ibilgailua prest dagoenean."
+            },
+            {
+              "title": "Higiezinak",
+              "text": "Interesdunen arreta, leaden kualifikazioa eta bisiten antolaketa."
+            },
+            {
+              "title": "Industria",
+              "text": "Eskaerak, gorabeherak eta dokumentazioa ERPan erregistratuta."
+            },
+            {
+              "title": "Merkataritza",
+              "text": "Bezeroarentzako arreta, eskaeren jarraipena eta stock-kontsultak."
+            },
+            {
+              "title": "Sektore publikoa",
+              "text": "Herritarrentzako arreta azkarragoa eta izapide gidatuak."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Dagoeneko <hl>erabiltzen dituzun</hl> tresnekin konektatuta",
+          "text": "Gure agenteak SAP, Dynamics AX, Holded, Sage eta APIa edo datu-baserako sarbidea duen edozein sistemarekin integratzen dira, baita zure CRM, egutegi, TPV, posta eta WhatsAppekin ere. Dena konektatzeko n8n eta Supabase bezalako tresnak erabiltzen ditugu."
+        },
+        {
+          "type": "steps",
+          "title": "Ideiatik martxan dagoen agentera, <hl>letra txikirik gabe</hl>",
+          "items": [
+            {
+              "title": "Doako diagnostikoa",
+              "text": "Deia edo bisita zure instalazioetan, zein zeregin automatizatzea komeni den ikusteko."
+            },
+            {
+              "title": "Proposamen itxia",
+              "text": "Prezioa eta epea idatziz."
+            },
+            {
+              "title": "Garapena",
+              "text": "Automatizazio sinple bat, 2 astean inguru; ERParekin integratutako agente oso bat, 4 eta 8 aste artean."
+            },
+            {
+              "title": "Laguntza eta prestakuntza",
+              "text": "Mantentze-lanak, monitorizazioa eta prestakuntza, zure taldeak agenteari etekina atera diezaion."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Zergatik <hl>Adimen</hl>",
+          "items": [
+            {
+              "title": "Zuregandik gertu:",
+              "text": "Eibarren gaude eta Euskadi osoko enpresetara joaten gara."
+            },
+            {
+              "title": "Neurrira:",
+              "text": "agente bakoitza zure prozesurako diseinatzen da, ez da txantiloi orokor bat."
+            },
+            {
+              "title": "Ezagutza teknikorik gabe:",
+              "text": "guk egiten dugu dena; zure taldeak emaitza erabili besterik ez du egiten."
+            },
+            {
+              "title": "Eta ikasi nahi baduzu:",
+              "text": "IA agenteen prestakuntza dugu zure taldearentzat."
+            }
+          ],
+          "link": {
+            "label": "Ikusi enpresentzako IA prestakuntza",
+            "href": "/formacion-ia-empresas"
+          }
+        },
+        {
+          "type": "faq",
+          "title": "IA agenteei buruz <hl>galdetzen digutena</hl>",
+          "items": [
+            {
+              "question": "Zer desberdintasun dago chatbot baten eta IA agente baten artean?",
+              "answer": "Chatbot batek gidoi batetik erantzuten die galderei. IA agente batek kasu bakoitza ulertzen du, zer egin erabakitzen du eta zure tresnetan ekintzak egiten ditu, hala nola hitzordu bat ematea edo eskaera bat erregistratzea."
+            },
+            {
+              "question": "Nire ERParekin konekta daiteke?",
+              "answer": "Bai. SAP, Dynamics AX, Holded, Sage eta APIa edo datu-basera sarbidea duen edozein sistemarekin lan egiten dugu."
+            },
+            {
+              "question": "Zer gertatzen da agenteak erantzuten ez badaki?",
+              "answer": "Elkarrizketa edo deia zure taldeko pertsona bati pasatzen dio. Zuk erabakitzen duzu zer egin dezakeen bakarrik eta zer balioztatu behar duen pertsona batek."
+            },
+            {
+              "question": "Nire datuak seguru daude?",
+              "answer": "Agente bakoitza muga argiekin diseinatzen dugu: zer informazio ikusten duen eta zer egin dezakeen. Zure datuak ezin badira enpresatik atera, IA zure zerbitzari propioan instalatzen dugu."
+            },
+            {
+              "question": "Zenbat denbora behar da martxan izateko?",
+              "answer": "Automatizazio sinple bat, 2 astean inguru. ERParekin integratutako agente oso bat, 4 eta 8 aste artean."
+            },
+            {
+              "question": "Ezagutza teknikoa behar dut?",
+              "answer": "Ez. Garapenaz eta integrazioaz gu arduratzen gara, eta emaitza ahalik eta errazen erabiltzeko moduan diseinatzen dugu."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Zein zeregin <hl>utzi nahiko zenuke</hl> egiteari?",
+          "text": "Kontaiguzu doako dei batean, konpromisorik gabe, eta esango dizugu IA agente batek zure ordez egin dezakeen.",
+          "button": "Eskatu zure doako diagnostikoa",
+          "link": {
+            "label": "Zer da IA agente bat eta zer egin dezake pyme batean",
+            "href": "/proyectos/que-es-un-agente-de-ia-pyme"
+          }
+        }
+      ]
+    },
+    "digitalizacion": {
+      "seo": {
+        "title": "Enpresen digitalizazioa Euskadin: TPV eta TicketBAI",
+        "description": "Kudeaketa-softwarea, Hiopos TPVa, TicketBAI, faktura elektronikoa eta CRMa zure enpresa digitalizatzeko. Eibartik, Euskadi osorako."
+      },
+      "breadcrumb": "Enpresen digitalizazioa",
+      "hero": {
+        "eyebrow": "Enpresen digitalizazioa",
+        "title": "Enpresen digitalizazioa: <hl>kudeaketa, salmentak eta fakturazioa</hl> sistema bakarrean",
+        "subtitle": "Kudeaketa-softwarea, TPVa eta TicketBAI betetzen duen fakturazioa, zure negozioan instalatuta eta konfiguratuta. Euskadiko merkataritza, ostalaritza, elikadura, edertasun, industria eta administrazio publikoentzat.",
+        "cta": "Eskatu zure doako diagnostikoa"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Zure negozio osoa <hl>sistema bakarrean</hl>",
+          "text": "Kudeaketa, salmentak, stocka eta fakturazioa konektatuta, datuak programa batetik bestera pasatu beharrik gabe eta paperen atzetik ibili gabe. Eta lehen egunetik TicketBAI betez."
+        },
+        {
+          "type": "cards",
+          "title": "Zer <hl>digitalizatzen</hl> dugun",
+          "items": [
+            {
+              "title": "Kudeaketa-softwarea eta TPVa",
+              "text": "TPVak, autozerbitzuko kioskoak, komandagailuak eta kudeaketa-softwarea. Hiopos instalatu eta konfiguratzen dugu eta zure negozioan martxan uzten dugu."
+            },
+            {
+              "title": "TicketBAI eta faktura elektronikoa",
+              "text": "Fakturak segundotan igorri eta bidalita, Euskadiko fakturazio-araudia betez."
+            },
+            {
+              "title": "CRMa",
+              "text": "Zure bezero, kontaktu eta aukera guztiak leku berean, jarraipena egunean."
+            },
+            {
+              "title": "Denda fisikoa eta online denda konektatuta",
+              "text": "Stock, salmenta eta bezero berberak zure dendan eta zure webean."
+            },
+            {
+              "title": "Administrazio publikoak",
+              "text": "Izapide digitalak eta herritarrentzako arreta azkarragoa eta irisgarriagoa."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Digitalizazioa <hl>zure sektorerako</hl>",
+          "items": [
+            {
+              "title": "Retaila eta merkataritza",
+              "text": "TPVa, stocka eta online denda konektatuta."
+            },
+            {
+              "title": "Ostalaritza",
+              "text": "TPVak, komandagailuak, autozerbitzuko kioskoak eta erreserbak."
+            },
+            {
+              "title": "Elikadura",
+              "text": "Zure negozioaren egunerokotasunera egokitutako TPVa eta kudeaketa-softwarea."
+            },
+            {
+              "title": "Edertasuna eta wellness",
+              "text": "Hitzorduak, salmentak eta fakturazioa sistema bakarrean."
+            },
+            {
+              "title": "Industria",
+              "text": "Eskaerak eta fakturazioa zure ERParekin konektatuta."
+            },
+            {
+              "title": "Sektore publikoa",
+              "text": "Izapide digitalak eta herritarrentzako arreta."
+            }
+          ],
+          "link": {
+            "label": "Ikusi ostalaritzarako soluzioak",
+            "href": "/hosteleria"
+          }
+        },
+        {
+          "type": "steps",
+          "title": "Horrela digitalizatzen dugu zure enpresa, <hl>letra txikirik gabe</hl>",
+          "items": [
+            {
+              "title": "Doako diagnostikoa",
+              "text": "Deia edo bisita zure instalazioetan, zer behar duzun ikusteko."
+            },
+            {
+              "title": "Proposamen itxia",
+              "text": "Prezioa eta epea idatziz."
+            },
+            {
+              "title": "Instalazioa eta konfigurazioa",
+              "text": "Sistema zure negozioan martxan uzten dugu."
+            },
+            {
+              "title": "Laguntza eta prestakuntza",
+              "text": "Zure taldea prestatzen dugu eta ondoren ere laguntzen dizugu."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Digitalizazioari buruz <hl>galdetzen digutena</hl>",
+          "items": [
+            {
+              "question": "TicketBAI betetzen laguntzen diguzue?",
+              "answer": "Bai. Hiopos instalatu eta konfiguratzen dugu, TicketBAIrako prestatutako kudeaketa-softwarea eta TPVa, eta zure negozioan martxan uzten dugu fakturak Euskadiko araudia betez egin ditzazun."
+            },
+            {
+              "question": "Denda fisikoa eta online denda konekta ditzaket?",
+              "answer": "Bai. Biak konektatzen ditugu stocka, salmentak eta bezeroak parteka ditzaten."
+            },
+            {
+              "question": "Badago laguntzarik nire enpresa digitalizatzeko?",
+              "answer": "Bai, Eusko Jaurlaritzak eta foru aldundiek urtero deitzen dituzte laguntzak. Ez ditugu izapidetzen, baina prozesuan laguntzen dizugu proiektu argi batekin iritsi zaitezen.",
+              "link": {
+                "label": "Informazio gehiago gure laguntzen gidan",
+                "href": "/proyectos/ayudas-digitalizacion-empresas-pais-vasco"
+              }
+            },
+            {
+              "question": "Nire taldea prestatzen duzue?",
+              "answer": "Bai. Sistema instalatzean zure taldea prestatzen dugu lehen egunetik erabil dezan."
+            },
+            {
+              "question": "Nire negoziora etortzen zarete?",
+              "answer": "Bai. Eibarren gaude eta Euskadi osoko enpresekin lan egiten dugu."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Hasiko gara zure enpresa <hl>digitalizatzen</hl>?",
+          "text": "Kontaiguzu gaur nola lan egiten duzun eta zure negozioari zein sistema egokitzen zaion esango dizugu. Lehen deia doan eta konpromisorik gabe.",
+          "button": "Eskatu zure doako diagnostikoa"
+        }
+      ]
+    },
+    "apps": {
+      "seo": {
+        "title": "iOS eta Android app mugikorren garapena Euskadin",
+        "description": "iOS eta Android app mugikor natibo edo plataforma anitzekoak eta neurrira egindako web aplikazioak. Argitaratu eta mantendu egiten ditugu. Eibartik."
+      },
+      "breadcrumb": "App mugikorrak eta webak",
+      "hero": {
+        "eyebrow": "App mugikorrak eta webak",
+        "title": "Neurrira egindako <hl>app mugikorren</hl> eta web aplikazioen garapena",
+        "subtitle": "Zure bezeroentzako, taldearentzako edo udalerriarentzako appak, iOS eta Androiderako. Diseinatu, garatu, App Store eta Google Playn argitaratu eta mantendu egiten ditugu.",
+        "cta": "Eskatu zure doako diagnostikoa"
+      },
+      "blocks": [
+        {
+          "type": "cards",
+          "title": "Zure bezeroentzako, taldearentzako edo <hl>udalerriarentzako</hl> appak",
+          "items": [
+            {
+              "title": "Zure bezeroentzako appak",
+              "text": "Mugikorretik eskatu, erreserbatu edo zurekin harremanetan jar daitezen, zure markarekin eta aplikazio-dendetan."
+            },
+            {
+              "title": "Zure taldearentzako appak",
+              "text": "Zure negozioa edozein lekutatik kudeatzeko barnetresnak."
+            },
+            {
+              "title": "Udalerrientzako appak",
+              "text": "Udal eta tokiko merkataritzarako aplikazioak, Herrikonekt bezala, gure tokiko merkataritzako appa."
+            },
+            {
+              "title": "Neurrira egindako web aplikazioak",
+              "text": "Dendako app bat behar ez denean, edozein nabigatzailetan dabilen web aplikazioa."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Natiboa edo plataforma anitzekoa: <hl>zure proiektuak behar duena</hl>",
+          "text": "App natiboak edo plataforma anitzekoak garatzen ditugu, proiektu bakoitzak behar duenaren arabera. Ez gara teknologia finko batetik abiatzen: appak egin behar duenari, aurrekontuari eta mantentzeari hobekien egokitzen zaiona aukeratzen dugu."
+        },
+        {
+          "type": "list",
+          "title": "Ideiatik <hl>aplikazio-dendara</hl>",
+          "items": [
+            {
+              "title": "Diseinatu eta garatu:",
+              "text": "appa iOS eta Androiderako."
+            },
+            {
+              "title": "Argitaratu:",
+              "text": "App Store eta Google Playn."
+            },
+            {
+              "title": "Mantendu:",
+              "text": "eguneraketa bakoitzarekin ondo dabilen dadin."
+            },
+            {
+              "title": "Konektatu:",
+              "text": "zure sistemekin: ERPa, CRMa, TPVa edo datu-basea."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Horrela sortzen dugu zure appa, <hl>letra txikirik gabe</hl>",
+          "items": [
+            {
+              "title": "Doako diagnostikoa",
+              "text": "Zure ideiaz eta appa norentzat den hitz egiten dugu."
+            },
+            {
+              "title": "Proposamen itxia",
+              "text": "Prezioa eta epea idatziz."
+            },
+            {
+              "title": "Garapena",
+              "text": "App mugikor bat, 12 astetik aurrera."
+            },
+            {
+              "title": "Argitalpena eta mantentzea",
+              "text": "Dendetara igo eta mantendu egiten dugu."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Web bat edo <hl>online denda</hl> bat behar duzu?",
+          "text": "SEOdun webguneak eta online dendak ere egiten ditugu. Merkataritza baterako online denda 1-2 astean egon daiteke prest.",
+          "link": {
+            "label": "Ikusi SEOdun web diseinua",
+            "href": "/diseno-web"
+          }
+        },
+        {
+          "type": "faq",
+          "title": "App mugikorrei <hl>buruz galdetzen digutena</hl>",
+          "items": [
+            {
+              "question": "App natiboak edo plataforma anitzekoak egiten dituzue?",
+              "answer": "Biak. Zure proiektuak behar duenaren arabera aukeratzen dugu."
+            },
+            {
+              "question": "App Store eta Google Playn argitaratzeaz arduratzen zarete?",
+              "answer": "Bai. Mantentzeaz ere arduratzen gara."
+            },
+            {
+              "question": "Zenbat denbora behar da app bat egiteko?",
+              "answer": "App mugikor bat, 12 astetik aurrera. Egin behar duenaren araberakoa da."
+            },
+            {
+              "question": "Nire sistemekin konekta daiteke?",
+              "answer": "Bai. Appa zure ERP, CRM, TPV edo datu-basearekin konektatzen dugu."
+            },
+            {
+              "question": "Webguneak eta online dendak ere egiten dituzue?",
+              "answer": "Bai. SEOdun webguneak eta online dendak diseinatzen ditugu; merkataritza baterako denda bat, 1-2 astean."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "<hl>App ideia</hl> bat duzu?",
+          "text": "Kontaiguzu doako dei batean, konpromisorik gabe, eta nola egin dezakegun errealitate esango dizugu.",
+          "button": "Eskatu zure doako diagnostikoa"
+        }
+      ]
     }
   }
 }

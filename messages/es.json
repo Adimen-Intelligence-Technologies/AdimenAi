@@ -559,7 +559,8 @@
             "Automatización de procesos RPA",
             "Integración con SAP, Holded, Sage",
             "IA privada en tu servidor"
-          ]
+          ],
+          "linkLabel": "Ver más"
         },
         {
           "title": "Digitalización de empresas",
@@ -569,7 +570,8 @@
             "TicketBAI y factura electrónica",
             "CRM",
             "Administraciones públicas"
-          ]
+          ],
+          "linkLabel": "Ver más"
         },
         {
           "title": "Apps web y móviles",
@@ -579,7 +581,8 @@
             "Aplicaciones web a medida",
             "Diseño web con SEO",
             "Tiendas online"
-          ]
+          ],
+          "linkLabel": "Ver más"
         },
         {
           "title": "Formación en IA",
@@ -1116,6 +1119,438 @@
       "title": "¿Empezamos con un <hl>diagnóstico gratuito</hl>?",
       "text": "45 minutos para entender tu empresa, detectar dónde la IA te ahorra más tiempo y proponerte un plan de formación. Sin compromiso.",
       "button": "Reserva tu diagnóstico gratuito"
+    }
+  },
+  "servicePages": {
+    "agentes": {
+      "seo": {
+        "title": "Agentes de IA y de voz para empresas en el País Vasco",
+        "description": "Creamos agentes de IA que atienden llamadas, WhatsApp y chat 24/7 y automatizan tareas conectados a tu ERP o CRM. Desde Eibar, para todo el País Vasco."
+      },
+      "breadcrumb": "Agentes de IA",
+      "hero": {
+        "eyebrow": "Agentes de IA",
+        "title": "Agentes de IA para empresas que <hl>trabajan por ti</hl>",
+        "subtitle": "Agentes de IA y de voz que atienden llamadas, WhatsApp y chat 24/7, clasifican correos y registran pedidos y facturas en tu ERP. Diseñados a medida para empresas del País Vasco.",
+        "cta": "Pide tu diagnóstico gratuito"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Un agente de IA no solo responde: <hl>actúa</hl>",
+          "text": "Un chatbot contesta preguntas. Un agente de IA entiende lo que le piden, decide qué pasos dar y los ejecuta en las herramientas de tu empresa: el correo, el calendario, el CRM o el ERP. Por ejemplo, cuando un cliente llama para pedir cita, el agente consulta la agenda, le da hora, la apunta en el calendario y le envía un recordatorio. Lo que no sabe resolver, lo pasa a una persona de tu equipo."
+        },
+        {
+          "type": "cards",
+          "title": "Agentes de IA para cada <hl>canal</hl>",
+          "items": [
+            {
+              "title": "Agentes de voz",
+              "text": "Atienden el teléfono 24/7: resuelven dudas frecuentes, dan citas, toman reservas y pedidos, y pasan la llamada a una persona cuando hace falta. Para que no vuelvas a perder una llamada."
+            },
+            {
+              "title": "Agentes de WhatsApp y chat web",
+              "text": "Responden a tus clientes al momento en WhatsApp y en tu web, con el tono de tu marca, y recogen los datos de cada contacto en tu CRM."
+            },
+            {
+              "title": "Agentes internos",
+              "text": "Trabajan para tu equipo: leen y clasifican correos, extraen datos de facturas y albaranes, registran pedidos y te avisan cuando algo importa."
+            },
+            {
+              "title": "IA privada en tu servidor",
+              "text": "Si tus datos no pueden salir de la empresa, instalamos la IA en tu propio servidor."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Qué puede hacer un agente de IA <hl>en tu sector</hl>",
+          "items": [
+            {
+              "title": "Hostelería",
+              "text": "Reservas y pedidos por teléfono o WhatsApp, también en hora punta."
+            },
+            {
+              "title": "Talleres",
+              "text": "Citas, presupuestos y aviso al cliente cuando el vehículo está listo."
+            },
+            {
+              "title": "Inmobiliarias",
+              "text": "Atención a interesados, cualificación de leads y organización de visitas."
+            },
+            {
+              "title": "Industria",
+              "text": "Pedidos, incidencias y documentación registrados en el ERP."
+            },
+            {
+              "title": "Comercio",
+              "text": "Atención al cliente, seguimiento de pedidos y consultas de stock."
+            },
+            {
+              "title": "Sector público",
+              "text": "Atención ciudadana más rápida y trámites guiados."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Conectados a las herramientas que <hl>ya usas</hl>",
+          "text": "Nuestros agentes se integran con SAP, Dynamics AX, Holded, Sage y cualquier sistema con API o acceso a base de datos, además de tu CRM, tu calendario, tu TPV, el correo y WhatsApp. Para conectarlo todo usamos herramientas como n8n y Supabase."
+        },
+        {
+          "type": "steps",
+          "title": "De la idea al agente en marcha, <hl>sin letra pequeña</hl>",
+          "items": [
+            {
+              "title": "Diagnóstico gratuito",
+              "text": "Llamada o visita a tus instalaciones para ver qué tarea tiene más sentido automatizar."
+            },
+            {
+              "title": "Propuesta cerrada",
+              "text": "Precio y plazo por escrito."
+            },
+            {
+              "title": "Desarrollo",
+              "text": "Una automatización sencilla, en unas 2 semanas; un agente completo integrado con tu ERP, entre 4 y 8 semanas."
+            },
+            {
+              "title": "Soporte y formación",
+              "text": "Mantenimiento, monitorización y formación para que tu equipo saque partido al agente."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Por qué <hl>Adimen</hl>",
+          "items": [
+            {
+              "title": "Cerca de ti:",
+              "text": "estamos en Eibar y nos desplazamos a empresas de todo el País Vasco."
+            },
+            {
+              "title": "A medida:",
+              "text": "cada agente se diseña para tu proceso, no es una plantilla genérica."
+            },
+            {
+              "title": "Sin conocimientos técnicos:",
+              "text": "nos encargamos de todo; tu equipo solo usa el resultado."
+            },
+            {
+              "title": "Y si quieres aprender:",
+              "text": "tenemos formación en agentes de IA para tu equipo."
+            }
+          ],
+          "link": {
+            "label": "Ver formación en IA para empresas",
+            "href": "/formacion-ia-empresas"
+          }
+        },
+        {
+          "type": "faq",
+          "title": "Lo que nos preguntan sobre <hl>agentes de IA</hl>",
+          "items": [
+            {
+              "question": "¿Qué diferencia hay entre un chatbot y un agente de IA?",
+              "answer": "Un chatbot responde preguntas a partir de un guion. Un agente de IA entiende cada caso, decide qué hacer y ejecuta acciones en tus herramientas, como dar una cita o registrar un pedido."
+            },
+            {
+              "question": "¿Se puede conectar con mi ERP?",
+              "answer": "Sí. Trabajamos con SAP, Dynamics AX, Holded, Sage y cualquier sistema con API o acceso a base de datos."
+            },
+            {
+              "question": "¿Qué pasa si el agente no sabe responder?",
+              "answer": "Pasa la conversación o la llamada a una persona de tu equipo. Tú decides qué puede hacer solo y qué tiene que validar una persona."
+            },
+            {
+              "question": "¿Mis datos están seguros?",
+              "answer": "Diseñamos cada agente con límites claros sobre qué información ve y qué puede hacer. Si tus datos no pueden salir de la empresa, instalamos la IA en tu propio servidor."
+            },
+            {
+              "question": "¿Cuánto se tarda en tenerlo funcionando?",
+              "answer": "Una automatización sencilla, unas 2 semanas. Un agente completo integrado con tu ERP, entre 4 y 8 semanas."
+            },
+            {
+              "question": "¿Necesito conocimientos técnicos?",
+              "answer": "No. Nos encargamos del desarrollo y la integración, y diseñamos el resultado para que sea lo más sencillo posible de usar."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "¿Qué tarea te gustaría <hl>dejar de hacer</hl>?",
+          "text": "Cuéntanosla en una llamada gratuita y sin compromiso, y te decimos si un agente de IA puede hacerla por ti.",
+          "button": "Pide tu diagnóstico gratuito",
+          "link": {
+            "label": "Qué es un agente de IA y qué puede hacer en una pyme",
+            "href": "/proyectos/que-es-un-agente-de-ia-pyme"
+          }
+        }
+      ]
+    },
+    "digitalizacion": {
+      "seo": {
+        "title": "Digitalización de empresas en el País Vasco: TPV y TicketBAI",
+        "description": "Software de gestión, TPV Hiopos, TicketBAI, factura electrónica y CRM para digitalizar tu empresa. Desde Eibar, para todo el País Vasco."
+      },
+      "breadcrumb": "Digitalización de empresas",
+      "hero": {
+        "eyebrow": "Digitalización de empresas",
+        "title": "Digitalización de empresas: <hl>gestión, ventas y facturación</hl> en un solo sistema",
+        "subtitle": "Software de gestión, TPV y facturación que cumple TicketBAI, instalado y configurado en tu negocio. Para comercio, hostelería, alimentación, belleza, industria y administraciones públicas del País Vasco.",
+        "cta": "Pide tu diagnóstico gratuito"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Todo tu negocio en <hl>un solo sistema</hl>",
+          "text": "Gestión, ventas, stock y facturación conectados, para que no tengas que pasar datos de un programa a otro ni perseguir papeles. Y cumpliendo TicketBAI desde el primer día."
+        },
+        {
+          "type": "cards",
+          "title": "Qué <hl>digitalizamos</hl>",
+          "items": [
+            {
+              "title": "Software de gestión y TPV",
+              "text": "TPV, kioscos de autoservicio, comanderos y software de gestión. Instalamos y configuramos Hiopos y lo dejamos funcionando en tu negocio."
+            },
+            {
+              "title": "TicketBAI y factura electrónica",
+              "text": "Facturas emitidas y enviadas en segundos, cumpliendo la normativa de facturación del País Vasco."
+            },
+            {
+              "title": "CRM",
+              "text": "Todos tus clientes, contactos y oportunidades en un mismo sitio, con el seguimiento al día."
+            },
+            {
+              "title": "Tienda física y online conectadas",
+              "text": "El mismo stock, las mismas ventas y los mismos clientes en tu tienda y en tu web."
+            },
+            {
+              "title": "Administraciones públicas",
+              "text": "Trámites digitales y una atención ciudadana más rápida y accesible."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Digitalización <hl>para tu sector</hl>",
+          "items": [
+            {
+              "title": "Retail y comercio",
+              "text": "TPV, stock y tienda online conectados."
+            },
+            {
+              "title": "Hostelería",
+              "text": "TPV, comanderos, kioscos de autoservicio y reservas."
+            },
+            {
+              "title": "Alimentación",
+              "text": "TPV y software de gestión adaptado al día a día de tu negocio."
+            },
+            {
+              "title": "Belleza y wellness",
+              "text": "Citas, ventas y facturación en un solo sistema."
+            },
+            {
+              "title": "Industria",
+              "text": "Pedidos y facturación conectados con tu ERP."
+            },
+            {
+              "title": "Sector público",
+              "text": "Trámites digitales y atención ciudadana."
+            }
+          ],
+          "link": {
+            "label": "Ver soluciones para hostelería",
+            "href": "/hosteleria"
+          }
+        },
+        {
+          "type": "steps",
+          "title": "Así digitalizamos tu empresa, <hl>sin letra pequeña</hl>",
+          "items": [
+            {
+              "title": "Diagnóstico gratuito",
+              "text": "Llamada o visita a tus instalaciones para ver qué necesitas."
+            },
+            {
+              "title": "Propuesta cerrada",
+              "text": "Precio y plazo por escrito."
+            },
+            {
+              "title": "Instalación y configuración",
+              "text": "Dejamos el sistema funcionando en tu negocio."
+            },
+            {
+              "title": "Soporte y formación",
+              "text": "Formamos a tu equipo y te acompañamos después."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Lo que nos preguntan sobre <hl>digitalización</hl>",
+          "items": [
+            {
+              "question": "¿Nos ayudáis a cumplir con TicketBAI?",
+              "answer": "Sí. Instalamos y configuramos Hiopos, un software de gestión y TPV preparado para TicketBAI, y lo dejamos funcionando en tu negocio para que factures cumpliendo la normativa del País Vasco."
+            },
+            {
+              "question": "¿Puedo tener la tienda física y la online conectadas?",
+              "answer": "Sí. Conectamos las dos para que compartan stock, ventas y clientes."
+            },
+            {
+              "question": "¿Hay ayudas para digitalizar mi empresa?",
+              "answer": "Sí, el Gobierno Vasco y las diputaciones convocan ayudas cada año. No las tramitamos, pero te acompañamos en el proceso para que llegues con un proyecto claro.",
+              "link": {
+                "label": "Más información en nuestra guía de ayudas",
+                "href": "/proyectos/ayudas-digitalizacion-empresas-pais-vasco"
+              }
+            },
+            {
+              "question": "¿Formáis a mi equipo?",
+              "answer": "Sí. Al instalar el sistema formamos a tu equipo para que lo use desde el primer día."
+            },
+            {
+              "question": "¿Os desplazáis a mi negocio?",
+              "answer": "Sí. Estamos en Eibar y trabajamos con empresas de todo el País Vasco."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "¿Empezamos a <hl>digitalizar</hl> tu empresa?",
+          "text": "Cuéntanos cómo trabajas hoy y te decimos qué sistema encaja con tu negocio. Primera llamada gratuita y sin compromiso.",
+          "button": "Pide tu diagnóstico gratuito"
+        }
+      ]
+    },
+    "apps": {
+      "seo": {
+        "title": "Desarrollo de apps móviles iOS y Android en el País Vasco",
+        "description": "Apps móviles nativas o multiplataforma para iOS y Android y aplicaciones web a medida. Nos encargamos de publicarlas y mantenerlas. Desde Eibar."
+      },
+      "breadcrumb": "Apps móviles y web",
+      "hero": {
+        "eyebrow": "Apps móviles y web",
+        "title": "Desarrollo de apps móviles y web <hl>a medida</hl>",
+        "subtitle": "Apps para tus clientes, tu equipo o tu municipio, en iOS y Android. Las diseñamos, las desarrollamos, las publicamos en App Store y Google Play y las mantenemos.",
+        "cta": "Pide tu diagnóstico gratuito"
+      },
+      "blocks": [
+        {
+          "type": "cards",
+          "title": "Apps para tus clientes, tu equipo o <hl>tu municipio</hl>",
+          "items": [
+            {
+              "title": "Apps para tus clientes",
+              "text": "Para que te pidan, reserven o contacten desde el móvil, con tu marca y en las tiendas de aplicaciones."
+            },
+            {
+              "title": "Apps para tu equipo",
+              "text": "Herramientas internas para gestionar tu negocio desde cualquier lugar."
+            },
+            {
+              "title": "Apps para municipios",
+              "text": "Aplicaciones para ayuntamientos y comercio local, como Herrikonekt, nuestra app de comercio local."
+            },
+            {
+              "title": "Aplicaciones web a medida",
+              "text": "Cuando no hace falta una app en la tienda, una aplicación web que funciona en cualquier navegador."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Nativa o multiplataforma: <hl>la que necesite tu proyecto</hl>",
+          "text": "Desarrollamos apps nativas o multiplataforma según lo que necesite cada proyecto. No partimos de una tecnología fija: elegimos la que mejor encaja con lo que tiene que hacer la app, su presupuesto y su mantenimiento."
+        },
+        {
+          "type": "list",
+          "title": "De la idea a la <hl>tienda de aplicaciones</hl>",
+          "items": [
+            {
+              "title": "Diseño y desarrollo",
+              "text": "de la app para iOS y Android."
+            },
+            {
+              "title": "Publicación",
+              "text": "en App Store y Google Play."
+            },
+            {
+              "title": "Mantenimiento",
+              "text": "para que la app siga funcionando con cada actualización."
+            },
+            {
+              "title": "Conexión",
+              "text": "con tus sistemas: ERP, CRM, TPV o base de datos."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Así creamos tu app, <hl>sin letra pequeña</hl>",
+          "items": [
+            {
+              "title": "Diagnóstico gratuito",
+              "text": "Hablamos de tu idea y de para quién es la app."
+            },
+            {
+              "title": "Propuesta cerrada",
+              "text": "Precio y plazo por escrito."
+            },
+            {
+              "title": "Desarrollo",
+              "text": "Una app móvil, desde 12 semanas."
+            },
+            {
+              "title": "Publicación y mantenimiento",
+              "text": "La subimos a las tiendas y la mantenemos."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "¿Necesitas una web o una <hl>tienda online</hl>?",
+          "text": "También hacemos páginas web con SEO y tiendas online. Una tienda online para un comercio puede estar lista en 1-2 semanas.",
+          "link": {
+            "label": "Ver diseño de páginas web con SEO",
+            "href": "/diseno-web"
+          }
+        },
+        {
+          "type": "faq",
+          "title": "Lo que nos preguntan sobre <hl>apps móviles</hl>",
+          "items": [
+            {
+              "question": "¿Hacéis apps nativas o multiplataforma?",
+              "answer": "Las dos. Elegimos según lo que necesite tu proyecto."
+            },
+            {
+              "question": "¿Os encargáis de publicarla en App Store y Google Play?",
+              "answer": "Sí. También nos encargamos de su mantenimiento."
+            },
+            {
+              "question": "¿Cuánto se tarda en hacer una app?",
+              "answer": "Una app móvil, desde 12 semanas. Depende de lo que tenga que hacer."
+            },
+            {
+              "question": "¿Se puede conectar con mis sistemas?",
+              "answer": "Sí. Conectamos la app con tu ERP, CRM, TPV o base de datos."
+            },
+            {
+              "question": "¿Hacéis también páginas web y tiendas online?",
+              "answer": "Sí. Diseñamos webs con SEO y tiendas online; una tienda para un comercio, en 1-2 semanas."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "¿Tienes una <hl>idea de app</hl>?",
+          "text": "Cuéntanosla en una llamada gratuita y sin compromiso y te decimos cómo hacerla realidad.",
+          "button": "Pide tu diagnóstico gratuito"
+        }
+      ]
     }
   }
 }

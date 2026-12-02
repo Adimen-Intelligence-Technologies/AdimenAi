@@ -12,13 +12,13 @@ import { revealClass, useRevealOnce } from "./useRevealOnce";
 type Chapter = { title: string; description: string; items: string[]; linkLabel?: string };
 
 /**
- * Cada bloque tiene su ancla: el menú de la cabecera baja directamente a él.
- * El cuarto (formación) es una página propia, así que enlaza en vez de tener ancla.
+ * Cada bloque tiene su ancla. Los tres de servicio y el de formación son páginas propias
+ * (SEO): el bloque enlaza a ellas con "Ver más" y el ancla queda para la propia home.
  */
 const CHAPTERS: { id: string; icon: LucideIcon; page?: string }[] = [
-  { id: "automatizacion", icon: Bot },
-  { id: "digitalizacion", icon: Store },
-  { id: "apps", icon: Smartphone },
+  { id: "automatizacion", icon: Bot, page: "/agentes-ia" },
+  { id: "digitalizacion", icon: Store, page: "/digitalizacion-empresas" },
+  { id: "apps", icon: Smartphone, page: "/apps-moviles" },
   { id: "formacion", icon: GraduationCap, page: "/formacion-ia-empresas" },
 ];
 

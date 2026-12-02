@@ -12,6 +12,18 @@ export const routing = defineRouting({
       es: '/formacion-ia-empresas',
       eu: '/ia-prestakuntza-enpresak',
     },
+    '/agentes-ia': {
+      es: '/agentes-ia',
+      eu: '/ia-agenteak',
+    },
+    '/digitalizacion-empresas': {
+      es: '/digitalizacion-empresas',
+      eu: '/enpresen-digitalizazioa',
+    },
+    '/apps-moviles': {
+      es: '/apps-moviles',
+      eu: '/app-mugikorrak',
+    },
   },
 });
 

@@ -29,6 +29,7 @@ export const EDITABLE_SECTIONS = {
   formacion_inicio: { name: "Formación IA: cabecera, por qué ahora y herramientas", description: "Página /formacion-ia-empresas: titular, entradilla, bloque 'Por qué ahora' y tarjetas de herramientas.", prefixes: ["formacionPage.breadcrumb", "formacionPage.hero", "formacionPage.why", "formacionPage.tools"] },
   formacion_paquetes: { name: "Formación IA: paquetes", description: "Los 14 paquetes formativos en sus 4 bloques: nombre, horas, nivel, público, contenidos, taller y resultado.", prefixes: ["formacionPage.packages"] },
   formacion_packs_y_modalidades: { name: "Formación IA: packs, modalidades y FUNDAE", description: "Packs recomendados, modalidades y banner de bonificación FUNDAE.", prefixes: ["formacionPage.packs", "formacionPage.modes", "formacionPage.fundae"] },
+  paginas_servicio: { name: "Páginas de servicio (agentes de IA, digitalización y apps)", description: "Textos de /agentes-ia, /digitalizacion-empresas y /apps-moviles: SEO, titular, bloques, preguntas frecuentes y llamada final. Hay que editar siempre en castellano y euskera.", prefixes: ["servicePages"] },
   formacion_metodo_y_faq: { name: "Formación IA: metodología, preguntas y llamada final", description: "Pasos de la metodología, preguntas frecuentes y bloque final del diagnóstico gratuito.", prefixes: ["formacionPage.method", "formacionPage.faq", "formacionPage.cta"] },
 } as const;
 

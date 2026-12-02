@@ -1,4 +1,4 @@
-import { toLocaleAnchor, toLocalePath } from "@/lib/locale-path";
+import { toLocalePath } from "@/lib/locale-path";
 
 export interface NavLink {
   id: string;
@@ -20,20 +20,21 @@ export function buildNavLinks(
   includeProjects = false,
 ): NavLink[] {
   const links: NavLink[] = [
+    // Páginas propias de servicio (SEO): antes eran anclas de la home
     {
       id: "aiAutomation",
       label: t("pillars.aiAutomation"),
-      href: toLocaleAnchor(locale, "automatizacion"),
+      href: toLocalePath(locale, "/agentes-ia"),
     },
     {
       id: "digitalization",
       label: t("pillars.digitalization"),
-      href: toLocaleAnchor(locale, "digitalizacion"),
+      href: toLocalePath(locale, "/digitalizacion-empresas"),
     },
     {
       id: "apps",
       label: t("pillars.apps"),
-      href: toLocaleAnchor(locale, "apps"),
+      href: toLocalePath(locale, "/apps-moviles"),
     },
     // Página propia (no ancla): la formación en IA para empresas
     {
