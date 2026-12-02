@@ -8,7 +8,7 @@
     "herrikonektAppsDesc": "Kudeatu zuen negozioa edozein lekutatik",
     "herrikonektAppsAndroid": "Android App",
     "herrikonektAppsIos": "iOS App",
-    "projects": "Proiektuak",
+    "projects": "Aktualitatea",
     "contact": "kontaktua",
     "menu": "Menua",
     "openMenu": "Ireki menua",
@@ -235,16 +235,16 @@
     "subtitle": "Salmenta puntuak (TPV), agindu elektronikoko gailuak, autozerbitzu kioskoak, balantza elektronikoak, sukalde robotak, pantaila elektronikoak, kudeaketa softwarea... Ezagutu gure produktu guztiak."
   },
   "projectsPage": {
-    "eyebrow": "Proiektuak",
-    "title": "Gure proiektuak",
+    "eyebrow": "Aktualitatea",
+    "title": "Gure aktualitatea",
     "description": "Zuena bezalako enpresentzat egin ditugun lanetako batzuk: IA bidezko automatizazioa, webguneak, TPVak, aplikazioak eta gehiago.",
-    "empty": "Oraindik ez dago argitaratutako proiekturik. Itzuli laster."
+    "empty": "Oraindik ez dago argitaratutako berririk. Itzuli laster."
   },
   "projectPage": {
-    "breadcrumb": "Proiektuak",
-    "back": "Itzuli proiektuetara",
-    "related": "Beste proiektu batzuk",
-    "allProjects": "Ikusi proiektu guztiak",
+    "breadcrumb": "Aktualitatea",
+    "back": "Itzuli aktualitatera",
+    "related": "Aktualitate gehiago",
+    "allProjects": "Ikusi aktualitate guztia",
     "contactBadge": "Zuen enpresarako egokia da?",
     "contactTitle": "Hitz egin dezagun zuen kasuaz",
     "contactDescription": "Kontaiguzu zer hobetu nahi duzun eta 24 ordu baino lehen erantzungo dizugu."
@@ -490,7 +490,7 @@
       "description": "IA automatizazio industrialak, negozio-kudeaketa softwarea, ecommerce, webguneak, branding, mugikorretarako appak, TPV, sare sozialen kudeaketa eta publizitatea. Guztia leku bakarrean."
     },
     "projects": {
-      "title": "Proiektuak | AdimenAI",
+      "title": "Aktualitatea | AdimenAI",
       "description": "Zuena bezalako enpresentzat egin ditugun IA bidezko automatizazio, webgune, TPV, aplikazio eta branding proiektuak."
     },
     "contacto": {
@@ -652,10 +652,10 @@
       ]
     },
     "projects": {
-      "badge": "Proiektuak",
-      "title": "Gure <hl>proiektuak</hl>",
+      "badge": "Aktualitatea",
+      "title": "Gure <hl>aktualitatea</hl>",
       "description": "Zuena bezalako enpresentzat egin ditugun lanetako batzuk.",
-      "button": "Ikusi proiektu guztiak"
+      "button": "Ikusi aktualitate guztia"
     }
   },
   "formacionPage": {

@@ -8,7 +8,7 @@
     "herrikonektAppsDesc": "Gestiona tu negocio desde cualquier lugar",
     "herrikonektAppsAndroid": "App Android",
     "herrikonektAppsIos": "App iOS",
-    "projects": "Proyectos",
+    "projects": "Actualidad",
     "contact": "Contactar",
     "menu": "Menú",
     "openMenu": "Abrir menú",
@@ -235,16 +235,16 @@
     "subtitle": "Puntos de venta (TPV), Comanderos electrónicos, Kioscos autoservicio, balanzas electrónicas, robots de cocina, Pantallas electrónicas, software de gestión... Descubre todos nuestros productos."
   },
   "projectsPage": {
-    "eyebrow": "Proyectos",
-    "title": "Nuestros proyectos",
+    "eyebrow": "Actualidad",
+    "title": "Nuestra actualidad",
     "description": "Algunos de los trabajos que hemos hecho para empresas como la tuya: automatización con IA, webs, TPV, apps y más.",
-    "empty": "Todavía no hay proyectos publicados. Vuelve pronto."
+    "empty": "Todavía no hay novedades publicadas. Vuelve pronto."
   },
   "projectPage": {
-    "breadcrumb": "Proyectos",
-    "back": "Volver a proyectos",
-    "related": "Otros proyectos",
-    "allProjects": "Ver todos los proyectos",
+    "breadcrumb": "Actualidad",
+    "back": "Volver a actualidad",
+    "related": "Más actualidad",
+    "allProjects": "Ver toda la actualidad",
     "contactBadge": "¿Te encaja en tu empresa?",
     "contactTitle": "Hablemos de tu caso",
     "contactDescription": "Cuéntanos qué quieres mejorar y te respondemos en menos de 24 horas."
@@ -490,7 +490,7 @@
       "description": "Automatizaciones de IA industriales, software de gestión empresarial, ecommerce, páginas web, branding, apps móviles, TPV, gestión de redes sociales y publicidad. Todo en un solo lugar."
     },
     "projects": {
-      "title": "Proyectos | AdimenAI",
+      "title": "Actualidad | AdimenAI",
       "description": "Proyectos de automatización con IA, páginas web, TPV, apps y branding que hemos hecho para empresas como la tuya."
     },
     "contacto": {
@@ -652,10 +652,10 @@
       ]
     },
     "projects": {
-      "badge": "Proyectos",
-      "title": "Nuestros <hl>proyectos</hl>",
+      "badge": "Actualidad",
+      "title": "Nuestra <hl>actualidad</hl>",
       "description": "Algunos de los trabajos que hemos hecho para empresas como la tuya.",
-      "button": "Ver todos los proyectos"
+      "button": "Ver toda la actualidad"
     }
   },
   "formacionPage": {

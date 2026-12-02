@@ -44,9 +44,9 @@ export async function HomeContent({ locale }: { locale: AppLocale }) {
       <HomeProcess />
       <HomeSectors />
       <CtaSection />
+      <FaqSection />
       {/* Se oculta sola mientras no haya proyectos publicados */}
       <HomeProjects locale={locale} />
-      <FaqSection />
       <ContactBlock />
     </div>
   );
