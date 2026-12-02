@@ -1,5 +1,5 @@
 import { handleUpload, type HandleUploadBody } from "@vercel/blob/client";
-import { UPLOAD_LIMITS, resolveUploadToken } from "@/lib/admin/projects";
+import { UPLOAD_LIMITS, blobToken, resolveUploadToken } from "@/lib/admin/projects";
 
 // Issues the short-lived client token the browser needs to upload straight to
 // Vercel Blob (bypasses the 4.5 MB function body limit). Only for valid upload links.
@@ -9,6 +9,7 @@ export async function POST(request: Request, ctx: RouteContext<"/api/upload-imag
 
   try {
     const result = await handleUpload({
+      token: blobToken(),
       body,
       request,
       onBeforeGenerateToken: async (pathname) => {
