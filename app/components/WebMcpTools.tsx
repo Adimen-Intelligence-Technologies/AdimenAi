@@ -79,6 +79,7 @@ const CONTACT_SUBJECTS = [
   "graphic-solutions",
   "management-software",
   "herrikonekt-apps",
+  "training",
   "pos",
   "other",
 ] as const;
