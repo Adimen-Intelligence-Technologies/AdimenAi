@@ -230,7 +230,7 @@ export function Header() {
                     <Link
                       href={item.href}
                       onClick={closeAll}
-                      className="inline-flex items-center whitespace-nowrap rounded-lg px-2 py-2 transition-colors hover:text-black hover:bg-zinc-100"
+                      className="inline-flex items-center whitespace-nowrap rounded-lg px-1.5 py-2 transition-colors hover:text-black hover:bg-zinc-100"
                     >
                       {item.label}
                     </Link>
