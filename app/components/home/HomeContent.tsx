@@ -16,7 +16,7 @@ import { HomeProjects } from "./HomeProjects";
  * Home de una sola página. Cada sección tiene un id al que apuntan el menú y
  * el footer: #servicios (#automatizacion, #digitalizacion, #apps),
  * #automatizaciones, #proceso, #sectores, #proyectos, #faq y #contacto.
- * Los proyectos van en su propia página (/proyectos).
+ * Los proyectos van en su propia página (/actualidad).
  */
 export async function HomeContent({ locale }: { locale: AppLocale }) {
   const tFaq = await getTranslations({ locale, namespace: "faqSection" });

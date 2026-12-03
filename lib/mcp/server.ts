@@ -36,7 +36,7 @@ TEXTOS DE LA WEB:
 
 TELÉFONO Y EMAIL: ver_contacto / editar_contacto. Cambian en toda la web a la vez (cabecera, pie, botones de llamar, datos para Google). Confirma con el usuario antes de cambiarlos. Los mensajes del formulario de contacto siguen llegando al buzón de siempre.
 
-PROYECTOS (página /proyectos, casos de éxito):
+PROYECTOS (sección Actualidad, página /actualidad, casos de éxito):
 - Cada proyecto lleva, en los dos idiomas: título (máx. 70), entradilla (máx. 260), meta descripción para Google (50-160), cuerpo en Markdown, 1-6 etiquetas y texto alternativo de la imagen.
 - Estructura recomendada del cuerpo: el cliente y su problema, qué hicimos, resultados (con cifras si las hay). Usa ## para subtítulos. No inventes datos, clientes ni cifras: pregunta al usuario lo que falte.
 - SEO: el título y la meta descripción deben incluir de forma natural qué se hizo y para qué tipo de cliente o sector (p. ej. "TPV para un bar en Donostia"). La meta descripción es una frase completa que invite a leer, no una lista de palabras clave.

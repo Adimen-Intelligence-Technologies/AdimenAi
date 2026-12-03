@@ -5,6 +5,8 @@ import { toLocalePath } from "@/lib/locale-path";
 export const SITE_URL = "https://www.adimenai.com";
 export const SITE_NAME = "AdimenAI";
 export const DEFAULT_OG_IMAGE = "/logo/adimenai-logo.png";
+/** @id of the company node (ProfessionalService in app/layout.tsx); reference it as provider/publisher. */
+export const ORGANIZATION_ID = `${SITE_URL}/#empresa`;
 
 const OG_LOCALE_MAP: Record<AppLocale, string> = {
   es: "es_ES",

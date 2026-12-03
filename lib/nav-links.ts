@@ -48,7 +48,7 @@ export function buildNavLinks(
     links.push({
       id: "projects",
       label: t("projects"),
-      href: toLocalePath(locale, "/proyectos"),
+      href: toLocalePath(locale, "/actualidad"),
     });
   }
 

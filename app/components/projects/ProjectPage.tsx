@@ -9,7 +9,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
 import { toLocalePath } from "@/lib/locale-path";
-import { SITE_URL, SITE_NAME } from "@/lib/seo";
+import { DEFAULT_OG_IMAGE, ORGANIZATION_ID, SITE_URL, SITE_NAME } from "@/lib/seo";
 import { skipImageOptimization } from "@/lib/utils";
 import type { AppLocale } from "@/i18n/routing";
 
@@ -63,23 +63,35 @@ export async function ProjectPage({ slug, locale }: Props) {
   }
 
   const t = await getTranslations({ locale: language, namespace: "projectPage" });
-  const backToListHref = toLocalePath(language, "/proyectos");
-  const projectUrl = `${SITE_URL}${toLocalePath(language, `/proyectos/${slug}`)}`;
+  const backToListHref = toLocalePath(language, "/actualidad");
+  const projectUrl = `${SITE_URL}${toLocalePath(language, `/actualidad/${slug}`)}`;
   const coverImage = getProjectImage(project);
   const coverImageUrl = /^https?:\/\//.test(coverImage) ? coverImage : `${SITE_URL}${coverImage}`;
   const relatedProjects = await getRelatedProjects(project, language, 4);
   const [beforeContact, afterContact] = splitForContact(stripLeadingTitle(project.content));
 
+  // Same @id as the company node in app/layout.tsx; name/url/logo repeated so the
+  // article is valid on its own for tools that don't merge nodes by @id.
+  const organization = {
+    "@type": "Organization",
+    "@id": ORGANIZATION_ID,
+    name: SITE_NAME,
+    url: SITE_URL,
+    logo: { "@type": "ImageObject", url: `${SITE_URL}${DEFAULT_OG_IMAGE}` },
+  };
+
   const articleJsonLd = {
     "@context": "https://schema.org",
-    "@type": "CreativeWork",
+    "@type": "NewsArticle",
     headline: project.title,
     description: project.excerpt,
-    image: coverImageUrl,
+    image: [coverImageUrl],
+    inLanguage: project.language,
     datePublished: project.publishedAt || undefined,
-    author: { "@type": "Organization", name: SITE_NAME },
-    publisher: { "@type": "Organization", name: SITE_NAME },
-    mainEntityOfPage: projectUrl,
+    dateModified: project.updatedAt || project.publishedAt || undefined,
+    author: organization,
+    publisher: organization,
+    mainEntityOfPage: { "@type": "WebPage", "@id": projectUrl },
   };
 
   const breadcrumbJsonLd = {
@@ -182,7 +194,7 @@ export async function ProjectPage({ slug, locale }: Props) {
                     excerpt={related.excerpt}
                     tag={related.tags[0] ?? ""}
                     imageSrc={getProjectImage(related)}
-                    href={toLocalePath(language, `/proyectos/${related.slug}`)}
+                    href={toLocalePath(language, `/actualidad/${related.slug}`)}
                   />
                 ))}
               </div>

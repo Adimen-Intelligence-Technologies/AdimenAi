@@ -1,12 +1,13 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { ArrowRight, Check, ChevronDown } from "lucide-react";
+import { ArrowRight, Check } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import type { AppLocale } from "@/i18n/routing";
-import { buildBreadcrumbJsonLd, buildMetadata, SITE_NAME, SITE_URL } from "@/lib/seo";
+import { buildBreadcrumbJsonLd, buildMetadata, ORGANIZATION_ID, SITE_NAME, SITE_URL } from "@/lib/seo";
 import { toLocalePath } from "@/lib/locale-path";
 import { JsonLd } from "../seo/JsonLd";
+import { FaqAccordionItem } from "../ui/FaqAccordionItem";
 import { Wrapper } from "../Wrapper";
 import { Button } from "../ui/Button";
 import { ContactBlock } from "../ui/ContactBlock";
@@ -100,12 +101,12 @@ export async function ServicePage({ locale, service }: { locale: AppLocale; serv
   const serviceJsonLd = {
     "@context": "https://schema.org",
     "@type": "Service",
-    name: t("hero.eyebrow"),
+    name: t("seo.title"),
     description: t("seo.description"),
     url: pageUrl,
     inLanguage: locale,
     areaServed: "País Vasco",
-    provider: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
+    provider: { "@id": ORGANIZATION_ID },
   };
 
   const faqJsonLd = {
@@ -254,16 +255,7 @@ export async function ServicePage({ locale, service }: { locale: AppLocale; serv
             {block.type === "faq" ? (
               <div className="mx-auto mt-12 max-w-3xl space-y-3">
                 {(block.items ?? []).map((item) => (
-                  <details
-                    key={item.question}
-                    className="group border border-white/20 bg-white/30 p-5 sm:p-6"
-                    style={{ borderRadius: 4 }}
-                  >
-                    <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-left text-lg font-semibold text-slate-950 [&::-webkit-details-marker]:hidden">
-                      {item.question}
-                      <ChevronDown className="h-5 w-5 shrink-0 transition-transform duration-200 group-open:rotate-180" aria-hidden="true" />
-                    </summary>
-                    <p className="mt-4 text-base leading-snug text-black">{item.answer}</p>
+                  <FaqAccordionItem key={item.question} question={item.question ?? ""} answer={item.answer ?? ""}>
                     {item.link ? (
                       <InternalLink
                         link={item.link}
@@ -271,7 +263,7 @@ export async function ServicePage({ locale, service }: { locale: AppLocale; serv
                         className="mt-4 inline-flex items-center gap-2 font-semibold text-[#6C47FF] transition-colors hover:text-[#7252FF]"
                       />
                     ) : null}
-                  </details>
+                  </FaqAccordionItem>
                 ))}
               </div>
             ) : null}

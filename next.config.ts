@@ -5,6 +5,11 @@ import createNextIntlPlugin from 'next-intl/plugin';
 const withNextIntl = createNextIntlPlugin('./i18n.ts');
 
 const nextConfig: NextConfig = {
+  // Inlined at build time: the deploy date, used as the sitemap's lastmod for pages
+  // whose texts were never edited through the MCP server (app/sitemap.ts).
+  env: {
+    BUILD_TIME: new Date().toISOString(),
+  },
   images: {
     // Project images uploaded through the MCP server (Vercel Blob, public store).
     remotePatterns: [{ protocol: "https", hostname: "*.public.blob.vercel-storage.com" }],
@@ -22,8 +27,13 @@ const nextConfig: NextConfig = {
       { source: '/en', destination: '/', statusCode: 301 },
       { source: '/en/:path*', destination: '/:path*', statusCode: 301 },
       // The blog became the projects section: old blog URLs (posts no longer exist) go to the list.
-      { source: '/blog/:path*', destination: '/proyectos', statusCode: 301 },
-      { source: '/eu/blog/:path*', destination: '/eu/proyectos', statusCode: 301 },
+      { source: '/blog/:path*', destination: '/actualidad', statusCode: 301 },
+      { source: '/eu/blog/:path*', destination: '/eu/actualidad', statusCode: 301 },
+      // The projects section moved from /proyectos to /actualidad (same slugs).
+      { source: '/proyectos', destination: '/actualidad', statusCode: 301 },
+      { source: '/proyectos/:slug', destination: '/actualidad/:slug', statusCode: 301 },
+      { source: '/eu/proyectos', destination: '/eu/actualidad', statusCode: 301 },
+      { source: '/eu/proyectos/:slug', destination: '/eu/actualidad/:slug', statusCode: 301 },
     ];
   },
   // WebMCP origin trial token (https://developer.chrome.com/origintrials), see app/components/WebMcpTools.tsx.

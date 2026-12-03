@@ -43,7 +43,8 @@ export interface TextOverride {
 }
 
 interface SiteContent {
-  texts: TextOverride[];
+  /** updatedAt: ISO timestamp of the last MCP edit of that key (used for the sitemap's lastmod) */
+  texts: (TextOverride & { updatedAt?: string })[];
   contact: ContactSettings;
 }
 
@@ -52,15 +53,19 @@ const getCachedSiteContent = unstable_cache(
     const db = await getDb();
     const [texts, contact] = await Promise.all([
       db
-        .collection<TextOverride>(SITE_TEXTS_COLLECTION)
-        .find({}, { projection: { _id: 0, key: 1, es: 1, eu: 1 } })
+        .collection<TextOverride & { updatedAt?: Date }>(SITE_TEXTS_COLLECTION)
+        .find({}, { projection: { _id: 0, key: 1, es: 1, eu: 1, updatedAt: 1 } })
         .toArray(),
       db
         .collection<{ _id: string } & Partial<ContactSettings>>(SETTINGS_COLLECTION)
         .findOne({ _id: "contact" }),
     ]);
     return {
-      texts,
+      // Cached as JSON, so the date is turned into a string here.
+      texts: texts.map(({ updatedAt, ...text }) => ({
+        ...text,
+        updatedAt: updatedAt instanceof Date ? updatedAt.toISOString() : undefined,
+      })),
       contact: {
         phone: contact?.phone || DEFAULT_CONTACT.phone,
         email: contact?.email || DEFAULT_CONTACT.email,
@@ -80,6 +85,20 @@ async function getSiteContent(): Promise<SiteContent> {
     console.error("[site-content] Could not load site content from MongoDB:", error);
     return { texts: [], contact: DEFAULT_CONTACT };
   }
+}
+
+/**
+ * Latest MCP edit (ISO timestamp) among the texts whose key is one of `prefixes`
+ * or starts with `prefix.`; undefined if none of them was ever edited.
+ */
+export async function getTextsLastModified(prefixes: readonly string[]): Promise<string | undefined> {
+  let latest: string | undefined;
+  for (const { key, updatedAt } of (await getSiteContent()).texts) {
+    if (!updatedAt) continue;
+    if (!prefixes.some((prefix) => key === prefix || key.startsWith(`${prefix}.`))) continue;
+    if (!latest || updatedAt > latest) latest = updatedAt;
+  }
+  return latest;
 }
 
 export async function getContactSettings(): Promise<ContactSettings> {

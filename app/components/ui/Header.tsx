@@ -166,13 +166,13 @@ export function Header() {
         <header className="absolute inset-x-0 top-0 z-50 text-white [font-family:var(--font-lato)]">
           <nav
             aria-label="Principal"
-            className="mx-auto grid max-w-7xl grid-cols-[1fr_auto] items-center px-4 py-6 sm:px-6 lg:px-8 xl:grid-cols-[1fr_auto_1fr]"
+            className="mx-auto grid max-w-[1440px] grid-cols-[1fr_auto] items-center gap-x-8 px-4 py-6 sm:px-6 lg:px-8 xl:grid-cols-[1fr_auto_1fr]"
           >
             <Link href={toLocalePath(locale, '/')} aria-label="Ir a inicio" onClick={closeAll} className="justify-self-start">
               <Logo width={140} height={23} textFill="#ffffff" />
             </Link>
 
-            <ul className="hidden items-center gap-8 xl:flex">
+            <ul className="hidden items-center gap-6 xl:flex 2xl:gap-8">
               {navItems.map((item) => (
                 <li key={item.id}>
                   <Link
@@ -218,10 +218,12 @@ export function Header() {
   return (
     <>
       <header className="relative z-50 border-b border-zinc-200 bg-white">
-        <Wrapper className="flex flex-wrap items-center justify-between gap-4 py-5 px-4 sm:px-6 lg:px-10">
-          <div className="flex items-center gap-6">
+        {/* Más ancho que la columna de contenido (Wrapper, 1200px): el menú en euskera no cabe
+            en una línea dentro de ella. Sin flex-wrap: en escritorio nunca baja a dos líneas. */}
+        <div className="mx-auto flex w-full max-w-[1440px] items-center justify-between gap-4 px-4 py-5 sm:px-6 2xl:px-10">
+          <div className="flex min-w-0 items-center gap-6">
             <Link href={toLocalePath(locale, '/')} aria-label="Ir a inicio">
-              <Image src="/logo/adimenai-logo.png" alt="Adimenai logo" width={150} height={42} className="object-contain" />
+              <Image src="/logo/adimenai-logo.png" alt="Adimenai logo" width={150} height={42} className="shrink-0 object-contain" />
             </Link>
             <nav className="hidden xl:block">
               <ul className="flex items-center gap-1 text-sm text-gray-600">
@@ -239,7 +241,7 @@ export function Header() {
               </ul>
             </nav>
           </div>
-          <div className="flex items-center gap-4">
+          <div className="flex shrink-0 items-center gap-4">
             {languageSelector}
             <Button href={contactHref} color="white" className="text-sm px-4 py-1.5 lg:text-base lg:px-6 lg:py-1.5">{t('contact')}</Button>
             <button
@@ -253,7 +255,7 @@ export function Header() {
               {isOpen ? <X className="h-5 w-5" aria-hidden="true" /> : <Menu className="h-5 w-5" aria-hidden="true" />}
             </button>
           </div>
-        </Wrapper>
+        </div>
       </header>
       {mobileMenu}
     </>

@@ -7,21 +7,39 @@ import "./globals.css";
 import { cn } from "@/lib/utils";
 import { ChromeLayout } from "./components/ChromeLayout";
 import { JsonLd } from "./components/seo/JsonLd";
-import { SITE_NAME, SITE_URL, DEFAULT_OG_IMAGE } from "@/lib/seo";
+import { SITE_NAME, SITE_URL, DEFAULT_OG_IMAGE, ORGANIZATION_ID } from "@/lib/seo";
 import { getContactSettings, phoneToE164 } from "@/lib/site-content";
 
 const baseOrganizationJsonLd = {
   "@context": "https://schema.org",
-  "@type": "Organization",
+  "@type": "ProfessionalService",
+  "@id": ORGANIZATION_ID,
   name: SITE_NAME,
   url: SITE_URL,
   logo: `${SITE_URL}${DEFAULT_OG_IMAGE}`,
   image: `${SITE_URL}${DEFAULT_OG_IMAGE}`,
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Eibar",
+    addressRegion: "Gipuzkoa",
+    postalCode: "20600",
+    addressCountry: "ES",
+  },
   areaServed: [
+    { "@type": "AdministrativeArea", name: "País Vasco" },
     { "@type": "AdministrativeArea", name: "Gipuzkoa" },
-    { "@type": "AdministrativeArea", name: "Euskadi" },
-    { "@type": "Country", name: "España" },
+    { "@type": "AdministrativeArea", name: "Bizkaia" },
+    { "@type": "AdministrativeArea", name: "Álava" },
   ],
+  knowsAbout: [
+    "Agentes de IA",
+    "Automatización de procesos",
+    "Apps móviles",
+    "Digitalización de empresas",
+    "Formación en IA",
+  ],
+  // TODO: añadir la URL de la página de LinkedIn y la ficha de Google Business Profile.
+  sameAs: ["https://herrikonekt.com"],
 };
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });

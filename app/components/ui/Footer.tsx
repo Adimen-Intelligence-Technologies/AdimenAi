@@ -25,7 +25,7 @@ export function Footer() {
   ];
 
   const otherPages = [
-    { label: tNav("projects"), href: toLocalePath(locale, "/proyectos") },
+    { label: tNav("projects"), href: toLocalePath(locale, "/actualidad") },
     // La página de cookies solo existe en castellano (app/seleccionar-cookies)
     { label: t("other.cookies"), href: "/seleccionar-cookies" },
     { label: t("other.privacy"), href: toLocalePath(locale, "/privacidad") },

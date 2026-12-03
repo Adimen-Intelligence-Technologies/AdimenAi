@@ -1,7 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import type { Metadata } from "next";
 import type { AppLocale } from "@/i18n/routing";
-import { buildMetadata, buildBreadcrumbJsonLd, SITE_NAME, SITE_URL } from "@/lib/seo";
+import { buildMetadata, buildBreadcrumbJsonLd, ORGANIZATION_ID, SITE_NAME, SITE_URL } from "@/lib/seo";
 import { toLocalePath } from "@/lib/locale-path";
 import { JsonLd } from "@/app/components/seo/JsonLd";
 import { ContactBlock } from "@/app/components/ui/ContactBlock";
@@ -16,6 +16,15 @@ import { FormacionFaq } from "@/app/components/formacion/FormacionFaq";
 import { FormacionCta } from "@/app/components/formacion/FormacionCta";
 
 const PATH = "/formacion-ia-empresas";
+
+/** "8" -> "PT8H", "1,5" -> "PT1H30M". Hours are editable text, so anything else is left out. */
+function hoursToIsoDuration(hours: string): string | undefined {
+  const value = Number(hours.trim().replace(",", "."));
+  if (!Number.isFinite(value) || value <= 0) return undefined;
+  const whole = Math.floor(value);
+  const minutes = Math.round((value - whole) * 60);
+  return `PT${whole ? `${whole}H` : ""}${minutes ? `${minutes}M` : ""}`;
+}
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -46,20 +55,25 @@ export default async function FormacionIaEmpresasPage({ params }: Props) {
   ]);
 
   // Un Course por paquete. Sin precio: no hay tarifa publicada.
+  const courses = groups.flatMap((group) => group.items);
   const courseJsonLd = {
     "@context": "https://schema.org",
-    "@graph": groups.flatMap((group) =>
-      group.items.map((item) => ({
+    "@type": "ItemList",
+    numberOfItems: courses.length,
+    itemListElement: courses.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      item: {
         "@type": "Course",
         name: item.name,
         description: item.audience,
         url: pageUrl,
         inLanguage: locale,
         educationalLevel: item.level,
-        timeRequired: `PT${item.hours}H`,
-        provider: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
-      })),
-    ),
+        timeRequired: hoursToIsoDuration(item.hours),
+        provider: { "@id": ORGANIZATION_ID },
+      },
+    })),
   };
 
   const faqJsonLd = {

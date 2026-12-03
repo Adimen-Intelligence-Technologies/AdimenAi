@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!project) {
     return buildMetadata({
       locale: locale as AppLocale,
-      path: `/proyectos/${slug}`,
+      path: `/actualidad/${slug}`,
       title: "AdimenAI",
       description: "",
     });
@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   return buildMetadata({
     locale: locale as AppLocale,
-    path: `/proyectos/${slug}`,
+    path: `/actualidad/${slug}`,
     title: `${project.title} | AdimenAI`,
     description: project.metaDescription,
     ogImage: getProjectImage(project),
@@ -45,7 +45,7 @@ export default async function LocaleProjectPage({ params }: Props) {
   if (!(await getProjectBySlug(slug, locale as AppLocale))) {
     // The project was renamed: keep old links and rankings with a 301.
     const currentSlug = await getCurrentSlugFor(slug);
-    if (currentSlug) permanentRedirect(toLocalePath(locale, `/proyectos/${currentSlug}`));
+    if (currentSlug) permanentRedirect(toLocalePath(locale, `/actualidad/${currentSlug}`));
     notFound();
   }
 

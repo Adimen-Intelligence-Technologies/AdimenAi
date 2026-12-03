@@ -51,7 +51,7 @@ function refresh() {
 }
 
 export function projectUrl(slug: string, locale: AppLocale = routing.defaultLocale): string {
-  return `${SITE_URL}${toLocalePath(locale, `/proyectos/${slug}`)}`;
+  return `${SITE_URL}${toLocalePath(locale, `/actualidad/${slug}`)}`;
 }
 
 export function slugify(text: string): string {
@@ -189,7 +189,7 @@ export async function updateProject(input: {
     await assertSlugFree(input.nuevo_slug, doc.slug);
     slug = input.nuevo_slug;
     set.slug = slug;
-    // The old URL keeps working with a 301 (app/[locale]/proyectos/[slug]/page.tsx).
+    // The old URL keeps working with a redirect (app/[locale]/actualidad/[slug]/page.tsx).
     set.previousSlugs = [...new Set([...(doc.previousSlugs ?? []), doc.slug])].filter((s) => s !== slug);
   }
 
@@ -257,7 +257,7 @@ export async function setProjectImage(slug: string, url: string): Promise<void> 
 
 /** Confirms that `url` is a blob in our store (and under the project's folder) before using it. */
 export async function assertOwnBlob(url: string, slug: string): Promise<void> {
-  if (!isBlobUrl(url) || !new URL(url).pathname.startsWith(`/proyectos/${slug}/`)) {
+  if (!isBlobUrl(url) || !new URL(url).pathname.startsWith(`/actualidad/${slug}/`)) {
     throw new UserError("La imagen no viene del almacén de la web.");
   }
   await head(url, { token: blobToken() }); // throws if the blob isn't in the store this token belongs to

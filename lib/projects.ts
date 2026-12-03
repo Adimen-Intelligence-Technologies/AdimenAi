@@ -7,7 +7,7 @@ import { routing, type AppLocale } from "@/i18n/routing";
  * Projects live in MongoDB, collection `projects`, one document per project:
  *
  * {
- *   slug: "tpv-bar-donostia",            // unique, URL segment (/proyectos/<slug>)
+ *   slug: "tpv-bar-donostia",            // unique, URL segment (/actualidad/<slug>)
  *   previousSlugs: ["tpv-bar"],          // old URLs, 301-redirected to the current slug
  *   published: true,                     // drafts (false) are never shown
  *   publishedAt: ISODate("2026-11-20"),
@@ -43,6 +43,7 @@ interface ProjectDoc {
   previousSlugs?: string[];
   published?: boolean;
   publishedAt?: Date | string;
+  updatedAt?: Date | string;
   image?: string;
   translations?: Partial<Record<AppLocale, ProjectTranslationDoc>>;
 }
@@ -56,6 +57,8 @@ export interface Project {
   tags: string[];
   /** ISO date (YYYY-MM-DD) or "" */
   publishedAt: string;
+  /** Full ISO timestamp of the last edit (MCP), or "" */
+  updatedAt: string;
   image?: string;
   imageAlt: string;
   language: AppLocale;
@@ -65,6 +68,12 @@ function toIsoDate(value: ProjectDoc["publishedAt"]): string {
   if (!value) return "";
   const date = value instanceof Date ? value : new Date(value);
   return Number.isNaN(date.getTime()) ? "" : date.toISOString().slice(0, 10);
+}
+
+function toIsoDateTime(value: ProjectDoc["updatedAt"]): string {
+  if (!value) return "";
+  const date = value instanceof Date ? value : new Date(value);
+  return Number.isNaN(date.getTime()) ? "" : date.toISOString();
 }
 
 function toProject(doc: ProjectDoc, locale: AppLocale): Project | null {
@@ -80,6 +89,7 @@ function toProject(doc: ProjectDoc, locale: AppLocale): Project | null {
     content: t.content ?? "",
     tags: Array.isArray(t.tags) ? t.tags : [],
     publishedAt: toIsoDate(doc.publishedAt),
+    updatedAt: toIsoDateTime(doc.updatedAt),
     image: typeof doc.image === "string" && doc.image ? doc.image : undefined,
     imageAlt: t.imageAlt || t.title,
     language,
@@ -95,7 +105,7 @@ const getPublishedDocs = unstable_cache(
       .find({ published: true }, { projection: { _id: 0 } })
       .sort({ publishedAt: -1 })
       .toArray();
-    return docs.map((doc) => ({ ...doc, publishedAt: toIsoDate(doc.publishedAt) }));
+    return docs.map((doc) => ({ ...doc, publishedAt: toIsoDate(doc.publishedAt), updatedAt: toIsoDateTime(doc.updatedAt) }));
   },
   ["projects:published"],
   { tags: [PROJECTS_CACHE_TAG], revalidate: REVALIDATE_SECONDS },

@@ -11,7 +11,7 @@ type Props = {
 
 export async function ProjectsPage({ locale }: Props) {
   const projects = await getAllProjects(locale);
-  const basePath = toLocalePath(locale, '/proyectos');
+  const basePath = toLocalePath(locale, '/actualidad');
   const t = await getTranslations({ locale, namespace: 'projectsPage' });
 
   return (

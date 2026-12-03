@@ -12,7 +12,7 @@ import { SectionIntro } from "./SectionIntro";
 export async function HomeProjects({ locale }: { locale: AppLocale }) {
   const t = await getTranslations({ locale, namespace: "home.projects" });
   const projects = (await getAllProjects(locale)).slice(0, 3);
-  const basePath = toLocalePath(locale, "/proyectos");
+  const basePath = toLocalePath(locale, "/actualidad");
 
   if (projects.length === 0) return null;
 

@@ -20,7 +20,7 @@ export async function GET(_request: Request, ctx: RouteContext<"/api/projects/[l
     excerpt: project.excerpt,
     tags: project.tags,
     publishedAt: project.publishedAt,
-    url: toLocalePath(language, `/proyectos/${project.slug}`),
+    url: toLocalePath(language, `/actualidad/${project.slug}`),
     content: project.content,
   });
 }

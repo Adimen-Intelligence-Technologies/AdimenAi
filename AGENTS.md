@@ -95,7 +95,7 @@ Path alias: `@/*` → project root (`tsconfig.json`).
 
 ## Projects (formerly the blog)
 
-- `/proyectos` and `/proyectos/[slug]`; old `/blog/*` URLs 301-redirect to `/proyectos` (`next.config.ts`).
+- `/actualidad` and `/actualidad/[slug]` (`app/[locale]/actualidad`); old `/proyectos/*` and `/blog/*` URLs 301-redirect there (`next.config.ts`). Blob storage paths keep the `proyectos/` prefix on purpose (existing image URLs).
 - Content lives in MongoDB, collection `projects` — document shape is documented at the top of `lib/projects.ts` (`translations.es` / `translations.eu`, Markdown `content`, `published` flag).
 - Env: `MONGODB_URI` (required for projects to show), `MONGODB_DB` (optional, default `adimenai`). Without `MONGODB_URI` the site builds and shows no projects.
 - Reads are cached with `unstable_cache` under tag `projects` (5 min fallback). Anything that writes to the collection must call `revalidateTag("projects")` so changes appear immediately.

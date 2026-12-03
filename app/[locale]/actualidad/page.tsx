@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: "seo.projects" });
   return buildMetadata({
     locale: locale as AppLocale,
-    path: "/proyectos",
+    path: "/actualidad",
     title: t("title"),
     description: t("description"),
   });
@@ -27,7 +27,7 @@ export default async function LocaleProjectsPage({ params }: Props) {
   const tSeo = await getTranslations({ locale, namespace: "seo.projects" });
   const breadcrumbJsonLd = buildBreadcrumbJsonLd(locale as AppLocale, [
     { name: SITE_NAME, path: "/" },
-    { name: tSeo("title"), path: "/proyectos" },
+    { name: tSeo("title"), path: "/actualidad" },
   ]);
 
   return (
