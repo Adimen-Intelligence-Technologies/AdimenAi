@@ -576,7 +576,11 @@
             "Neurrira egindako web aplikazioak",
             "Web diseinua SEOrekin",
             "Online dendak"
-          ]
+          ],
+          "link": {
+            "href": "/diseno-web",
+            "label": "Ikusi web orrien diseinua"
+          }
         }
       ]
     },
@@ -623,7 +627,11 @@
         },
         {
           "name": "Ostalaritza",
-          "description": "TPVa, erreserbak eta eskaerak berez dabiltzanak, baita puntako orduetan ere."
+          "description": "TPVa, erreserbak eta eskaerak berez dabiltzanak, baita puntako orduetan ere.",
+          "link": {
+            "href": "/hosteleria",
+            "label": "Ikusi ostalaritzarako soluzioak"
+          }
         },
         {
           "name": "Merkataritza",

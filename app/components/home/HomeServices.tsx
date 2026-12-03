@@ -1,12 +1,15 @@
 "use client";
 
-import { Bot, Check, Smartphone, Store, type LucideIcon } from "lucide-react";
-import { useTranslations } from "next-intl";
+import { ArrowRight, Bot, Check, Smartphone, Store, type LucideIcon } from "lucide-react";
+import Link from "next/link";
+import { useLocale, useTranslations } from "next-intl";
+import { toLocalePath } from "@/lib/locale-path";
 import { Wrapper } from "../Wrapper";
 import { SectionIntro } from "./SectionIntro";
 import { useRevealOnce } from "./useRevealOnce";
 
-type Chapter = { title: string; description: string; items: string[] };
+/** `link` (opcional) enlaza el bloque con su página propia, p. ej. Apps web → /diseno-web */
+type Chapter = { title: string; description: string; items: string[]; link?: { href: string; label: string } };
 
 /** Cada bloque tiene su ancla: el menú de la cabecera baja directamente a él */
 const CHAPTERS: { id: string; icon: LucideIcon }[] = [
@@ -17,6 +20,7 @@ const CHAPTERS: { id: string; icon: LucideIcon }[] = [
 
 function ChapterCard({ id, icon: Icon, chapter, index }: { id: string; icon: LucideIcon; chapter: Chapter; index: number }) {
   const { ref, isVisible } = useRevealOnce<HTMLElement>();
+  const locale = useLocale();
 
   return (
     <article
@@ -46,6 +50,15 @@ function ChapterCard({ id, icon: Icon, chapter, index }: { id: string; icon: Luc
           </li>
         ))}
       </ul>
+      {chapter.link && (
+        <Link
+          href={toLocalePath(locale, chapter.link.href)}
+          className="group mt-6 inline-flex items-center gap-2 text-base font-semibold text-[#6C47FF] transition-colors duration-200 hover:text-[#1C1135]"
+        >
+          {chapter.link.label}
+          <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" aria-hidden="true" />
+        </Link>
+      )}
     </article>
   );
 }

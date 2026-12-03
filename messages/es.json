@@ -576,7 +576,11 @@
             "Aplicaciones web a medida",
             "Diseño web con SEO",
             "Tiendas online"
-          ]
+          ],
+          "link": {
+            "href": "/diseno-web",
+            "label": "Ver diseño de páginas web"
+          }
         }
       ]
     },
@@ -623,7 +627,11 @@
         },
         {
           "name": "Hostelería",
-          "description": "TPV, reservas y pedidos que funcionan solos, también en hora punta."
+          "description": "TPV, reservas y pedidos que funcionan solos, también en hora punta.",
+          "link": {
+            "href": "/hosteleria",
+            "label": "Ver soluciones para hostelería"
+          }
         },
         {
           "name": "Comercio",
