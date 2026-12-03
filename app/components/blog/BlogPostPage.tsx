@@ -9,7 +9,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
 import { toLocalePath } from "@/lib/locale-path";
-import { SITE_URL, SITE_NAME } from "@/lib/seo";
+import { SITE_URL, SITE_NAME, absoluteUrl } from "@/lib/seo";
 import type { AppLocale } from "@/i18n/routing";
 
 type Props = {
@@ -77,7 +77,7 @@ export async function BlogPostPage({ params }: Props) {
     "@type": "BlogPosting",
     headline: post.title,
     description: post.excerpt,
-    image: `${SITE_URL}${coverImage}`,
+    image: absoluteUrl(coverImage),
     datePublished: post.publishedAt || undefined,
     author: { "@type": "Organization", name: SITE_NAME },
     publisher: { "@type": "Organization", name: SITE_NAME },
@@ -150,7 +150,7 @@ export async function BlogPostPage({ params }: Props) {
           <div className="relative mt-10 aspect-[16/10] overflow-hidden rounded-[28px] border border-white/20 shadow-2xl shadow-black/5 sm:aspect-[21/9]">
             <Image
               src={coverImage}
-              alt=""
+              alt={post.imageAlt ?? ""}
               fill
               priority
               sizes="(min-width: 1200px) 1120px, 100vw"

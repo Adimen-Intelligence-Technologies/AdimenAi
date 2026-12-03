@@ -1,5 +1,5 @@
 import { BlogPostPage } from "@/app/components/blog/BlogPostPage";
-import { getAllPostSlugs, getPostBySlug } from "@/lib/blog";
+import { getAllPostSlugs, getPostBySlug, getPostImage } from "@/lib/blog";
 import { routing, type AppLocale } from "@/i18n/routing";
 import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
@@ -35,6 +35,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     path: `/blog/${slug}`,
     title: `${post.title} | AdimenAI`,
     description: post.metaDescription,
+    ogImage: getPostImage(post),
+    ogImageAlt: post.imageAlt ?? post.title,
     type: "article",
     publishedTime: post.publishedAt,
   });

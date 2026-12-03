@@ -8,6 +8,10 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: path.resolve(__dirname),
   },
+  // Blog cover images hosted on Vercel Blob (frontmatter `image:`), rendered with next/image.
+  images: {
+    remotePatterns: [{ protocol: "https", hostname: "*.public.blob.vercel-storage.com" }],
+  },
   // The English version of the site was removed (see ADAIDEV-175): /en/* used to be
   // indexable, so redirect it permanently to the Spanish equivalent instead of
   // returning 404 and losing the ranking signals.

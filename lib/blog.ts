@@ -14,7 +14,9 @@ export interface BlogFrontmatter {
   metaDescription: string;
   publishedAt: string;
   language: AppLocale;
+  /** Cover image: a site path (/foo.jpg) or an absolute Vercel Blob URL. Also used as og:image/twitter:image. */
   image?: string;
+  imageAlt?: string;
 }
 
 export interface BlogPost extends BlogFrontmatter {
@@ -45,6 +47,7 @@ function readPostFile(slug: string, locale: AppLocale): BlogPost | null {
           : "",
     language: (data.language as AppLocale) ?? locale,
     image: typeof data.image === "string" ? data.image : undefined,
+    imageAlt: typeof data.imageAlt === "string" ? data.imageAlt : undefined,
     content,
   };
 }
