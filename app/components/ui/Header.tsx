@@ -60,8 +60,8 @@ export function Header() {
       <header className="relative z-50 border-b border-zinc-200 bg-white">
         <Wrapper className="flex flex-wrap items-center justify-between gap-4 py-5 px-4 sm:px-6 lg:px-10">
           <div className="flex items-center gap-6">
-            <Link href={toLocalePath(locale, '/')} aria-label="Ir a inicio">
-              <Image src="/logo/adimenai-logo.png" alt="Adimenai logo" width={150} height={42} className="object-contain" />
+            <Link href={toLocalePath(locale, '/')} aria-label={`AdimenAI – ${t('home')}`}>
+              <Image src="/logo/adimenai-logo.png" alt="AdimenAI" width={150} height={42} className="object-contain" />
             </Link>
             <nav className="hidden xl:block">
               <ul className="flex items-center gap-1 text-sm text-gray-600">

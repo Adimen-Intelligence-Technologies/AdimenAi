@@ -541,7 +541,8 @@
       "full": "Prozesuak optimizatzen ditugu, zure marka indartzen dugu eta zure negozioa azkartzen dugu",
       "subtitle": "Etorkizuneko industria eraikitzen dugu"
     },
-    "trust": "Dagoeneko gugan konfiantza duten enpresak",
+    "tools": "Erabiltzen ditugun tresnak",
+    "toolLogoAlt": "{name} logoa",
     "services": {
       "badge": "Gure zerbitzuak",
       "title": "Zer egiten dugu?",

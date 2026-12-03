@@ -541,7 +541,8 @@
       "full": "Optimizamos procesos, potenciamos su marca y aceleramos su negocio",
       "subtitle": "Construimos la industria del futuro"
     },
-    "trust": "Empresas que ya confían en nosotros",
+    "tools": "Herramientas con las que trabajamos",
+    "toolLogoAlt": "Logo de {name}",
     "services": {
       "badge": "Nuestros servicios",
       "title": "¿Qué hacemos?",
