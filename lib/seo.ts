@@ -11,7 +11,10 @@ const OG_LOCALE_MAP: Record<AppLocale, string> = {
   eu: "eu_ES",
 };
 
-function absoluteUrl(path: string): string {
+// Absolute URLs (e.g. Vercel Blob: https://<store>.public.blob.vercel-storage.com/...) are
+// returned as-is; site-relative paths get the canonical host prepended.
+export function absoluteUrl(path: string): string {
+  if (/^https?:\/\//i.test(path)) return path;
   return `${SITE_URL}${path.startsWith("/") ? path : `/${path}`}`;
 }
 
@@ -21,6 +24,7 @@ type BuildMetadataOptions = {
   title: string;
   description: string;
   ogImage?: string;
+  ogImageAlt?: string;
   type?: "website" | "article";
   publishedTime?: string;
 };
@@ -31,6 +35,7 @@ export function buildMetadata({
   title,
   description,
   ogImage,
+  ogImageAlt,
   type = "website",
   publishedTime,
 }: BuildMetadataOptions): Metadata {
@@ -57,14 +62,14 @@ export function buildMetadata({
       siteName: SITE_NAME,
       locale: OG_LOCALE_MAP[locale],
       type,
-      images: [{ url: image }],
+      images: [{ url: image, alt: ogImageAlt ?? title }],
       ...(type === "article" && publishedTime ? { publishedTime } : {}),
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: [image],
+      images: [{ url: image, alt: ogImageAlt ?? title }],
     },
   };
 }
