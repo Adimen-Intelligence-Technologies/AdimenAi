@@ -38,8 +38,12 @@ const baseOrganizationJsonLd = {
     "Digitalización de empresas",
     "Formación en IA",
   ],
-  // TODO: añadir la URL de la página de LinkedIn y la ficha de Google Business Profile.
-  sameAs: ["https://herrikonekt.com"],
+  sameAs: [
+    "https://www.linkedin.com/company/adimen-intelligence-technologies-s-l",
+    // Ficha de Google Business Profile (enlace corto, sin /review)
+    "https://g.page/r/CdmA2CkH0zkjEBM",
+    "https://herrikonekt.com",
+  ],
 };
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
