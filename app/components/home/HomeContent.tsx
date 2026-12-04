@@ -20,10 +20,8 @@ import { HomeProjects } from "./HomeProjects";
  */
 export async function HomeContent({ locale }: { locale: AppLocale }) {
   const tFaq = await getTranslations({ locale, namespace: "faqSection" });
-  const faqItems = Array.from({ length: 6 }, (_, index) => ({
-    question: tFaq(`items.${index}.question`),
-    answer: tFaq(`items.${index}.answer`),
-  }));
+  // Same items the visible FAQ shows; the count comes from the messages so they can't drift.
+  const faqItems = tFaq.raw("items") as { question: string; answer: string }[];
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -44,7 +42,7 @@ export async function HomeContent({ locale }: { locale: AppLocale }) {
       <HomeProcess />
       <HomeSectors />
       <CtaSection />
-      <FaqSection />
+      <FaqSection count={faqItems.length} />
       {/* Se oculta sola mientras no haya proyectos publicados */}
       <HomeProjects locale={locale} />
       <ContactBlock />

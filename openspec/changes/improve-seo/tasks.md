@@ -17,11 +17,12 @@
 
 ## 3. Structured data
 
-- [ ] 3.1 Add a small server component `app/components/seo/JsonLd.tsx` that renders `<script type="application/ld+json">{JSON.stringify(data)}</script>`.
-- [ ] 3.2 Render `Organization`/`LocalBusiness` JSON-LD once in `app/layout.tsx` (name, url, logo, contact point, Elgoibar address).
-- [ ] 3.3 Add `BreadcrumbList` JSON-LD to every non-homepage page added in Task 1.4/1.5.
-- [ ] 3.4 Add `Article`/`BlogPosting` JSON-LD to `app/[locale]/blog/[slug]/page.tsx` using the post's title/date/image.
-- [ ] 3.5 Add `FAQPage` JSON-LD to the homepage, sourced from the same content passed to the visible `FaqSection`.
+- [x] 3.1 Add a small server component `app/components/seo/JsonLd.tsx` that renders `<script type="application/ld+json">{JSON.stringify(data)}</script>`.
+- [x] 3.2 Render `Organization`/`LocalBusiness` JSON-LD once in `app/layout.tsx` (name, url, logo, contact point, Elgoibar address).
+- [x] 3.3 Add `BreadcrumbList` JSON-LD to every non-homepage page added in Task 1.4/1.5.
+- [x] 3.4 Add `NewsArticle` JSON-LD to `/actualidad/[slug]` (`app/components/projects/ProjectPage.tsx`, formerly the blog) using the post's title/date/image.
+- [x] 3.5 Add `FAQPage` JSON-LD to the homepage, sourced from the same content passed to the visible `FaqSection`.
+- [x] 3.5b Add a `WebSite` node (site name) next to the company node in `app/layout.tsx`, and `Course` JSON-LD (`ItemList`) on `/formacion-ia-empresas`; reference the company via `ORGANIZATION_REF` (with `name`) from every `provider`/`author`/`publisher`.
 - [ ] 3.6 Validate all structured data with Google's Rich Results Test (or `schema-dts`/similar local validation) against a preview deploy.
 
 ## 4. Route consolidation
