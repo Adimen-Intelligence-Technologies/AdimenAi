@@ -100,7 +100,7 @@ export default async function WebDesignPage({ params }: Props) {
       <WebDesignPlans />
       <CtaSection namespace="webDesignPage.cta" id="llamanos" />
       <FaqSection namespace="webDesignPage.faq" count={FAQ_COUNT} />
-      <ContactBlock defaultSubject="web-presence" />
+      <ContactBlock defaultSubject="web-design" />
     </div>
   );
 }

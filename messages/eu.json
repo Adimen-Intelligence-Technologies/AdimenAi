@@ -237,9 +237,14 @@
     "phonePlaceholder": "{phone}",
     "subject": "Gaia",
     "subjectPlaceholder": "Hautatu gai bat...",
-    "subjectOtherGroup": "Beste bat",
-    "subjectOther": "Beste kontsulta bat",
-    "subjectPos": "Salmenta puntuak (TPV)",
+    "subjects": {
+      "ai-agents": "IA agenteak eta automatizazioa",
+      "digitalization": "Digitalizazioa: kudeaketa-softwarea, TPVa eta TicketBAI",
+      "apps": "App mugikorrak eta web aplikazioak",
+      "web-design": "Web diseinua eta online dendak",
+      "training": "IA prestakuntza enpresentzat",
+      "other": "Beste kontsulta bat"
+    },
     "message": "Mezua",
     "messagePlaceholder": "Nola lagun zaitzakegu?",
     "submit": "Bidali eskaera",

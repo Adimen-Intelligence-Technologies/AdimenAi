@@ -4,6 +4,7 @@ import { useEffect } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { toLocalePath } from "@/lib/locale-path";
 import { SITE_URL } from "@/lib/seo";
+import { CONTACT_SUBJECTS, contactSubjectPath, isContactSubject } from "@/lib/contact-subjects";
 
 // WebMCP (https://developer.chrome.com/docs/ai/webmcp/imperative-api) lets in-browser AI agents
 // call these tools instead of scraping the page. The API is an origin trial and still changing,
@@ -72,18 +73,6 @@ function absolute(path: string): string {
   return `${SITE_URL}${path}`;
 }
 
-const CONTACT_SUBJECTS = [
-  "ai-automation",
-  "web-presence",
-  "digital-marketing",
-  "graphic-solutions",
-  "management-software",
-  "herrikonekt-apps",
-  "training",
-  "pos",
-  "other",
-] as const;
-
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
 function asString(value: unknown): string {
@@ -92,7 +81,9 @@ function asString(value: unknown): string {
 
 export function WebMcpTools() {
   const locale = useLocale();
-  const tNav = useTranslations("nav");
+  const tForm = useTranslations("contactForm");
+  const tServices = useTranslations("home.services");
+  const tWebDesign = useTranslations("webDesignPage");
   const tContact = useTranslations("contact");
   const email = tContact("email");
   const phone = tContact("phone");
@@ -101,63 +92,24 @@ export function WebMcpTools() {
     const modelContext = getModelContext();
     if (!modelContext) return;
 
+    // Same ids as the contact form's "Asunto" options (lib/contact-subjects.ts).
+    const chapters = tServices.raw("chapters") as { description: string; items: string[] }[];
+    const webPlans = tWebDesign.raw("plans.items") as { name: string }[];
     const services = [
+      { id: "ai-agents" as const, description: chapters[0].description, includes: chapters[0].items },
+      { id: "digitalization" as const, description: chapters[1].description, includes: chapters[1].items },
+      { id: "apps" as const, description: chapters[2].description, includes: chapters[2].items },
       {
-        id: "ai-automation",
-        name: tNav("aiAutomation"),
-        description: tNav("aiAutomationDesc"),
-        includes: [tNav("aiAutomationRpa"), tNav("aiAutomationChatbots"), tNav("aiAutomationCrm")],
+        id: "web-design" as const,
+        description: tWebDesign("hero.description"),
+        includes: webPlans.map((plan) => plan.name),
       },
-      {
-        id: "web-presence",
-        name: tNav("webPresence"),
-        description: tNav("webPresenceDesc"),
-        includes: [
-          tNav("webPresenceWebsites"),
-          tNav("webPresenceEcommerce"),
-          tNav("webPresencePhotography"),
-          tNav("webPresenceSocialMedia"),
-        ],
-        url: absolute(toLocalePath(locale, "/diseno-web")),
-      },
-      {
-        id: "digital-marketing",
-        name: tNav("digitalMarketing"),
-        description: tNav("digitalMarketingDesc"),
-        includes: [tNav("digitalMarketingSeo"), tNav("digitalMarketingSem"), tNav("digitalMarketingAds")],
-      },
-      {
-        id: "graphic-solutions",
-        name: tNav("graphicSolutions"),
-        description: tNav("graphicSolutionsDesc"),
-        includes: [
-          tNav("graphicSolutionsDesign"),
-          tNav("graphicSolutionsBusinessCards"),
-          tNav("graphicSolutionsGuestBooks"),
-          tNav("graphicSolutionsStationery"),
-          tNav("graphicSolutionsMerchandising"),
-        ],
-      },
-      {
-        id: "management-software",
-        name: tNav("managementSoftware"),
-        description: tNav("managementSoftwareDesc"),
-        includes: [
-          tNav("managementSoftwareRetail"),
-          tNav("managementSoftwareHospitality"),
-          tNav("managementSoftwareFood"),
-          tNav("managementSoftwareBeauty"),
-        ],
-        url: absolute(toLocalePath(locale, "/hosteleria")),
-      },
-      {
-        id: "herrikonekt-apps",
-        name: tNav("herrikonektApps"),
-        description: tNav("herrikonektAppsDesc"),
-        includes: [tNav("herrikonektAppsAndroid"), tNav("herrikonektAppsIos")],
-        url: "https://www.herrikonekt.com",
-      },
-    ];
+      { id: "training" as const, description: chapters[3].description, includes: chapters[3].items },
+    ].map((service) => ({
+      ...service,
+      name: tForm(`subjects.${service.id}`),
+      url: absolute(contactSubjectPath(service.id, locale)),
+    }));
 
     const tools: WebMcpTool[] = [
       {
@@ -228,8 +180,8 @@ export function WebMcpTools() {
       {
         name: "list_services",
         description:
-          "List the services AdimenAI offers (AI and automation, web, digital marketing, graphic design, " +
-          "management software/POS, mobile apps) plus contact details. Service ids can be used as `subject` in send_contact_request.",
+          "List the services AdimenAI offers (AI agents and automation, business digitalization/POS/TicketBAI, " +
+          "mobile and web apps, web design, AI training) plus contact details. Service ids can be used as `subject` in send_contact_request.",
         inputSchema: { type: "object", properties: {} },
         annotations: { readOnlyHint: true },
         async execute() {
@@ -257,7 +209,7 @@ export function WebMcpTools() {
             subject: {
               type: "string",
               enum: [...CONTACT_SUBJECTS],
-              description: "Topic of the request (service id from list_services, \"pos\" or \"other\").",
+              description: "Topic of the request (service id from list_services, or \"other\").",
             },
             message: { type: "string", description: "What the user needs (at least 10 characters)." },
           },
@@ -266,21 +218,20 @@ export function WebMcpTools() {
         annotations: { readOnlyHint: false, consequentialHint: true },
         async execute(input, client) {
           const name = asString(input.name);
-          const email = asString(input.email);
-          const phone = asString(input.phone);
+          // userEmail, not email: `email` (AdimenAI's address) is used in the error messages below.
+          const userEmail = asString(input.email);
+          const userPhone = asString(input.phone);
           const message = asString(input.message);
-          const subject = (CONTACT_SUBJECTS as readonly string[]).includes(asString(input.subject))
-            ? asString(input.subject)
-            : "other";
+          const subject = isContactSubject(asString(input.subject)) ? asString(input.subject) : "other";
 
           if (!name) return "Error: `name` is required.";
-          if (!EMAIL_RE.test(email)) return "Error: `email` is not a valid email address.";
+          if (!EMAIL_RE.test(userEmail)) return "Error: `email` is not a valid email address.";
           if (message.length < 10) return "Error: `message` must be at least 10 characters.";
 
           const res = await fetch("/api/contact", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ name, email, phone, subject, message, website: "" }),
+            body: JSON.stringify({ name, email: userEmail, phone: userPhone, subject, message, website: "" }),
             signal: client?.signal,
           });
 
@@ -304,7 +255,7 @@ export function WebMcpTools() {
     }
 
     return () => controller.abort();
-  }, [locale, tNav, email, phone]);
+  }, [locale, tForm, tServices, tWebDesign, email, phone]);
 
   return null;
 }
