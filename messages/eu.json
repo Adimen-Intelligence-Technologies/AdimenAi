@@ -545,7 +545,8 @@
       "full": "Prozesuak optimizatzen ditugu, zure marka indartzen dugu eta zure negozioa azkartzen dugu",
       "subtitle": "Etorkizuneko industria eraikitzen dugu"
     },
-    "trust": "Dagoeneko gugan konfiantza duten enpresak",
+    "trust": "Erabiltzen ditugun tresnak",
+    "toolLogoAlt": "{name} logoa",
     "services": {
       "badge": "Gure zerbitzuak",
       "title": "Zer <hl>egiten dugu</hl>?",
@@ -639,7 +640,11 @@
         },
         {
           "name": "Ostalaritza",
-          "description": "TPVa, erreserbak eta eskaerak berez dabiltzanak, baita puntako orduetan ere."
+          "description": "TPVa, erreserbak eta eskaerak berez dabiltzanak, baita puntako orduetan ere.",
+          "link": {
+            "href": "/hosteleria",
+            "label": "Ikusi ostalaritzarako soluzioak"
+          }
         },
         {
           "name": "Merkataritza",

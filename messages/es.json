@@ -545,7 +545,8 @@
       "full": "Optimizamos procesos, potenciamos tu marca y aceleramos tu negocio",
       "subtitle": "Construimos la industria del futuro"
     },
-    "trust": "Empresas que ya confían en nosotros",
+    "trust": "Herramientas con las que trabajamos",
+    "toolLogoAlt": "Logo de {name}",
     "services": {
       "badge": "Nuestros servicios",
       "title": "¿Qué <hl>hacemos</hl>?",
@@ -639,7 +640,11 @@
         },
         {
           "name": "Hostelería",
-          "description": "TPV, reservas y pedidos que funcionan solos, también en hora punta."
+          "description": "TPV, reservas y pedidos que funcionan solos, también en hora punta.",
+          "link": {
+            "href": "/hosteleria",
+            "label": "Ver soluciones para hostelería"
+          }
         },
         {
           "name": "Comercio",
