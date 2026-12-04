@@ -20,13 +20,15 @@ import {
   Wrench,
   type LucideIcon,
 } from "lucide-react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import { toLocalePath } from "@/lib/locale-path";
 import { Wrapper } from "../Wrapper";
 import { UseCaseCard, type UseCaseStep } from "../ui/UseCaseCard";
 import { highlight } from "../ui/highlight";
 import { SectionIntro } from "./SectionIntro";
 
-type Sector = { name: string; description: string; steps: string[] };
+/** `link` (opcional) enlaza el sector con su página propia, p. ej. Hostelería → /hosteleria */
+type Sector = { name: string; description: string; steps: string[]; link?: { href: string; label: string } };
 
 /** Iconos de los 3 pasos de cada sector; los textos van en home.sectors.items.N.steps */
 const STEP_ICONS: [LucideIcon, LucideIcon, LucideIcon][] = [
@@ -40,6 +42,7 @@ const STEP_ICONS: [LucideIcon, LucideIcon, LucideIcon][] = [
 
 export function HomeSectors() {
   const t = useTranslations("home.sectors");
+  const locale = useLocale();
   const sectors = t.raw("items") as Sector[];
 
   return (
@@ -65,6 +68,7 @@ export function HomeSectors() {
                   title={sector.name}
                   description={sector.description}
                   steps={steps}
+                  link={sector.link && { href: toLocalePath(locale, sector.link.href), label: sector.link.label }}
                 />
               );
             })}

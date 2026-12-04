@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import type { LucideIcon } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, type LucideIcon } from "lucide-react";
 import { revealClass } from "../home/useRevealOnce";
 
 interface CardProps {
@@ -10,6 +11,8 @@ interface CardProps {
   icon: LucideIcon;
   index: number;
   variant?: "numeric" | "icon";
+  /** Optional internal link shown at the bottom of the card (already locale-aware). */
+  link?: { href: string; label: string };
 }
 
 export function Card({
@@ -18,6 +21,7 @@ export function Card({
   icon: Icon,
   index,
   variant = "numeric",
+  link,
 }: CardProps) {
   const cardRef = useRef<HTMLDivElement | null>(null);
   const [isVisible, setIsVisible] = useState(false);
@@ -74,10 +78,15 @@ export function Card({
       </div>
       <h3 className={`${titleClass} font-semibold text-slate-950 tracking-tight`}>{title}</h3>
       <p className={descriptionClass}>{description}</p>
-      {/* <p className="mt-6 text-base tracking-tight font-medium text-black transition-colors duration-200 hover:text-[#6C47FF] cursor-pointer inline-flex items-center gap-2">
-        Más información
-        <span aria-hidden="true">→</span>
-      </p> */}
+      {link && (
+        <Link
+          href={link.href}
+          className="group mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#6C47FF] transition-colors duration-200 hover:text-[#1C1135]"
+        >
+          {link.label}
+          <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" aria-hidden="true" />
+        </Link>
+      )}
     </div>
   );
 }

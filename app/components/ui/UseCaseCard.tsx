@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState, type CSSProperties } from "react";
-import { Check, type LucideIcon } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, Check, type LucideIcon } from "lucide-react";
 import { revealClass } from "../home/useRevealOnce";
 
 export interface UseCaseStep {
@@ -15,6 +16,8 @@ interface UseCaseCardProps {
   /** Exactly 3 steps: input → what we automate → result. */
   steps: [UseCaseStep, UseCaseStep, UseCaseStep];
   index: number;
+  /** Optional internal link shown at the bottom of the card (already locale-aware). */
+  link?: { href: string; label: string };
 }
 
 const STEP_CLASSES = ["automation-flow-step-0", "automation-flow-step-1", "automation-flow-step-2"];
@@ -24,7 +27,7 @@ const STEP_CLASSES = ["automation-flow-step-0", "automation-flow-step-1", "autom
  * Un punto recorre los 3 pasos y cada uno se enciende al llegar (keyframes en globals.css).
  * La animación solo corre mientras la tarjeta está en pantalla.
  */
-export function UseCaseCard({ title, description, steps, index }: UseCaseCardProps) {
+export function UseCaseCard({ title, description, steps, index, link }: UseCaseCardProps) {
   const cardRef = useRef<HTMLDivElement | null>(null);
   const [isVisible, setIsVisible] = useState(false);
   const [isPlaying, setIsPlaying] = useState(false);
@@ -105,6 +108,15 @@ export function UseCaseCard({ title, description, steps, index }: UseCaseCardPro
 
       <h3 className="text-lg font-semibold leading-tight tracking-tight text-slate-950">{title}</h3>
       <p className="mt-2 text-sm leading-snug text-black">{description}</p>
+      {link && (
+        <Link
+          href={link.href}
+          className="group mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#6C47FF] transition-colors duration-200 hover:text-[#1C1135]"
+        >
+          {link.label}
+          <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" aria-hidden="true" />
+        </Link>
+      )}
     </div>
   );
 }

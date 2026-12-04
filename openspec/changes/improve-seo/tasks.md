@@ -17,11 +17,12 @@
 
 ## 3. Structured data
 
-- [ ] 3.1 Add a small server component `app/components/seo/JsonLd.tsx` that renders `<script type="application/ld+json">{JSON.stringify(data)}</script>`.
-- [ ] 3.2 Render `Organization`/`LocalBusiness` JSON-LD once in `app/layout.tsx` (name, url, logo, contact point, Elgoibar address).
-- [ ] 3.3 Add `BreadcrumbList` JSON-LD to every non-homepage page added in Task 1.4/1.5.
-- [ ] 3.4 Add `Article`/`BlogPosting` JSON-LD to `app/[locale]/blog/[slug]/page.tsx` using the post's title/date/image.
-- [ ] 3.5 Add `FAQPage` JSON-LD to the homepage, sourced from the same content passed to the visible `FaqSection`.
+- [x] 3.1 Add a small server component `app/components/seo/JsonLd.tsx` that renders `<script type="application/ld+json">{JSON.stringify(data)}</script>`.
+- [x] 3.2 Render `Organization`/`LocalBusiness` JSON-LD once in `app/layout.tsx` (name, url, logo, contact point, Elgoibar address).
+- [x] 3.3 Add `BreadcrumbList` JSON-LD to every non-homepage page added in Task 1.4/1.5.
+- [x] 3.4 Add `NewsArticle` JSON-LD to `/actualidad/[slug]` (`app/components/projects/ProjectPage.tsx`, formerly the blog) using the post's title/date/image.
+- [x] 3.5 Add `FAQPage` JSON-LD to the homepage, sourced from the same content passed to the visible `FaqSection`.
+- [x] 3.5b Add a `WebSite` node (site name) next to the company node in `app/layout.tsx`, and `Course` JSON-LD (`ItemList`) on `/formacion-ia-empresas`; reference the company via `ORGANIZATION_REF` (with `name`) from every `provider`/`author`/`publisher`.
 - [ ] 3.6 Validate all structured data with Google's Rich Results Test (or `schema-dts`/similar local validation) against a preview deploy.
 
 ## 4. Route consolidation
@@ -41,9 +42,18 @@
 - [ ] 5.4 Apply the same lazy-loading treatment wherever `automatization-animation.mp4` is used.
 - [ ] 5.5 Verify visually (desktop + mobile viewport) that the hero and video sections look unchanged, and confirm via browser devtools network panel that the videos no longer download on initial page load.
 
-## 6. Final verification
+## 6. Blog post social images (Vercel Blob)
 
-- [ ] 6.1 Run `npx tsc --noEmit` and `pnpm lint`.
-- [ ] 6.2 Spot-check `/`, `/en`, `/eu`, a blog post, and `/contacto` in a preview deploy for: correct `<title>`, `lang`, canonical, hreflang, OG tags, and JSON-LD via view-source.
-- [ ] 6.3 Re-confirm `https://<preview-url>/sitemap.xml` and `/robots.txt` are correct and consistent.
-- [ ] 6.4 Once merged and deployed to production, submit the updated sitemap in Google Search Console and request re-indexing of the homepage.
+- [ ] 6.1 Create a Vercel Blob store in the Vercel dashboard (Storage) and connect it to the project (provisions `BLOB_READ_WRITE_TOKEN`).
+- [x] 6.2 Allow `*.public.blob.vercel-storage.com` in `next.config.ts` `images.remotePatterns` so `next/image` can render Blob-hosted covers.
+- [x] 6.3 Make `lib/seo.ts`'s `absoluteUrl` pass absolute URLs through unchanged, and emit `alt` on OG/Twitter images.
+- [x] 6.4 Pass the post cover (`getPostImage`) and `imageAlt` as `ogImage`/`ogImageAlt` from `app/[locale]/blog/[slug]/page.tsx`'s `generateMetadata`; reuse `absoluteUrl` for the `BlogPosting` JSON-LD image.
+- [ ] 6.5 Upload 1200×630 cover images to Blob and set `image:` (and `imageAlt:`) in each post's frontmatter (`blogs/<slug>/{es,eu}.md`).
+- [ ] 6.6 Validate a post with the Facebook Sharing Debugger, LinkedIn Post Inspector and an X card preview.
+
+## 7. Final verification
+
+- [ ] 7.1 Run `npx tsc --noEmit` and `pnpm lint`.
+- [ ] 7.2 Spot-check `/`, `/en`, `/eu`, a blog post, and `/contacto` in a preview deploy for: correct `<title>`, `lang`, canonical, hreflang, OG tags, and JSON-LD via view-source.
+- [ ] 7.3 Re-confirm `https://<preview-url>/sitemap.xml` and `/robots.txt` are correct and consistent.
+- [ ] 7.4 Once merged and deployed to production, submit the updated sitemap in Google Search Console and request re-indexing of the homepage.

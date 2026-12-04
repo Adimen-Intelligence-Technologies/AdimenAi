@@ -7,6 +7,21 @@ export const SITE_NAME = "AdimenAI";
 export const DEFAULT_OG_IMAGE = "/logo/adimenai-logo.png";
 /** @id of the company node (ProfessionalService in app/layout.tsx); reference it as provider/publisher. */
 export const ORGANIZATION_ID = `${SITE_URL}/#empresa`;
+/** @id of the WebSite node (app/layout.tsx). */
+export const WEBSITE_ID = `${SITE_URL}/#web`;
+
+/**
+ * Compact company node for provider/author/publisher. Same @id as the full node in
+ * app/layout.tsx, with name/url/logo repeated because Google's validators check each
+ * block on its own and require `name` (Course.provider, Article.publisher…).
+ */
+export const ORGANIZATION_REF = {
+  "@type": "Organization",
+  "@id": ORGANIZATION_ID,
+  name: SITE_NAME,
+  url: SITE_URL,
+  logo: { "@type": "ImageObject", url: `${SITE_URL}${DEFAULT_OG_IMAGE}` },
+} as const;
 
 const OG_LOCALE_MAP: Record<AppLocale, string> = {
   es: "es_ES",

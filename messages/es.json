@@ -217,7 +217,7 @@
       },
       {
         "question": "¿Emitís factura con IVA?",
-        "answer": "Sí. Somos autónomos registrados en España con todas las obligaciones fiscales al día. Emitimos factura con IVA y operamos con empresas de toda Europa con NIF intracomunitario."
+        "answer": "Sí. Somos una sociedad limitada (S.L.) registrada en España, con todas las obligaciones fiscales al día. Emitimos factura con IVA y operamos con empresas de toda Europa con NIF intracomunitario."
       }
     ]
   },
@@ -585,7 +585,8 @@
       "full": "Optimizamos procesos, potenciamos tu marca y aceleramos tu negocio",
       "subtitle": "Construimos la industria del futuro"
     },
-    "trust": "Empresas que ya confían en nosotros",
+    "trust": "Herramientas con las que trabajamos",
+    "toolLogoAlt": "Logo de {name}",
     "services": {
       "badge": "Nuestros servicios",
       "title": "¿Qué <hl>hacemos</hl>?",
@@ -689,7 +690,11 @@
             "Reservas",
             "Pedidos",
             "TPV"
-          ]
+          ],
+          "link": {
+            "href": "/hosteleria",
+            "label": "Ver soluciones para hostelería"
+          }
         },
         {
           "name": "Comercio",

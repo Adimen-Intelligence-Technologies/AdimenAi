@@ -1,6 +1,7 @@
 import type { NextConfig } from "next";
 import path from "path";
 import createNextIntlPlugin from 'next-intl/plugin';
+import { legacyRedirects } from './lib/legacy-urls';
 
 const withNextIntl = createNextIntlPlugin('./i18n.ts');
 
@@ -17,18 +18,15 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: path.resolve(__dirname),
   },
-  // The English version of the site was removed (see ADAIDEV-175): /en/* used to be
-  // indexable, so redirect it permanently to the Spanish equivalent instead of
-  // returning 404 and losing the ranking signals.
+  // The English version (ADAIDEV-175) and the old blog were removed but are still indexed:
+  // the pages with an equivalent get a 301, the rest a 410 Gone (proxy.ts).
   async redirects() {
     return [
       // statusCode 301 (not permanent: true, which is a 308) so the redirect is
       // read as a canonical move by search engines.
-      { source: '/en', destination: '/', statusCode: 301 },
-      { source: '/en/:path*', destination: '/:path*', statusCode: 301 },
-      // The blog became the projects section: old blog URLs (posts no longer exist) go to the list.
-      { source: '/blog/:path*', destination: '/actualidad', statusCode: 301 },
-      { source: '/eu/blog/:path*', destination: '/eu/actualidad', statusCode: 301 },
+      // Old blog and English URLs: exact map in lib/legacy-urls.ts. Whatever old URL
+      // isn't listed there gets 410 Gone from proxy.ts (which runs after these).
+      ...legacyRedirects(),
       // The projects section moved from /proyectos to /actualidad (same slugs).
       { source: '/proyectos', destination: '/actualidad', statusCode: 301 },
       { source: '/proyectos/:slug', destination: '/actualidad/:slug', statusCode: 301 },

@@ -217,7 +217,7 @@
       },
       {
         "question": "BEZarekin faktura ematen duzue?",
-        "answer": "Bai. Espainian erregistratutako autonomoak gara eta betebehar fiskal guztiak egunean ditugu. BEZarekin faktura ematen dugu eta Europako enpresekin lan egiten dugu."
+        "answer": "Bai. Espainian erregistratutako erantzukizun mugatuko sozietatea (S.L.) gara, eta betebehar fiskal guztiak egunean ditugu. BEZarekin faktura ematen dugu eta Europako enpresekin lan egiten dugu."
       }
     ]
   },
@@ -585,7 +585,8 @@
       "full": "Prozesuak optimizatzen ditugu, zure marka indartzen dugu eta zure negozioa azkartzen dugu",
       "subtitle": "Etorkizuneko industria eraikitzen dugu"
     },
-    "trust": "Dagoeneko gugan konfiantza duten enpresak",
+    "trust": "Erabiltzen ditugun tresnak",
+    "toolLogoAlt": "{name} logoa",
     "services": {
       "badge": "Gure zerbitzuak",
       "title": "Zer <hl>egiten dugu</hl>?",
@@ -689,7 +690,11 @@
             "Erreserbak",
             "Eskaerak",
             "TPVa"
-          ]
+          ],
+          "link": {
+            "href": "/hosteleria",
+            "label": "Ikusi ostalaritzarako soluzioak"
+          }
         },
         {
           "name": "Merkataritza",
