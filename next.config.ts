@@ -34,6 +34,12 @@ const nextConfig: NextConfig = {
       { source: '/proyectos/:slug', destination: '/actualidad/:slug', statusCode: 301 },
       { source: '/eu/proyectos', destination: '/eu/actualidad', statusCode: 301 },
       { source: '/eu/proyectos/:slug', destination: '/eu/actualidad/:slug', statusCode: 301 },
+      // Spanish has no prefix (localePrefix 'as-needed'): the next-intl proxy sends /es/* to /*
+      // with a temporary 307, which would chain 307 → 301. These run before the proxy, so the
+      // old /es/ URLs go straight to their final address with a single 301.
+      { source: '/es/proyectos', destination: '/actualidad', statusCode: 301 },
+      { source: '/es/proyectos/:slug', destination: '/actualidad/:slug', statusCode: 301 },
+      { source: '/es/blog/:path*', destination: '/actualidad', statusCode: 301 },
     ];
   },
   // WebMCP origin trial token (https://developer.chrome.com/origintrials), see app/components/WebMcpTools.tsx.
