@@ -37,7 +37,6 @@ const nextConfig: NextConfig = {
       // old /es/ URLs go straight to their final address with a single 301.
       { source: '/es/proyectos', destination: '/actualidad', statusCode: 301 },
       { source: '/es/proyectos/:slug', destination: '/actualidad/:slug', statusCode: 301 },
-      { source: '/es/blog/:path*', destination: '/actualidad', statusCode: 301 },
     ];
   },
   // WebMCP origin trial token (https://developer.chrome.com/origintrials), see app/components/WebMcpTools.tsx.
