@@ -9,7 +9,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getTranslations } from "next-intl/server";
 import { toLocalePath } from "@/lib/locale-path";
-import { DEFAULT_OG_IMAGE, ORGANIZATION_ID, SITE_URL, SITE_NAME } from "@/lib/seo";
+import { buildBreadcrumbJsonLd, ORGANIZATION_REF, SITE_URL, SITE_NAME } from "@/lib/seo";
 import { skipImageOptimization } from "@/lib/utils";
 import type { AppLocale } from "@/i18n/routing";
 
@@ -70,16 +70,6 @@ export async function ProjectPage({ slug, locale }: Props) {
   const relatedProjects = await getRelatedProjects(project, language, 4);
   const [beforeContact, afterContact] = splitForContact(stripLeadingTitle(project.content));
 
-  // Same @id as the company node in app/layout.tsx; name/url/logo repeated so the
-  // article is valid on its own for tools that don't merge nodes by @id.
-  const organization = {
-    "@type": "Organization",
-    "@id": ORGANIZATION_ID,
-    name: SITE_NAME,
-    url: SITE_URL,
-    logo: { "@type": "ImageObject", url: `${SITE_URL}${DEFAULT_OG_IMAGE}` },
-  };
-
   const articleJsonLd = {
     "@context": "https://schema.org",
     "@type": "NewsArticle",
@@ -89,19 +79,16 @@ export async function ProjectPage({ slug, locale }: Props) {
     inLanguage: project.language,
     datePublished: project.publishedAt || undefined,
     dateModified: project.updatedAt || project.publishedAt || undefined,
-    author: organization,
-    publisher: organization,
+    author: ORGANIZATION_REF,
+    publisher: ORGANIZATION_REF,
     mainEntityOfPage: { "@type": "WebPage", "@id": projectUrl },
   };
 
-  const breadcrumbJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      { "@type": "ListItem", position: 1, name: t("breadcrumb"), item: `${SITE_URL}${backToListHref}` },
-      { "@type": "ListItem", position: 2, name: project.title, item: projectUrl },
-    ],
-  };
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd(language, [
+    { name: SITE_NAME, path: "/" },
+    { name: t("breadcrumb"), path: "/actualidad" },
+    { name: project.title, path: `/actualidad/${slug}` },
+  ]);
 
   return (
     <div className="bg-zinc-50 text-zinc-900">

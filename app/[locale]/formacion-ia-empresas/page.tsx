@@ -1,7 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import type { Metadata } from "next";
 import type { AppLocale } from "@/i18n/routing";
-import { buildMetadata, buildBreadcrumbJsonLd, ORGANIZATION_ID, SITE_NAME, SITE_URL } from "@/lib/seo";
+import { buildMetadata, buildBreadcrumbJsonLd, ORGANIZATION_REF, SITE_NAME, SITE_URL } from "@/lib/seo";
 import { toLocalePath } from "@/lib/locale-path";
 import { JsonLd } from "@/app/components/seo/JsonLd";
 import { ContactBlock } from "@/app/components/ui/ContactBlock";
@@ -71,7 +71,7 @@ export default async function FormacionIaEmpresasPage({ params }: Props) {
         inLanguage: locale,
         educationalLevel: item.level,
         timeRequired: hoursToIsoDuration(item.hours),
-        provider: { "@id": ORGANIZATION_ID },
+        provider: ORGANIZATION_REF,
       },
     })),
   };
