@@ -201,6 +201,92 @@ body {
   }
 }
 
+/*
+ * Automatizaciones (UseCaseCard): un punto recorre los 3 pasos del proceso y cada
+ * paso se enciende cuando llega. Mismo ciclo para todo, así se reinician juntos.
+ * Solo transform/opacity. Con "reducir movimiento" se ven los 3 pasos encendidos.
+ */
+.automation-flow-dot,
+.automation-flow-step-0,
+.automation-flow-step-1,
+.automation-flow-step-2,
+.automation-flow-done {
+  animation-duration: 4.8s;
+  animation-delay: var(--flow-delay, 0s);
+  animation-iteration-count: infinite;
+  animation-fill-mode: both;
+  animation-play-state: paused;
+}
+[data-playing="true"] .automation-flow-dot,
+[data-playing="true"] .automation-flow-step-0,
+[data-playing="true"] .automation-flow-step-1,
+[data-playing="true"] .automation-flow-step-2,
+[data-playing="true"] .automation-flow-done {
+  animation-play-state: running;
+}
+.automation-flow-dot {
+  animation-name: automationFlowDot;
+  animation-timing-function: cubic-bezier(0.45, 0, 0.55, 1);
+}
+.automation-flow-step-0 {
+  animation-name: automationFlowStep0;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+.automation-flow-step-1 {
+  animation-name: automationFlowStep1;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+.automation-flow-step-2 {
+  animation-name: automationFlowStep2;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+.automation-flow-done {
+  animation-name: automationFlowDone;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes automationFlowDot {
+  0% { transform: translateX(0); opacity: 0; }
+  8% { transform: translateX(0); opacity: 1; }
+  80% { transform: translateX(100%); opacity: 1; }
+  86%, 100% { transform: translateX(100%); opacity: 0; }
+}
+@keyframes automationFlowStep0 {
+  0% { opacity: 0; transform: scale(0.85); }
+  6%, 90% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(0.85); }
+}
+@keyframes automationFlowStep1 {
+  0%, 40% { opacity: 0; transform: scale(0.85); }
+  46%, 90% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(0.85); }
+}
+@keyframes automationFlowStep2 {
+  0%, 77% { opacity: 0; transform: scale(0.85); }
+  83%, 90% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(0.85); }
+}
+@keyframes automationFlowDone {
+  0%, 82% { opacity: 0; transform: scale(0.6); }
+  86%, 90% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(0.6); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .automation-flow-dot {
+    animation: none;
+    opacity: 0;
+  }
+  .automation-flow-step-0,
+  .automation-flow-step-1,
+  .automation-flow-step-2,
+  .automation-flow-done {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}
+
 /* La web es de una sola página: el menú baja a cada sección con scroll suave */
 @media (prefers-reduced-motion: no-preference) {
   html {

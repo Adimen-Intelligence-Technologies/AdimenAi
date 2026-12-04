@@ -97,35 +97,75 @@
     "items": [
       {
         "title": "Gestión de pedidos",
-        "description": "Los pedidos entran, se validan y llegan a almacén sin tocar nada."
+        "description": "Los pedidos entran, se validan y llegan a almacén sin tocar nada.",
+        "steps": [
+          "Pedido",
+          "Validado",
+          "Almacén"
+        ]
       },
       {
         "title": "Facturación automática",
-        "description": "Facturas emitidas, enviadas y cumpliendo TicketBAI en segundos."
+        "description": "Facturas emitidas, enviadas y cumpliendo TicketBAI en segundos.",
+        "steps": [
+          "Venta",
+          "Factura TicketBAI",
+          "Enviada"
+        ]
       },
       {
         "title": "Informes automáticos",
-        "description": "Tus números clave en tu correo cada lunes, sin hojas de cálculo."
+        "description": "Tus números clave en tu correo cada lunes, sin hojas de cálculo.",
+        "steps": [
+          "Tus datos",
+          "Informe",
+          "Tu correo"
+        ]
       },
       {
         "title": "Gestión de emails",
-        "description": "La IA lee, clasifica y responde los correos repetitivos."
+        "description": "La IA lee, clasifica y responde los correos repetitivos.",
+        "steps": [
+          "Correo",
+          "La IA lo clasifica",
+          "Respondido"
+        ]
       },
       {
         "title": "Seguimiento de leads",
-        "description": "Cada contacto recibe su seguimiento en el momento justo."
+        "description": "Cada contacto recibe su seguimiento en el momento justo.",
+        "steps": [
+          "Nuevo contacto",
+          "Seguimiento",
+          "Cliente"
+        ]
       },
       {
         "title": "Alertas",
-        "description": "Te avisamos cuando algo importa: un impago, un pico de ventas, un fallo."
+        "description": "Te avisamos cuando algo importa: un impago, un pico de ventas, un fallo.",
+        "steps": [
+          "Ventas y cobros",
+          "Algo cambia",
+          "Te avisa"
+        ]
       },
       {
         "title": "Control de stock",
-        "description": "Stock al día y pedidos a proveedor cuando baja del mínimo."
+        "description": "Stock al día y pedidos a proveedor cuando baja del mínimo.",
+        "steps": [
+          "Venta",
+          "Bajo mínimo",
+          "Pedido a proveedor"
+        ]
       },
       {
         "title": "Atención al cliente",
-        "description": "Un asistente que responde 24/7 y pasa a tu equipo lo complejo."
+        "description": "Un asistente que responde 24/7 y pasa a tu equipo lo complejo.",
+        "steps": [
+          "Pregunta",
+          "Asistente IA",
+          "Tu equipo"
+        ]
       }
     ]
   },
@@ -636,11 +676,21 @@
       "items": [
         {
           "name": "Industria",
-          "description": "Control de producción, mantenimiento y pedidos conectados con tu ERP."
+          "description": "Control de producción, mantenimiento y pedidos conectados con tu ERP.",
+          "steps": [
+            "Producción",
+            "Mantenimiento",
+            "Pedidos en tu ERP"
+          ]
         },
         {
           "name": "Hostelería",
           "description": "TPV, reservas y pedidos que funcionan solos, también en hora punta.",
+          "steps": [
+            "Reservas",
+            "Pedidos",
+            "TPV"
+          ],
           "link": {
             "href": "/hosteleria",
             "label": "Ver soluciones para hostelería"
@@ -648,19 +698,39 @@
         },
         {
           "name": "Comercio",
-          "description": "Tienda física y online con el mismo stock, las mismas ventas y los mismos clientes."
+          "description": "Tienda física y online con el mismo stock, las mismas ventas y los mismos clientes.",
+          "steps": [
+            "Tienda física",
+            "Mismo stock",
+            "Tienda online"
+          ]
         },
         {
           "name": "Inmobiliarias",
-          "description": "Leads, visitas y documentación gestionados sin perseguir papeles."
+          "description": "Leads, visitas y documentación gestionados sin perseguir papeles.",
+          "steps": [
+            "Nuevo lead",
+            "Visita",
+            "Documentación"
+          ]
         },
         {
           "name": "Talleres",
-          "description": "Citas, presupuestos y aviso al cliente en cuanto el vehículo está listo."
+          "description": "Citas, presupuestos y aviso al cliente en cuanto el vehículo está listo.",
+          "steps": [
+            "Cita",
+            "Presupuesto",
+            "Aviso al cliente"
+          ]
         },
         {
           "name": "Sector público",
-          "description": "Trámites digitales y una atención ciudadana más rápida y accesible."
+          "description": "Trámites digitales y una atención ciudadana más rápida y accesible.",
+          "steps": [
+            "Trámite online",
+            "Gestión digital",
+            "Ciudadano atendido"
+          ]
         }
       ]
     },

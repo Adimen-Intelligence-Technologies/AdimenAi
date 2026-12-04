@@ -40,8 +40,8 @@ export async function HomeContent({ locale }: { locale: AppLocale }) {
       <HomeServices />
       <UseCasesSection />
       <HomeProcess />
-      <HomeSectors />
       <CtaSection />
+      <HomeSectors />
       <FaqSection count={faqItems.length} />
       {/* Se oculta sola mientras no haya proyectos publicados */}
       <HomeProjects locale={locale} />
