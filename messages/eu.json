@@ -97,35 +97,75 @@
     "items": [
       {
         "title": "Eskaeren kudeaketa",
-        "description": "Eskaerak sartu, balidatu eta biltegira iristen dira ezer ukitu gabe."
+        "description": "Eskaerak sartu, balidatu eta biltegira iristen dira ezer ukitu gabe.",
+        "steps": [
+          "Eskaera",
+          "Balidatuta",
+          "Biltegia"
+        ]
       },
       {
         "title": "Fakturazio automatikoa",
-        "description": "Fakturak segundotan igorri eta bidalita, TicketBAI betez."
+        "description": "Fakturak segundotan igorri eta bidalita, TicketBAI betez.",
+        "steps": [
+          "Salmenta",
+          "TicketBAI faktura",
+          "Bidalita"
+        ]
       },
       {
         "title": "Txosten automatikoak",
-        "description": "Zure zenbaki nagusiak zure postan astelehenero, kalkulu-orririk gabe."
+        "description": "Zure zenbaki nagusiak zure postan astelehenero, kalkulu-orririk gabe.",
+        "steps": [
+          "Zure datuak",
+          "Txostena",
+          "Zure posta"
+        ]
       },
       {
         "title": "Emailen kudeaketa",
-        "description": "IAk mezu errepikakorrak irakurri, sailkatu eta erantzuten ditu."
+        "description": "IAk mezu errepikakorrak irakurri, sailkatu eta erantzuten ditu.",
+        "steps": [
+          "Posta",
+          "IAk sailkatzen du",
+          "Erantzunda"
+        ]
       },
       {
         "title": "Lead-en jarraipena",
-        "description": "Kontaktu bakoitzak bere jarraipena jasotzen du une egokian."
+        "description": "Kontaktu bakoitzak bere jarraipena jasotzen du une egokian.",
+        "steps": [
+          "Kontaktu berria",
+          "Jarraipena",
+          "Bezeroa"
+        ]
       },
       {
         "title": "Alertak",
-        "description": "Garrantzizko zerbait gertatzen denean abisatzen dizugu: ordaindu gabeko faktura bat, salmenta-gorakada bat, akats bat."
+        "description": "Garrantzizko zerbait gertatzen denean abisatzen dizugu: ordaindu gabeko faktura bat, salmenta-gorakada bat, akats bat.",
+        "steps": [
+          "Salmentak eta kobrak",
+          "Zerbait aldatzen da",
+          "Abisua"
+        ]
       },
       {
         "title": "Stock kontrola",
-        "description": "Stocka egunean, eta hornitzaileari eskaerak minimotik behera jaisten denean."
+        "description": "Stocka egunean, eta hornitzaileari eskaerak minimotik behera jaisten denean.",
+        "steps": [
+          "Salmenta",
+          "Gutxienekoaren azpitik",
+          "Hornitzaileari eskaera"
+        ]
       },
       {
         "title": "Bezeroarentzako arreta",
-        "description": "24/7 erantzuten duen laguntzailea, konplexuena zure taldeari pasatzen diona."
+        "description": "24/7 erantzuten duen laguntzailea, konplexuena zure taldeari pasatzen diona.",
+        "steps": [
+          "Galdera",
+          "IA laguntzailea",
+          "Zure taldea"
+        ]
       }
     ]
   },
