@@ -1,7 +1,5 @@
-import Link from "next/link";
-import { ArrowRight, Check, LayoutTemplate, MapPin, ShoppingCart, Sparkles } from "lucide-react";
-import { useLocale, useTranslations } from "next-intl";
-import { toLocalePath } from "@/lib/locale-path";
+import { Check, LayoutTemplate, MapPin, ShoppingCart, Sparkles } from "lucide-react";
+import { useTranslations } from "next-intl";
 import { Wrapper } from "../Wrapper";
 import { Button } from "../ui/Button";
 
@@ -11,9 +9,8 @@ const PLANS = [
   { icon: ShoppingCart, featured: false },
 ];
 
-export function WebDesignPlans({ priceGuideSlug }: { priceGuideSlug: string }) {
+export function WebDesignPlans() {
   const t = useTranslations("webDesignPage.plans");
-  const locale = useLocale();
 
   return (
     <section id="tipos-de-web" className="border-b border-zinc-200">
@@ -86,17 +83,6 @@ export function WebDesignPlans({ priceGuideSlug }: { priceGuideSlug: string }) {
                 </article>
               ))}
             </div>
-
-            <p className="mt-12 text-center text-base text-zinc-800">
-              {t("priceNote")}{" "}
-              <Link
-                href={toLocalePath(locale, `/blog/${priceGuideSlug}`)}
-                className="group inline-flex items-center gap-1 font-semibold text-[#6C47FF] underline-offset-4 hover:underline"
-              >
-                {t("priceGuide")}
-                <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" />
-              </Link>
-            </p>
           </div>
         </div>
       </Wrapper>

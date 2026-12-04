@@ -10,12 +10,13 @@ import { HomeHero } from "./HomeHero";
 import { HomeServices } from "./HomeServices";
 import { HomeProcess } from "./HomeProcess";
 import { HomeSectors } from "./HomeSectors";
-import { HomeBlog } from "./HomeBlog";
+import { HomeProjects } from "./HomeProjects";
 
 /**
  * Home de una sola página. Cada sección tiene un id al que apuntan el menú y
  * el footer: #servicios (#automatizacion, #digitalizacion, #apps),
- * #automatizaciones, #proceso, #sectores, #blog, #faq y #contacto.
+ * #automatizaciones, #proceso, #sectores, #proyectos, #faq y #contacto.
+ * Los proyectos van en su propia página (/actualidad).
  */
 export async function HomeContent({ locale }: { locale: AppLocale }) {
   const tFaq = await getTranslations({ locale, namespace: "faqSection" });
@@ -43,8 +44,9 @@ export async function HomeContent({ locale }: { locale: AppLocale }) {
       <HomeProcess />
       <HomeSectors />
       <CtaSection />
-      <HomeBlog locale={locale} />
       <FaqSection />
+      {/* Se oculta sola mientras no haya proyectos publicados */}
+      <HomeProjects locale={locale} />
       <ContactBlock />
     </div>
   );

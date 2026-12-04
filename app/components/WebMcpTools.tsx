@@ -35,7 +35,7 @@ function getModelContext(): ModelContext | null {
   return candidate && typeof candidate.registerTool === "function" ? candidate : null;
 }
 
-type PostSummary = {
+type ProjectSummary = {
   slug: string;
   title: string;
   excerpt: string;
@@ -44,17 +44,17 @@ type PostSummary = {
   url: string;
 };
 
-const indexCache = new Map<string, Promise<PostSummary[]>>();
+const indexCache = new Map<string, Promise<ProjectSummary[]>>();
 
-function loadBlogIndex(locale: string): Promise<PostSummary[]> {
+function loadProjectIndex(locale: string): Promise<ProjectSummary[]> {
   let cached = indexCache.get(locale);
   if (!cached) {
-    cached = fetch(`/api/blog/${locale}`)
+    cached = fetch(`/api/projects/${locale}`)
       .then((res) => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        return res.json() as Promise<{ posts: PostSummary[] }>;
+        return res.json() as Promise<{ projects: ProjectSummary[] }>;
       })
-      .then((data) => data.posts)
+      .then((data) => data.projects)
       .catch((error) => {
         indexCache.delete(locale);
         throw error;
@@ -79,6 +79,7 @@ const CONTACT_SUBJECTS = [
   "graphic-solutions",
   "management-software",
   "herrikonekt-apps",
+  "training",
   "pos",
   "other",
 ] as const;
@@ -92,6 +93,9 @@ function asString(value: unknown): string {
 export function WebMcpTools() {
   const locale = useLocale();
   const tNav = useTranslations("nav");
+  const tContact = useTranslations("contact");
+  const email = tContact("email");
+  const phone = tContact("phone");
 
   useEffect(() => {
     const modelContext = getModelContext();
@@ -157,21 +161,21 @@ export function WebMcpTools() {
 
     const tools: WebMcpTool[] = [
       {
-        name: "search_blog_posts",
+        name: "search_projects",
         description:
-          "Search AdimenAI's blog (AI, automation, websites, SEO, POS and small-business management articles). " +
-          "Returns matching posts with slug, title, excerpt, tags, date and URL. Omit `query` to get the latest posts.",
+          "Search the projects AdimenAI has delivered (AI and automation, websites, POS, apps, branding...). " +
+          "Returns matching projects with slug, title, excerpt, tags, date and URL. Omit `query` to get the latest projects.",
         inputSchema: {
           type: "object",
           properties: {
             query: { type: "string", description: "Keywords to search in titles, excerpts and tags." },
-            tag: { type: "string", description: "Only return posts with this tag, e.g. \"IA\" or \"TPV\"." },
+            tag: { type: "string", description: "Only return projects with this tag, e.g. \"IA\" or \"TPV\"." },
             limit: { type: "number", description: "Maximum number of results (1-20, default 5)." },
           },
         },
         annotations: { readOnlyHint: true },
         async execute(input) {
-          const posts = await loadBlogIndex(locale);
+          const posts = await loadProjectIndex(locale);
           const terms = normalize(asString(input.query)).split(/\s+/).filter(Boolean);
           const tag = normalize(asString(input.tag));
           const limit = Math.min(20, Math.max(1, Number(input.limit) || 5));
@@ -198,13 +202,13 @@ export function WebMcpTools() {
         },
       },
       {
-        name: "get_blog_post",
+        name: "get_project",
         description:
-          "Get the full Markdown content of an AdimenAI blog post by its slug (use search_blog_posts to find slugs).",
+          "Get the full Markdown description of an AdimenAI project by its slug (use search_projects to find slugs).",
         inputSchema: {
           type: "object",
           properties: {
-            slug: { type: "string", description: "Post slug, e.g. \"agentes-ia-empresas-casos\"." },
+            slug: { type: "string", description: "Project slug, as returned by search_projects." },
           },
           required: ["slug"],
         },
@@ -213,11 +217,11 @@ export function WebMcpTools() {
           const slug = asString(input.slug);
           if (!/^[a-z0-9-]+$/.test(slug)) return "Invalid slug.";
 
-          const res = await fetch(`/api/blog/${locale}/${slug}`, { signal: client?.signal });
-          if (res.status === 404) return `No blog post found with slug "${slug}".`;
-          if (!res.ok) return `Could not load the post (HTTP ${res.status}).`;
+          const res = await fetch(`/api/projects/${locale}/${slug}`, { signal: client?.signal });
+          if (res.status === 404) return `No project found with slug "${slug}".`;
+          if (!res.ok) return `Could not load the project (HTTP ${res.status}).`;
 
-          const post = (await res.json()) as PostSummary & { content: string };
+          const post = (await res.json()) as ProjectSummary & { content: string };
           return JSON.stringify({ ...post, url: absolute(post.url) });
         },
       },
@@ -232,8 +236,8 @@ export function WebMcpTools() {
           return JSON.stringify({
             company: "AdimenAI",
             location: "Gipuzkoa, Euskadi (Spain)",
-            email: "info@adimenai.com",
-            phone: "+34 641 195184",
+            email,
+            phone,
             contactPage: absolute(toLocalePath(locale, "/contacto")),
             services,
           });
@@ -284,10 +288,10 @@ export function WebMcpTools() {
             return "Contact request sent. The AdimenAI team will reply to the provided email, usually within 24 hours.";
           }
           if (res.status === 429) {
-            return "Too many requests from this connection. Ask the user to try again in a few minutes or email info@adimenai.com.";
+            return `Too many requests from this connection. Ask the user to try again in a few minutes or email ${email}.`;
           }
           const data = (await res.json().catch(() => null)) as { error?: string } | null;
-          return `Could not send the request (${data?.error ?? `HTTP ${res.status}`}). The user can email info@adimenai.com instead.`;
+          return `Could not send the request (${data?.error ?? `HTTP ${res.status}`}). The user can email ${email} instead.`;
         },
       },
     ];
@@ -300,7 +304,7 @@ export function WebMcpTools() {
     }
 
     return () => controller.abort();
-  }, [locale, tNav]);
+  }, [locale, tNav, email, phone]);
 
   return null;
 }

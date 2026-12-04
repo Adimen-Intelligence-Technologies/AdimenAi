@@ -8,7 +8,7 @@
     "herrikonektAppsDesc": "Kudeatu zuen negozioa edozein lekutatik",
     "herrikonektAppsAndroid": "Android App",
     "herrikonektAppsIos": "iOS App",
-    "blog": "Bloga",
+    "projects": "Aktualitatea",
     "contact": "kontaktua",
     "menu": "Menua",
     "openMenu": "Ireki menua",
@@ -46,7 +46,8 @@
       "aiAutomation": "IA bidezko automatizazioa",
       "digitalization": "Enpresen digitalizazioa",
       "apps": "Web eta mugikor aplikazioak"
-    }
+    },
+    "training": "IA prestakuntza"
   },
   "language": {
     "switch": "Hizkuntza aldatu",
@@ -91,7 +92,7 @@
   },
   "useCasesSection": {
     "badge": "Automatizazioak",
-    "title": "Zer automatiza dezake zure enpresak?",
+    "title": "Zer <hl>automatiza</hl> dezake zure enpresak?",
     "description": "Hauek dira gure bezeroentzat automatizatzen ditugun prozesu ohikoenetako batzuk.",
     "items": [
       {
@@ -143,13 +144,13 @@
     "button": "Ikusi nola funtzionatzen duen"
   },
   "ctaSection": {
-    "title": "Hurrengo pausoa emateko prest?",
+    "title": "Hurrengo <hl>pausoa</hl> emateko prest?",
     "description": "Lehen deia doan. Konpromisorik gabe. Aurrera eginez gero fakturarekin.",
     "button": "Erreserbatu doako deia"
   },
   "faqSection": {
     "badge": "Ohiko galderak",
-    "title": "Aurkitu zure erantzunak",
+    "title": "Aurkitu zure <hl>erantzunak</hl>",
     "description": "Gure irtenbideei eta zure taldeari nola laguntzen diogun buruzko erantzun azkarrak.",
     "needHelp": "Laguntza gehiago behar duzu?",
     "button": "Jarri gurekin harremanetan",
@@ -182,7 +183,7 @@
   },
   "contactBlock": {
     "badge": "Informazio gehiago behar duzu?",
-    "title": "Jarri gurekin harremanetan",
+    "title": "Jarri gurekin <hl>harremanetan</hl>",
     "description": "",
     "emailLabel": "Emaila",
     "phoneLabel": "Telefonoa"
@@ -193,7 +194,7 @@
     "email": "Emaila",
     "emailPlaceholder": "jane@enpresa.com",
     "phone": "Telefonoa",
-    "phonePlaceholder": "+34 641 195184",
+    "phonePlaceholder": "{phone}",
     "subject": "Gaia",
     "subjectPlaceholder": "Hautatu gai bat...",
     "subjectOtherGroup": "Beste bat",
@@ -233,16 +234,17 @@
     "title": "Ostalaritza",
     "subtitle": "Salmenta puntuak (TPV), agindu elektronikoko gailuak, autozerbitzu kioskoak, balantza elektronikoak, sukalde robotak, pantaila elektronikoak, kudeaketa softwarea... Ezagutu gure produktu guztiak."
   },
-  "blogPage": {
-    "eyebrow": "Bloga",
-    "title": "IA eta automatizazio bloga",
-    "description": "Ezagutu negozioa agente adimendun eta automatizazioarekin bultzatu nahi duten liderrentzako edukia."
+  "projectsPage": {
+    "eyebrow": "Aktualitatea",
+    "title": "Gure aktualitatea",
+    "description": "Zuena bezalako enpresentzat egin ditugun lanetako batzuk: IA bidezko automatizazioa, webguneak, TPVak, aplikazioak eta gehiago.",
+    "empty": "Oraindik ez dago argitaratutako berririk. Itzuli laster."
   },
-  "blogPost": {
-    "back": "Itzuli blogera",
-    "readingTime": "{minutes} min irakurtzeko",
-    "related": "Lotutako artikuluak",
-    "allPosts": "Ikusi artikulu guztiak",
+  "projectPage": {
+    "breadcrumb": "Aktualitatea",
+    "back": "Itzuli aktualitatera",
+    "related": "Aktualitate gehiago",
+    "allProjects": "Ikusi aktualitate guztia",
     "contactBadge": "Zuen enpresarako egokia da?",
     "contactTitle": "Hitz egin dezagun zuen kasuaz",
     "contactDescription": "Kontaiguzu zer hobetu nahi duzun eta 24 ordu baino lehen erantzungo dizugu."
@@ -254,7 +256,7 @@
       "title": "Bisitak bezero bihurtzen dituzten",
       "titleHighlight": "webguneak",
       "description": "Web orri azkarrak, erakargarriak eta Googlen agertzeko prestatuak diseinatzen ditugu. Zuen egiten duzuen bilatzen duenak aurki zaitzan… eta dei zaitzan.",
-      "ctaCall": "Deitu: 641 195184",
+      "ctaCall": "Deitu: {phone}",
       "ctaQuote": "Eskatu doako aurrekontua",
       "trust": [
         "Aurrekontu itxia, ezustekorik gabe",
@@ -386,8 +388,6 @@
       "description": "Guztiek dakarte neurrira egindako diseinua, SEOa, mugikorreko bertsioa eta harreman zuzena. Behar duzunaren araberako aurrekontu itxia ematen dizugu.",
       "recommended": "Gomendatua",
       "cta": "Eskatu aurrekontua",
-      "priceNote": "Prezioen ideia bat egin nahi duzue?",
-      "priceGuide": "Irakurri gure gida: zenbat balio du webgune batek 2026an",
       "items": [
         {
           "name": "Webgune korporatiboa",
@@ -427,11 +427,7 @@
     "cta": {
       "title": "Zuen webgune berriaz hitz egingo dugu?",
       "description": "Kontaiguzu dei batean zer behar duzun eta nola egingo genukeen eta zenbat kostako litzatekeen esango dizugu. Konpromisorik gabe.",
-      "button": "Deitu 641 195184 zenbakira"
-    },
-    "related": {
-      "badge": "Bloga",
-      "title": "Erabaki aurretik, begiratu hau"
+      "button": "Deitu {phone} zenbakira"
     },
     "faq": {
       "badge": "Ohiko galderak",
@@ -442,7 +438,7 @@
       "items": [
         {
           "question": "Zenbat balio du web orri batek?",
-          "answer": "Webgune motaren eta barne hartzen duenaren araberakoa da. Lehen dei baten ondoren aurrekontu itxia ematen dizugu, ezkutuko kosturik gabe. Erreferentzia bat nahi baduzu, gure blogean 2026ko merkatuko prezioen gida bat duzue."
+          "answer": "Webgune motaren eta barne hartzen duenaren araberakoa da. Lehen dei baten ondoren aurrekontu itxia ematen dizugu, ezkutuko kosturik gabe."
         },
         {
           "question": "Zenbat denbora behar da webgune bat egiteko?",
@@ -475,7 +471,6 @@
       "explore": "Arakatu"
     },
     "other": {
-      "blog": "Bloga",
       "cookies": "Cookies",
       "privacy": "Pribatutasun politika",
       "terminos": "Termino eta kondizioak"
@@ -494,9 +489,9 @@
       "title": "AdimenAI | IArekin automatizazioa eta 360° soluzioak zuen negoziorako",
       "description": "IA automatizazio industrialak, negozio-kudeaketa softwarea, ecommerce, webguneak, branding, mugikorretarako appak, TPV, sare sozialen kudeaketa eta publizitatea. Guztia leku bakarrean."
     },
-    "blog": {
-      "title": "IA eta automatizazio bloga | AdimenAI",
-      "description": "Ezagutu negozioa agente adimendun eta automatizazioarekin bultzatu nahi duten liderrentzako edukia."
+    "projects": {
+      "title": "Aktualitatea | AdimenAI",
+      "description": "Zuena bezalako enpresentzat egin ditugun IA bidezko automatizazio, webgune, TPV, aplikazio eta branding proiektuak."
     },
     "contacto": {
       "title": "Harremana | AdimenAI",
@@ -516,7 +511,11 @@
     },
     "webDesign": {
       "title": "Web orrien diseinua Gipuzkoan SEOarekin | AdimenAI",
-      "description": "Web orrien diseinua Gipuzkoan, SEOa barne: webgune azkarrak, mugikorrerako egokituak eta zuri deitzeko pentsatuak. Aurrekontu itxia. Deitu 641 195184."
+      "description": "Web orrien diseinua Gipuzkoan, SEOa barne: webgune azkarrak, mugikorrerako egokituak eta zuri deitzeko pentsatuak. Aurrekontu itxia. Deitu {phone}."
+    },
+    "formacion": {
+      "title": "IA prestakuntza enpresentzat Euskadin | AdimenAI",
+      "description": "IA ikastaroak enpresentzat: ChatGPT, Claude, Gemini, Copilot, agenteak eta n8n. Aurrez aurre Euskadin edo urrunetik. FUNDAEren bidez hobaridun."
     }
   },
   "home": {
@@ -536,16 +535,21 @@
           "before": "Zure",
           "word": "negozioa",
           "after": "azkartzen dugu"
+        },
+        {
+          "before": "",
+          "word": "Zure taldea",
+          "after": "IAn prestatzen dugu"
         }
       ],
       "full": "Prozesuak optimizatzen ditugu, zure marka indartzen dugu eta zure negozioa azkartzen dugu",
       "subtitle": "Etorkizuneko industria eraikitzen dugu"
     },
-    "tools": "Erabiltzen ditugun tresnak",
+    "trust": "Erabiltzen ditugun tresnak",
     "toolLogoAlt": "{name} logoa",
     "services": {
       "badge": "Gure zerbitzuak",
-      "title": "Zer egiten dugu?",
+      "title": "Zer <hl>egiten dugu</hl>?",
       "description": "Adimen artifiziala, kudeaketa-softwarea eta neurrira egindako aplikazioak uztartzen ditugu, zure enpresak gutxiago lan egin, gehiago saldu eta urrunago irits dadin.",
       "chapters": [
         {
@@ -556,7 +560,8 @@
             "RPA prozesuen automatizazioa",
             "SAP, Holded eta Sagerekin integrazioa",
             "IA pribatua zure zerbitzarian"
-          ]
+          ],
+          "linkLabel": "Ikusi gehiago"
         },
         {
           "title": "Enpresen digitalizazioa",
@@ -566,7 +571,8 @@
             "TicketBAI eta faktura elektronikoa",
             "CRM",
             "Administrazio publikoak"
-          ]
+          ],
+          "linkLabel": "Ikusi gehiago"
         },
         {
           "title": "Web eta mugikor aplikazioak",
@@ -577,16 +583,23 @@
             "Web diseinua SEOrekin",
             "Online dendak"
           ],
-          "link": {
-            "href": "/diseno-web",
-            "label": "Ikusi web orrien diseinua"
-          }
+          "linkLabel": "Ikusi gehiago"
+        },
+        {
+          "title": "IA prestakuntza",
+          "description": "Zure taldeak IA modu kritikoan erabil dezan ikastaroak: ChatGPT, Claude, Gemini, Copilot, agenteak eta n8n. Aurrez aurre, urrunetik edo mistoa.",
+          "items": [
+            "14 pakete arloka",
+            "Edukiak, tailerra eta emaitza pakete bakoitzean",
+            "FUNDAEren bidez hobaridun"
+          ],
+          "linkLabel": "Ikusi IA prestakuntza"
         }
       ]
     },
     "process": {
       "badge": "Nola lan egiten dugu",
-      "title": "Lau urrats argi, letra txikirik gabe",
+      "title": "Lau urrats argi, <hl>letra txikirik gabe</hl>",
       "description": "Badakizu zer egingo dugun, zenbat balio duen eta noiz egongo den prest.",
       "weeks": "aste",
       "steps": [
@@ -619,7 +632,7 @@
     },
     "sectors": {
       "badge": "Sektoreak",
-      "title": "Lan egiten dugun sektoreak",
+      "title": "Lan egiten dugun <hl>sektoreak</hl>",
       "items": [
         {
           "name": "Industria",
@@ -651,11 +664,898 @@
         }
       ]
     },
-    "blog": {
-      "badge": "Bloga",
-      "title": "IA eta automatizazio bloga",
-      "description": "Ideia praktikoak zure enpresak adimen artifizialarekin eta automatizazioarekin hobeto lan egin dezan.",
-      "button": "Ikusi artikulu guztiak"
+    "projects": {
+      "badge": "Aktualitatea",
+      "title": "Gure <hl>aktualitatea</hl>",
+      "description": "Zuena bezalako enpresentzat egin ditugun lanetako batzuk.",
+      "button": "Ikusi aktualitate guztia"
+    }
+  },
+  "formacionPage": {
+    "breadcrumb": "IA prestakuntza",
+    "hero": {
+      "eyebrow": "IA prestakuntza enpresentzat",
+      "title": "Prestatu zure taldea <hl>IAn</hl> eta aurreztu orduak astero",
+      "subtitle": "ChatGPT, Claude, Gemini, Copilot, agenteen eta n8n-ren ikastaro praktikoak, enpresako benetako lanerako pentsatuak. Aurrez aurre Euskadin edo urrunetik, eta FUNDAEren bidez hobaridun.",
+      "cta": "Erreserbatu zure diagnostiko doakoa"
+    },
+    "why": {
+      "badge": "Zergatik orain",
+      "title": "IA dagoeneko hemen dago. <hl>Zure taldeak</hl> jakin behar du erabiltzen",
+      "items": [
+        {
+          "title": "IA dagoeneko hemen dago",
+          "text": "Zure bezeroek, lehiakideek eta hornitzaileek dagoeneko erabiltzen dute. Ezagutzen ez duenak erritmoa galtzen du."
+        },
+        {
+          "title": "Orduak astero",
+          "text": "Behin eta berriz egiten diren lanak, hala nola mezuak, txostenak edo datuak, denbora zati batean egin daitezke."
+        },
+        {
+          "title": "Arau gabeko arriskua",
+          "text": "Arau argirik gabe, pertsona bakoitzak nahi duen moduan erabiltzen du IA: datuak filtratzen dira eta erabakiak berrikusi gabe hartzen dira."
+        },
+        {
+          "title": "IAren Europako Erregelamendua",
+          "text": "IAren Europako Erregelamenduaren 4. artikuluak enpresei eskatzen die IA sistemak erabiltzen dituen langileek ezagutza nahikoa izatea bermatzea. Betebeharra da, ez aukera."
+        }
+      ]
+    },
+    "tools": {
+      "badge": "Tresnak",
+      "title": "Prestakuntzan erabiltzen ditugun <hl>tresnak</hl>",
+      "description": "Enpresek gaur egun erabiltzen dituzten tresnekin lan egiten dugu, eta taldeko eta prozesu bakoitzerako egokiena aukeratzen dugu.",
+      "items": [
+        {
+          "name": "Claude",
+          "text": "Proiektuak, dokumentu luzeak eta analisi zorrotza. Informazio konplexua idazteko, berrikusteko eta laburtzeko egokia."
+        },
+        {
+          "name": "ChatGPT",
+          "text": "Asistente hedatuena. Idazteko, ikertzeko, edukia sortzeko eta eguneroko lanak automatizatzeko erabilgarria."
+        },
+        {
+          "name": "Gemini",
+          "text": "Google Workspace-rekin integratua: Gmail, Docs, Sheets eta Drive."
+        },
+        {
+          "name": "Copilot",
+          "text": "Microsoft 365-ekin integratua: Word, Excel, Outlook eta Teams."
+        },
+        {
+          "name": "Grok",
+          "text": "xAI-ren asistentea, X-en integratua. Joerak jarraitzeko eta eztabaida publikoa monitorizatzeko erabilgarria."
+        },
+        {
+          "name": "n8n",
+          "text": "Aplikazioak konektatzeko eta fluxu automatikoak sortzeko plataforma, zure datuen kontrol osoarekin."
+        },
+        {
+          "name": "Supabase",
+          "text": "Datu-basea eta backend-a, IA tresnak eta aplikazioak dituzten informazioa gordetzeko."
+        },
+        {
+          "name": "Lovable",
+          "text": "Deskribapen batetik aplikazioak eta web prototipoak sortzea, ideiak azkar balioztatzeko."
+        }
+      ]
+    },
+    "packages": {
+      "badge": "Paketeak",
+      "title": "14 prestakuntza-pakete, <hl>arloka</hl>",
+      "description": "Pakete bakoitzak ordu kopurua, maila eta nori zuzendua dagoen adierazten du. Azpi-menuak edukiak, tailerra eta espero den emaitza ditu.",
+      "labels": {
+        "hours": "ordu",
+        "level": "Maila",
+        "audience": "Nori zuzendua",
+        "contents": "Edukiak",
+        "workshop": "Tailerra",
+        "result": "Emaitza",
+        "toggle": "Ikusi edukiak, tailerra eta emaitza"
+      },
+      "groups": [
+        {
+          "id": "fundamentos",
+          "title": "Oinarriak eta segurtasuna",
+          "items": [
+            {
+              "name": "IA zuzendarientzat",
+              "hours": "8",
+              "level": "Hasiera",
+              "audience": "Enpresarentzat IAk zer ekarri dezakeen ulertu nahi duten zuzendariei eta erdi-mailako arduradunei.",
+              "contents": [
+                "Zer den IA sortzailea eta zer ez den",
+                "Enpresaren funtzio bakoitzeko erabilera kasuak",
+                "Proiektuak nola lehenetsi eta itzulera nola neurtu"
+              ],
+              "workshop": "Zure enpresarentzako IA aukeren mapa",
+              "result": "3 erabilera kasuren zerrenda lehenetsia, eragin eta kostu kalkuluekin."
+            },
+            {
+              "name": "IA segurua eta arduratsua",
+              "hours": "6",
+              "level": "Hasiera",
+              "audience": "Plantilla osoa. Europako IA Erregelamendua eta RGPD betetzeko ezinbestekoa.",
+              "contents": [
+                "Arriskuak: datu pertsonalak, enpresa-sekretuak eta IAren akatsak",
+                "Zer informazio ez den IA batean sartu behar",
+                "Barne erabilera politika eta giza berrikuspena"
+              ],
+              "workshop": "Zure enpresarentzako IA erabilera politika idaztea",
+              "result": "Erabilera onargarriko dokumentua eta taldearentzako prestakuntza txantiloia."
+            },
+            {
+              "name": "Prompting profesionala",
+              "hours": "6",
+              "level": "Hasiera",
+              "audience": "Egunero IA erabiltzen duen eta emaitza hobeak nahi dituen edonor.",
+              "contents": [
+                "Prompt on baten egitura",
+                "Testuingurua, adibideak eta irteera formatua",
+                "ChatGPT, Claude, Gemini, Copilot eta Grok alderatzea"
+              ],
+              "workshop": "Zure ohiko lanetarako prompt liburutegia",
+              "result": "Zure lanerako probatutako 10 prompt multzoa."
+            }
+          ]
+        },
+        {
+          "id": "asistentes",
+          "title": "IA laguntzaileak",
+          "items": [
+            {
+              "name": "ChatGPT taldeentzat",
+              "hours": "8",
+              "level": "Hasiera",
+              "audience": "Administrazio, marketin eta salmenta taldeei, testuetan eta analisietan denbora irabazi nahi dutenei.",
+              "contents": [
+                "Txatak, proiektuak eta GPT pertsonalizatuak",
+                "Dokumentuen, kalkulu-orrien eta irudien analisia",
+                "Enpresa bertsioko pribatutasun praktika onak"
+              ],
+              "workshop": "Zure departamentuko zeregin baterako laguntzaile propioa sortzea",
+              "result": "Martxan dagoen GPT bat eta taldearentzako erabilera jarraibideak."
+            },
+            {
+              "name": "Claude taldeentzat",
+              "hours": "8",
+              "level": "Hasiera",
+              "audience": "Dokumentu luzeekin, kontratuekin, txostenekin edo proposamenekin lan egiten duten taldeei.",
+              "contents": [
+                "Erreferentzia dokumentuekin proiektuak",
+                "Txosten luzeen berrikuspena eta laburpena",
+                "Proposamenak enpresaren tonuarekin idaztea"
+              ],
+              "workshop": "Zure enpresako dokumentu erreal bat Claude-rekin berrikustea",
+              "result": "Zure txostenetarako edo proposamenetarako lan-fluxu dokumentatua."
+            },
+            {
+              "name": "Gemini eta Google Workspace",
+              "hours": "6",
+              "level": "Hasiera",
+              "audience": "Gmail, Docs, Sheets eta Drive erabiltzen dituzten enpresei.",
+              "contents": [
+                "Gemini Gmail, Docs eta Sheets-en",
+                "Bilerak eta kalkulu-orriak laburtzea",
+                "Fitxategiak Drive-n antolatzea"
+              ],
+              "workshop": "Hileko txosten bat Sheets-en Gemini-rekin automatizatzea",
+              "result": "Taldeak berrerabil ditzakeen Docs eta Sheets txantiloiak."
+            },
+            {
+              "name": "Microsoft Copilot Microsoft 365-en",
+              "hours": "6",
+              "level": "Hasiera",
+              "audience": "Word, Excel, Outlook eta Teams erabiltzen dituzten enpresei.",
+              "contents": [
+                "Copilot Word, Excel eta PowerPoint-en",
+                "Posta elektronikoak eta Teams bilerak laburtzea",
+                "Copilot-en mugak eta baimenak enpresan"
+              ],
+              "workshop": "Aurkezpen bat eta datu analisi bat Copilot-ekin prestatzea",
+              "result": "Microsoft 365-en IArekin lan-ohiturak."
+            }
+          ]
+        },
+        {
+          "id": "agentes",
+          "title": "Agenteak eta automatizazioa",
+          "items": [
+            {
+              "name": "IA agenteak enpresentzat",
+              "hours": "12",
+              "level": "Erdi-maila",
+              "audience": "IAk zeregin osoak exekutatzea nahi duten enpresei: arreta, sailkapena edo erantzunak.",
+              "contents": [
+                "Zer den agente bat eta nola desberdintzen den chatbot batetik",
+                "Tresnak, baimenak eta mugak",
+                "Giza gainbegiratzea eta ekintzen erregistroa"
+              ],
+              "workshop": "Zure enpresako benetako zeregin baterako agente bat diseinatzea",
+              "result": "Eraikitzeko eta probatzeko prest dagoen agentearen espezifikazioa."
+            },
+            {
+              "name": "n8n-rekin automatizazioa",
+              "hours": "12",
+              "level": "Erdi-maila",
+              "audience": "Aplikazioak konektatu nahi dituzten talde teknikoei edo eragiketa-taldeei.",
+              "contents": [
+                "Nodoak, abiarazleak eta fluxuak",
+                "Posta, kalkulu-orriak eta CRM-rekin konexioa",
+                "IA fluxuen barruan erabiltzea"
+              ],
+              "workshop": "Eskaerak edo eskariak automatikoki sartzea",
+              "result": "Zure enpresan martxan dagoen fluxu automatiko bat."
+            },
+            {
+              "name": "Datuak eta IA Supabase-rekin",
+              "hours": "8",
+              "level": "Aurreratua",
+              "audience": "IA tresnen datuak gorde eta kontsultatu behar dituzten taldeei.",
+              "contents": [
+                "Taulak, erabiltzaileak eta baimenak",
+                "Aplikazio eta automatizazioekin konexioa",
+                "Segurtasun praktika onak"
+              ],
+              "workshop": "Zure enpresako prozesu baten datu-basea diseinatzea",
+              "result": "Tresnei konektatutako datu-base sinple eta segurua."
+            },
+            {
+              "name": "Prototipoak Lovable-rekin",
+              "hours": "8",
+              "level": "Hasiera",
+              "audience": "Produktu-ideiak edo barne tresnak dituzten pertsonei, azkar probatu nahi dituztenei.",
+              "contents": [
+                "Aplikazio bat deskribatu eta sortzea",
+                "Berrikuspena, probak eta argitaratzea",
+                "Noiz komeni den eta noiz ez"
+              ],
+              "workshop": "Zure taldeko barne tresna baten prototipoa",
+              "result": "Ideia balioztatzeko prototipo funtzional bat."
+            }
+          ]
+        },
+        {
+          "id": "areas",
+          "title": "IA arloka",
+          "items": [
+            {
+              "name": "IA administrazioan eta finantzetan",
+              "hours": "8",
+              "level": "Erdi-maila",
+              "audience": "Administrazio, kontabilitate eta fakturazio sailei.",
+              "contents": [
+                "Fakturetako datuen sailkapena eta ateratzea",
+                "Txostenak eta analisia kalkulu-orrietan",
+                "Kontrolak eta giza berrikuspena"
+              ],
+              "workshop": "Errepikatzen den administrazio prozesu bat automatizatzea",
+              "result": "Dokumentatutako eta partzialki automatizatutako prozesua."
+            },
+            {
+              "name": "IA marketinean eta salmentan",
+              "hours": "8",
+              "level": "Erdi-maila",
+              "audience": "Edukia sortzen eta bezeroak bilatzen dituzten salmenta eta marketin taldeei.",
+              "contents": [
+                "Webrako, sare sozialetarako eta kanpainetarako edukia",
+                "Proposamenak prestatzea eta kontaktuen jarraipena",
+                "Emaitzen analisia"
+              ],
+              "workshop": "IArekin hiruhilabeteko edukien plana",
+              "result": "Edukien egutegia eta proposamen txantiloiak."
+            },
+            {
+              "name": "IA bezeroen arretan",
+              "hours": "8",
+              "level": "Erdi-maila",
+              "audience": "Arreta, laguntza eta salmentaren ondorengo taldeei.",
+              "contents": [
+                "Erantzunak eta txantiloiak marka tonuarekin",
+                "Kontsultak sailkatzea",
+                "Noiz pasatu kontsulta pertsona batera"
+              ],
+              "workshop": "IA eta eskalatzea duen arreta-fluxua diseinatzea",
+              "result": "Erantzun txantiloiak eta eskalatze irizpideak."
+            }
+          ]
+        }
+      ]
+    },
+    "packs": {
+      "badge": "Gomendatutako packak",
+      "title": "Hasi zure enpresarentzat egokia den <hl>packarekin</hl>",
+      "description": "Etapa bakoitzerako pentsatutako paketeen konbinazioak. Diagnostiko doakoan egokitzen ditugu.",
+      "labels": {
+        "includes": "Barne hartzen du",
+        "forWhom": "Nori egokia"
+      },
+      "items": [
+        {
+          "name": "Hasiera pakea",
+          "includes": [
+            "IA zuzendarientzat",
+            "IA segurua eta arduratsua",
+            "Prompting profesionala"
+          ],
+          "audience": "IAn hasi berri diren enpresei, irizpide eta jarraibide komunak behar dituztenei."
+        },
+        {
+          "name": "Laguntzaile pakea",
+          "includes": [
+            "ChatGPT taldeentzat",
+            "Claude taldeentzat",
+            "Microsoft Copilot Microsoft 365-en"
+          ],
+          "audience": "Dagoeneko IA modu sakabanatuan erabiltzen duten eta benetan aprobetxatu nahi dutenei."
+        },
+        {
+          "name": "Produktibitate pakea",
+          "includes": [
+            "Gemini eta Google Workspace",
+            "Prompting profesionala",
+            "IA administrazioan eta finantzetan"
+          ],
+          "audience": "Bulegoko lanetan orduak irabazi nahi dituzten administrazio taldeei."
+        },
+        {
+          "name": "Automatizazio pakea",
+          "includes": [
+            "n8n-rekin automatizazioa",
+            "IA agenteak enpresentzat",
+            "Datuak eta IA Supabase-rekin"
+          ],
+          "audience": "Prozesu errepikakorrak eta konektatutako sistemak dituzten enpresa teknikoei edo eragiketa-enpresei."
+        },
+        {
+          "name": "Salmenta pakea",
+          "includes": [
+            "IA marketinean eta salmentan",
+            "IA bezeroen arretan",
+            "ChatGPT taldeentzat"
+          ],
+          "audience": "Salmenta, marketin eta bezeroen arreta taldeei."
+        },
+        {
+          "name": "Eraldaketa pakea",
+          "includes": [
+            "IA zuzendarientzat",
+            "IA agenteak enpresentzat",
+            "Prototipoak Lovable-rekin"
+          ],
+          "audience": "Enpresarentzat IA hartzeko plan osoa nahi duen zuzendaritzari."
+        }
+      ]
+    },
+    "modes": {
+      "badge": "Modalitateak",
+      "title": "Aukeratu nola prestatu <hl>zure taldea</hl>",
+      "items": [
+        {
+          "title": "Aurrez aurre",
+          "text": "Zure enpresan edo Euskadiko prestakuntza gela batean. Taldearekin praktika zuzenean."
+        },
+        {
+          "title": "Urrutitik",
+          "text": "Bideo-deietan zuzeneko saioak, praktika gidatuarekin eta deskargatzeko materialarekin. Talde banatuentzat egokia."
+        },
+        {
+          "title": "Mistoa",
+          "text": "Aurrez aurreko saioak praktikarako eta urrutiko saioak ikasitakoa errepasatzeko eta aplikatzeko konbinatzen ditu."
+        },
+        {
+          "title": "Mentoretza",
+          "text": "Asteetan zehar jarraipen pertsonalizatua, zure benetako prozesuetan IA aplikatzeko eta emaitzak neurtzeko."
+        }
+      ]
+    },
+    "fundae": {
+      "badge": "Hobaridun",
+      "title": "<hl>FUNDAEren bidez hobaridun</hl> prestakuntza",
+      "text": "Enpresek prestakuntza hau FUNDAEren bidez hobaridun dezakete, kotizazioen prestakuntza-kredituarekin. Diagnostiko doakoan zure enpresaren kreditu erabilgarriarekin bat datozen paketeak berrikusiko ditugu."
+    },
+    "method": {
+      "badge": "Metodologia",
+      "title": "Bost urratsetan, ideatik <hl>praktikara</hl>",
+      "steps": [
+        {
+          "title": "Diagnostikoa",
+          "text": "Zure enpresaz, prozesuez eta helburuez hitz egiten dugu. Doakoa da eta 45 minutu irauten du."
+        },
+        {
+          "title": "Neurrira egindako plana",
+          "text": "Paketeak, modalitatea eta egutegia aukeratzen ditugu zure taldearen eta beharren arabera."
+        },
+        {
+          "title": "Prestakuntza praktikoa",
+          "text": "Zure sektoreko adibideekin eta zure zeregin propioekin egindako saioak."
+        },
+        {
+          "title": "Zure lanean aplikatzea",
+          "text": "Saioen artean, pertsona bakoitzak ikasitakoa kasu erreal batean aplikatzen du."
+        },
+        {
+          "title": "Jarraipena",
+          "text": "Emaitzak berrikusten ditugu, zalantzak argitzen ditugu eta plana egokitzen dugu prestakuntza mantendu dadin."
+        }
+      ],
+      "receives": {
+        "title": "Enpresak zer jasotzen duen",
+        "items": [
+          "Ikastaroak IA proiektu errealetan erabiltzen duten profesionalek ematen dituzte",
+          "Pakete bakoitzerako materiala eta txantiloiak",
+          "IA modu seguruan erabiltzeko jarraibideak plantilla osoarentzat",
+          "Parte-hartzaile bakoitzarentzako asistentzia-ziurtagiria",
+          "Hurrengo urratsak jasotzen dituen jarraipen-txostena"
+        ]
+      }
+    },
+    "faq": {
+      "badge": "Ohiko galderak",
+      "title": "Hasi aurretik <hl>galdetzen digutena</hl>",
+      "items": [
+        {
+          "question": "IAren aurretiazko ezagutzak behar ditugu?",
+          "answer": "Ez. Hasierako mailako paketeak zerotik hasten dira. Erdi-mailakoek IA tresnaren bat erabilia izatea eskatzen dute."
+        },
+        {
+          "question": "FUNDAEren bidez hobaridun daiteke?",
+          "answer": "Bai. Prestakuntza zure enpresaren prestakuntza-kredituarekin hobaridun daiteke FUNDAEren bidez. Zure kasua diagnostikoan aztertzen dugu."
+        },
+        {
+          "question": "Zenbat pertsona joan daitezke?",
+          "answer": "Paketearen eta modalitatearen araberakoa da. Talde txikiek hobeto funtzionatzen dute praktikarako. Diagnostikoan zehazten dugu."
+        },
+        {
+          "question": "Gure enpresaren datuak seguru daude IA erabiltzean?",
+          "answer": "Tresnak irizpidez erabiltzen irakasten dugu: zer informazio ez sartu, zein bertsio kontratatu enpresentzat eta nola berrikusi emaitzak."
+        },
+        {
+          "question": "Euskaraz ematen duzue prestakuntza?",
+          "answer": "Galdetu iezaiguzu taldeak euskara nahiago badu: diagnostikoan baloratzen dugu."
+        },
+        {
+          "question": "Zer gertatzen da prestakuntzaren ostean?",
+          "answer": "Mentoretza edo jarraipena kontratatu dezakezu ikasitakoa aplikatzeko eta emaitzak berrikusteko."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Hasi gaitezen <hl>diagnostiko doakoarekin</hl>?",
+      "text": "45 minutu zure enpresa ulertzeko, IAk non aurreztu dezakeen denbora gehien detektatzeko eta prestakuntza plan bat proposatzeko. Konpromisorik gabe.",
+      "button": "Erreserbatu zure diagnostiko doakoa"
+    }
+  },
+  "servicePages": {
+    "agentes": {
+      "seo": {
+        "title": "IA eta ahots agenteak enpresentzat Euskadin",
+        "description": "Deiak, WhatsAppa eta txata 24/7 artatzen dituzten eta ERP edo CRMarekin lanak automatizatzen dituzten IA agenteak sortzen ditugu. Eibartik, Euskadi osorako."
+      },
+      "breadcrumb": "IA agenteak",
+      "hero": {
+        "eyebrow": "IA agenteak",
+        "title": "Zure ordez lan egiten duten <hl>IA agenteak</hl> enpresentzat",
+        "subtitle": "Deiak, WhatsAppa eta txata 24/7 artatzen dituzten, mezuak sailkatzen dituzten eta eskaerak eta fakturak zure ERPan erregistratzen dituzten IA eta ahots agenteak. Euskadiko enpresentzat neurrira diseinatuak.",
+        "cta": "Eskatu zure doako diagnostikoa"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "title": "IA agente batek ez du erantzun bakarrik egiten: <hl>ekin egiten du</hl>",
+          "text": "Chatbot batek galderei erantzuten die. IA agente batek eskatzen diotena ulertzen du, zer urrats egin erabakitzen du eta zure enpresaren tresnetan gauzatzen ditu: posta, egutegia, CRMa edo ERPa. Adibidez, bezero batek hitzordua eskatzeko deitzen duenean, agenteak agenda kontsultatzen du, ordua ematen dio, egutegian idazten du eta oroigarria bidaltzen dio. Konpontzen ez dakiena zure taldeko pertsona bati pasatzen dio."
+        },
+        {
+          "type": "cards",
+          "title": "IA agenteak <hl>kanal bakoitzerako</hl>",
+          "items": [
+            {
+              "title": "Ahots agenteak",
+              "text": "Telefonoa 24/7 artatzen dute: ohiko zalantzak argitzen dituzte, hitzorduak ematen dituzte, erreserbak eta eskaerak hartzen dituzte, eta behar denean deia pertsona bati pasatzen diote. Dei bat ere ez galtzeko."
+            },
+            {
+              "title": "WhatsApp eta web txateko agenteak",
+              "text": "Zure bezeroei berehala erantzuten diete WhatsAppen eta zure webean, zure markaren tonuarekin, eta kontaktu bakoitzaren datuak zure CRMan jasotzen dituzte."
+            },
+            {
+              "title": "Barne-agenteak",
+              "text": "Zure taldearentzat lan egiten dute: mezuak irakurri eta sailkatzen dituzte, fakturetako eta albaranetako datuak ateratzen dituzte, eskaerak erregistratzen dituzte eta garrantzizko zerbait gertatzen denean abisatzen dizute."
+            },
+            {
+              "title": "IA pribatua zure zerbitzarian",
+              "text": "Zure datuak ezin badira enpresatik atera, IA zure zerbitzari propioan instalatzen dugu."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Zer egin dezakeen IA agente batek <hl>zure sektorean</hl>",
+          "items": [
+            {
+              "title": "Ostalaritza",
+              "text": "Erreserbak eta eskaerak telefonoz edo WhatsAppez, baita puntako orduetan ere."
+            },
+            {
+              "title": "Tailerrak",
+              "text": "Hitzorduak, aurrekontuak eta bezeroari abisua ibilgailua prest dagoenean."
+            },
+            {
+              "title": "Higiezinak",
+              "text": "Interesdunen arreta, leaden kualifikazioa eta bisiten antolaketa."
+            },
+            {
+              "title": "Industria",
+              "text": "Eskaerak, gorabeherak eta dokumentazioa ERPan erregistratuta."
+            },
+            {
+              "title": "Merkataritza",
+              "text": "Bezeroarentzako arreta, eskaeren jarraipena eta stock-kontsultak."
+            },
+            {
+              "title": "Sektore publikoa",
+              "text": "Herritarrentzako arreta azkarragoa eta izapide gidatuak."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Dagoeneko <hl>erabiltzen dituzun</hl> tresnekin konektatuta",
+          "text": "Gure agenteak SAP, Dynamics AX, Holded, Sage eta APIa edo datu-baserako sarbidea duen edozein sistemarekin integratzen dira, baita zure CRM, egutegi, TPV, posta eta WhatsAppekin ere. Dena konektatzeko n8n eta Supabase bezalako tresnak erabiltzen ditugu."
+        },
+        {
+          "type": "steps",
+          "title": "Ideiatik martxan dagoen agentera, <hl>letra txikirik gabe</hl>",
+          "items": [
+            {
+              "title": "Doako diagnostikoa",
+              "text": "Deia edo bisita zure instalazioetan, zein zeregin automatizatzea komeni den ikusteko."
+            },
+            {
+              "title": "Proposamen itxia",
+              "text": "Prezioa eta epea idatziz."
+            },
+            {
+              "title": "Garapena",
+              "text": "Automatizazio sinple bat, 2 astean inguru; ERParekin integratutako agente oso bat, 4 eta 8 aste artean."
+            },
+            {
+              "title": "Laguntza eta prestakuntza",
+              "text": "Mantentze-lanak, monitorizazioa eta prestakuntza, zure taldeak agenteari etekina atera diezaion."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Zergatik <hl>Adimen</hl>",
+          "items": [
+            {
+              "title": "Zuregandik gertu:",
+              "text": "Eibarren gaude eta Euskadi osoko enpresetara joaten gara."
+            },
+            {
+              "title": "Neurrira:",
+              "text": "agente bakoitza zure prozesurako diseinatzen da, ez da txantiloi orokor bat."
+            },
+            {
+              "title": "Ezagutza teknikorik gabe:",
+              "text": "guk egiten dugu dena; zure taldeak emaitza erabili besterik ez du egiten."
+            },
+            {
+              "title": "Eta ikasi nahi baduzu:",
+              "text": "IA agenteen prestakuntza dugu zure taldearentzat."
+            }
+          ],
+          "link": {
+            "label": "Ikusi enpresentzako IA prestakuntza",
+            "href": "/formacion-ia-empresas"
+          }
+        },
+        {
+          "type": "faq",
+          "title": "IA agenteei buruz <hl>galdetzen digutena</hl>",
+          "items": [
+            {
+              "question": "Zer desberdintasun dago chatbot baten eta IA agente baten artean?",
+              "answer": "Chatbot batek gidoi batetik erantzuten die galderei. IA agente batek kasu bakoitza ulertzen du, zer egin erabakitzen du eta zure tresnetan ekintzak egiten ditu, hala nola hitzordu bat ematea edo eskaera bat erregistratzea."
+            },
+            {
+              "question": "Nire ERParekin konekta daiteke?",
+              "answer": "Bai. SAP, Dynamics AX, Holded, Sage eta APIa edo datu-basera sarbidea duen edozein sistemarekin lan egiten dugu."
+            },
+            {
+              "question": "Zer gertatzen da agenteak erantzuten ez badaki?",
+              "answer": "Elkarrizketa edo deia zure taldeko pertsona bati pasatzen dio. Zuk erabakitzen duzu zer egin dezakeen bakarrik eta zer balioztatu behar duen pertsona batek."
+            },
+            {
+              "question": "Nire datuak seguru daude?",
+              "answer": "Agente bakoitza muga argiekin diseinatzen dugu: zer informazio ikusten duen eta zer egin dezakeen. Zure datuak ezin badira enpresatik atera, IA zure zerbitzari propioan instalatzen dugu."
+            },
+            {
+              "question": "Zenbat denbora behar da martxan izateko?",
+              "answer": "Automatizazio sinple bat, 2 astean inguru. ERParekin integratutako agente oso bat, 4 eta 8 aste artean."
+            },
+            {
+              "question": "Ezagutza teknikoa behar dut?",
+              "answer": "Ez. Garapenaz eta integrazioaz gu arduratzen gara, eta emaitza ahalik eta errazen erabiltzeko moduan diseinatzen dugu."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Zein zeregin <hl>utzi nahiko zenuke</hl> egiteari?",
+          "text": "Kontaiguzu doako dei batean, konpromisorik gabe, eta esango dizugu IA agente batek zure ordez egin dezakeen.",
+          "button": "Eskatu zure doako diagnostikoa",
+          "link": {
+            "label": "Zer da IA agente bat eta zer egin dezake pyme batean",
+            "href": "/actualidad/que-es-un-agente-de-ia-pyme"
+          }
+        }
+      ]
+    },
+    "digitalizacion": {
+      "seo": {
+        "title": "Enpresen digitalizazioa Euskadin: TPV eta TicketBAI",
+        "description": "Kudeaketa-softwarea, Hiopos TPVa, TicketBAI, faktura elektronikoa eta CRMa zure enpresa digitalizatzeko. Eibartik, Euskadi osorako."
+      },
+      "breadcrumb": "Enpresen digitalizazioa",
+      "hero": {
+        "eyebrow": "Enpresen digitalizazioa",
+        "title": "Enpresen digitalizazioa: <hl>kudeaketa, salmentak eta fakturazioa</hl> sistema bakarrean",
+        "subtitle": "Kudeaketa-softwarea, TPVa eta TicketBAI betetzen duen fakturazioa, zure negozioan instalatuta eta konfiguratuta. Euskadiko merkataritza, ostalaritza, elikadura, edertasun, industria eta administrazio publikoentzat.",
+        "cta": "Eskatu zure doako diagnostikoa"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Zure negozio osoa <hl>sistema bakarrean</hl>",
+          "text": "Kudeaketa, salmentak, stocka eta fakturazioa konektatuta, datuak programa batetik bestera pasatu beharrik gabe eta paperen atzetik ibili gabe. Eta lehen egunetik TicketBAI betez."
+        },
+        {
+          "type": "cards",
+          "title": "Zer <hl>digitalizatzen</hl> dugun",
+          "items": [
+            {
+              "title": "Kudeaketa-softwarea eta TPVa",
+              "text": "TPVak, autozerbitzuko kioskoak, komandagailuak eta kudeaketa-softwarea. Hiopos instalatu eta konfiguratzen dugu eta zure negozioan martxan uzten dugu."
+            },
+            {
+              "title": "TicketBAI eta faktura elektronikoa",
+              "text": "Fakturak segundotan igorri eta bidalita, Euskadiko fakturazio-araudia betez."
+            },
+            {
+              "title": "CRMa",
+              "text": "Zure bezero, kontaktu eta aukera guztiak leku berean, jarraipena egunean."
+            },
+            {
+              "title": "Denda fisikoa eta online denda konektatuta",
+              "text": "Stock, salmenta eta bezero berberak zure dendan eta zure webean."
+            },
+            {
+              "title": "Administrazio publikoak",
+              "text": "Izapide digitalak eta herritarrentzako arreta azkarragoa eta irisgarriagoa."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Digitalizazioa <hl>zure sektorerako</hl>",
+          "items": [
+            {
+              "title": "Retaila eta merkataritza",
+              "text": "TPVa, stocka eta online denda konektatuta."
+            },
+            {
+              "title": "Ostalaritza",
+              "text": "TPVak, komandagailuak, autozerbitzuko kioskoak eta erreserbak."
+            },
+            {
+              "title": "Elikadura",
+              "text": "Zure negozioaren egunerokotasunera egokitutako TPVa eta kudeaketa-softwarea."
+            },
+            {
+              "title": "Edertasuna eta wellness",
+              "text": "Hitzorduak, salmentak eta fakturazioa sistema bakarrean."
+            },
+            {
+              "title": "Industria",
+              "text": "Eskaerak eta fakturazioa zure ERParekin konektatuta."
+            },
+            {
+              "title": "Sektore publikoa",
+              "text": "Izapide digitalak eta herritarrentzako arreta."
+            }
+          ],
+          "link": {
+            "label": "Ikusi ostalaritzarako soluzioak",
+            "href": "/hosteleria"
+          }
+        },
+        {
+          "type": "steps",
+          "title": "Horrela digitalizatzen dugu zure enpresa, <hl>letra txikirik gabe</hl>",
+          "items": [
+            {
+              "title": "Doako diagnostikoa",
+              "text": "Deia edo bisita zure instalazioetan, zer behar duzun ikusteko."
+            },
+            {
+              "title": "Proposamen itxia",
+              "text": "Prezioa eta epea idatziz."
+            },
+            {
+              "title": "Instalazioa eta konfigurazioa",
+              "text": "Sistema zure negozioan martxan uzten dugu."
+            },
+            {
+              "title": "Laguntza eta prestakuntza",
+              "text": "Zure taldea prestatzen dugu eta ondoren ere laguntzen dizugu."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Digitalizazioari buruz <hl>galdetzen digutena</hl>",
+          "items": [
+            {
+              "question": "TicketBAI betetzen laguntzen diguzue?",
+              "answer": "Bai. Hiopos instalatu eta konfiguratzen dugu, TicketBAIrako prestatutako kudeaketa-softwarea eta TPVa, eta zure negozioan martxan uzten dugu fakturak Euskadiko araudia betez egin ditzazun."
+            },
+            {
+              "question": "Denda fisikoa eta online denda konekta ditzaket?",
+              "answer": "Bai. Biak konektatzen ditugu stocka, salmentak eta bezeroak parteka ditzaten."
+            },
+            {
+              "question": "Badago laguntzarik nire enpresa digitalizatzeko?",
+              "answer": "Bai, Eusko Jaurlaritzak eta foru aldundiek urtero deitzen dituzte laguntzak. Ez ditugu izapidetzen, baina prozesuan laguntzen dizugu proiektu argi batekin iritsi zaitezen.",
+              "link": {
+                "label": "Informazio gehiago gure laguntzen gidan",
+                "href": "/actualidad/ayudas-digitalizacion-empresas-pais-vasco"
+              }
+            },
+            {
+              "question": "Nire taldea prestatzen duzue?",
+              "answer": "Bai. Sistema instalatzean zure taldea prestatzen dugu lehen egunetik erabil dezan."
+            },
+            {
+              "question": "Nire negoziora etortzen zarete?",
+              "answer": "Bai. Eibarren gaude eta Euskadi osoko enpresekin lan egiten dugu."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "Hasiko gara zure enpresa <hl>digitalizatzen</hl>?",
+          "text": "Kontaiguzu gaur nola lan egiten duzun eta zure negozioari zein sistema egokitzen zaion esango dizugu. Lehen deia doan eta konpromisorik gabe.",
+          "button": "Eskatu zure doako diagnostikoa"
+        }
+      ]
+    },
+    "apps": {
+      "seo": {
+        "title": "iOS eta Android app mugikorren garapena Euskadin",
+        "description": "iOS eta Android app mugikor natibo edo plataforma anitzekoak eta neurrira egindako web aplikazioak. Argitaratu eta mantendu egiten ditugu. Eibartik."
+      },
+      "breadcrumb": "App mugikorrak eta webak",
+      "hero": {
+        "eyebrow": "App mugikorrak eta webak",
+        "title": "Neurrira egindako <hl>app mugikorren</hl> eta web aplikazioen garapena",
+        "subtitle": "Zure bezeroentzako, taldearentzako edo udalerriarentzako appak, iOS eta Androiderako. Diseinatu, garatu, App Store eta Google Playn argitaratu eta mantendu egiten ditugu.",
+        "cta": "Eskatu zure doako diagnostikoa"
+      },
+      "blocks": [
+        {
+          "type": "cards",
+          "title": "Zure bezeroentzako, taldearentzako edo <hl>udalerriarentzako</hl> appak",
+          "items": [
+            {
+              "title": "Zure bezeroentzako appak",
+              "text": "Mugikorretik eskatu, erreserbatu edo zurekin harremanetan jar daitezen, zure markarekin eta aplikazio-dendetan."
+            },
+            {
+              "title": "Zure taldearentzako appak",
+              "text": "Zure negozioa edozein lekutatik kudeatzeko barnetresnak."
+            },
+            {
+              "title": "Udalerrientzako appak",
+              "text": "Udal eta tokiko merkataritzarako aplikazioak, Herrikonekt bezala, gure tokiko merkataritzako appa."
+            },
+            {
+              "title": "Neurrira egindako web aplikazioak",
+              "text": "Dendako app bat behar ez denean, edozein nabigatzailetan dabilen web aplikazioa."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Natiboa edo plataforma anitzekoa: <hl>zure proiektuak behar duena</hl>",
+          "text": "App natiboak edo plataforma anitzekoak garatzen ditugu, proiektu bakoitzak behar duenaren arabera. Ez gara teknologia finko batetik abiatzen: appak egin behar duenari, aurrekontuari eta mantentzeari hobekien egokitzen zaiona aukeratzen dugu."
+        },
+        {
+          "type": "list",
+          "title": "Ideiatik <hl>aplikazio-dendara</hl>",
+          "items": [
+            {
+              "title": "Diseinatu eta garatu:",
+              "text": "appa iOS eta Androiderako."
+            },
+            {
+              "title": "Argitaratu:",
+              "text": "App Store eta Google Playn."
+            },
+            {
+              "title": "Mantendu:",
+              "text": "eguneraketa bakoitzarekin ondo dabilen dadin."
+            },
+            {
+              "title": "Konektatu:",
+              "text": "zure sistemekin: ERPa, CRMa, TPVa edo datu-basea."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Horrela sortzen dugu zure appa, <hl>letra txikirik gabe</hl>",
+          "items": [
+            {
+              "title": "Doako diagnostikoa",
+              "text": "Zure ideiaz eta appa norentzat den hitz egiten dugu."
+            },
+            {
+              "title": "Proposamen itxia",
+              "text": "Prezioa eta epea idatziz."
+            },
+            {
+              "title": "Garapena",
+              "text": "App mugikor bat, 12 astetik aurrera."
+            },
+            {
+              "title": "Argitalpena eta mantentzea",
+              "text": "Dendetara igo eta mantendu egiten dugu."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Web bat edo <hl>online denda</hl> bat behar duzu?",
+          "text": "SEOdun webguneak eta online dendak ere egiten ditugu. Merkataritza baterako online denda 1-2 astean egon daiteke prest.",
+          "link": {
+            "label": "Ikusi SEOdun web diseinua",
+            "href": "/diseno-web"
+          }
+        },
+        {
+          "type": "faq",
+          "title": "App mugikorrei <hl>buruz galdetzen digutena</hl>",
+          "items": [
+            {
+              "question": "App natiboak edo plataforma anitzekoak egiten dituzue?",
+              "answer": "Biak. Zure proiektuak behar duenaren arabera aukeratzen dugu."
+            },
+            {
+              "question": "App Store eta Google Playn argitaratzeaz arduratzen zarete?",
+              "answer": "Bai. Mantentzeaz ere arduratzen gara."
+            },
+            {
+              "question": "Zenbat denbora behar da app bat egiteko?",
+              "answer": "App mugikor bat, 12 astetik aurrera. Egin behar duenaren araberakoa da."
+            },
+            {
+              "question": "Nire sistemekin konekta daiteke?",
+              "answer": "Bai. Appa zure ERP, CRM, TPV edo datu-basearekin konektatzen dugu."
+            },
+            {
+              "question": "Webguneak eta online dendak ere egiten dituzue?",
+              "answer": "Bai. SEOdun webguneak eta online dendak diseinatzen ditugu; merkataritza baterako denda bat, 1-2 astean."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "<hl>App ideia</hl> bat duzu?",
+          "text": "Kontaiguzu doako dei batean, konpromisorik gabe, eta nola egin dezakegun errealitate esango dizugu.",
+          "button": "Eskatu zure doako diagnostikoa"
+        }
+      ]
     }
   }
 }

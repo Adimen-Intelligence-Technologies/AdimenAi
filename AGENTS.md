@@ -29,16 +29,16 @@ app/                       # Next.js App Router
   globals.css              # Tailwind v4 source of truth (NO tailwind.config.*)
   [locale]/                # Localized routes (es/en/eu). Root redirect lives in app/page.tsx
   components/              # Page/feature components
-    ui/                    # Feature/UI components (Card, BlogCard, Hero, About*, …)
-    blog/                  # Blog list + post
+    ui/                    # Feature/UI components (Card, ProjectCard, Hero, About*, …)
+    projects/              # Projects list + detail (content from MongoDB)
     Wrapper.tsx, ChromeLayout.tsx
-  admin/[[...tool]]/       # Sanity Studio mounted at /admin (basePath in sanity.config.ts)
-  api/draft/enable/        # Sanity draft mode API
+  api/projects/            # JSON index/content of projects (used by WebMCP tools)
 components/                # Generic primitives (animated-beam, orbiting-circles, IntlProvider)
 registry/magicui/          # Re-exports for shadcn registry (@magicui)
 i18n.ts, i18n/routing.ts   # next-intl config; routing.locales = ['es','en','eu']
 messages/{es,en,eu}.json   # 3 message files — keep in sync
-sanity/                    # Sanity client, image, schema (post + blockContent)
+lib/projects.ts            # Projects data layer (MongoDB, cached with tag "projects")
+lib/mongodb.ts             # Shared MongoClient (MONGODB_URI, MONGODB_DB defaults to "adimenai")
 lib/utils.ts               # cn() = twMerge + clsx
 proxy.ts                   # next-intl middleware (NOT middleware.ts)
 next.config.ts             # next-intl plugin wrapper; turbopack.root configured
@@ -87,23 +87,36 @@ Path alias: `@/*` → project root (`tsconfig.json`).
   // className={`... ${isVisible ? "animate-hero-fade" : "opacity-0"}`}
   // style={{ animationDelay: isVisible ? `${index * 0.08}s` : undefined }}
   ```
-- Glassmorphism is the visual language: `bg-white/20 backdrop-blur-xl border border-white/20 rounded-[28px]`. See `BlogCard.tsx`, `TeamCard.tsx`.
+- Glassmorphism is the visual language: `bg-white/20 backdrop-blur-xl border border-white/20 rounded-[28px]`. See `ProjectCard.tsx`, `TeamCard.tsx`.
 - `lucide-react` is pinned to **`^1.16.0`** (very old). Icon API works (`import { Icon } from 'lucide-react'`) but newer icon names from current docs may not exist — verify before importing.
 - `framer-motion` AND `motion` are both installed at `^12.39`. Prefer `motion/react` for new code; older code uses `framer-motion` directly.
 - `shadcn` CLI is installed (`^4.7.0`) but **no shadcn primitives are used**. UI is hand-rolled in shadcn spirit. Adding a shadcn primitive to `components/ui/` will not collide with `app/components/ui/Card.tsx` (different paths), but think twice before adding — the house style is hand-rolled.
 - The `.agents/skills/emil-design` skill is available — follow its motion/feedback philosophy (100–250ms, ease-out, scale 0.97 on press, never `scale(0)` from nothing, animate only `transform`/`opacity`).
 
-## Sanity
+## Projects (formerly the blog)
 
-- Studio at `/admin` (see `sanity.config.ts:basePath`). `basePath` must stay `/admin` or the studio route collides with localized content routes.
-- `documentInternationalization` plugin — schema type `post` has `language` field. Keep new translatable schema types in the plugin's `schemaTypes` list.
-- Draft mode: `/api/draft/enable` (presentationTool uses it for previews).
-- Content lives in `sanity/schemaTypes/` — add new types there, not in `app/`.
+- `/actualidad` and `/actualidad/[slug]` (`app/[locale]/actualidad`); old `/proyectos/*` and `/blog/*` URLs 301-redirect there (`next.config.ts`). Blob storage paths keep the `proyectos/` prefix on purpose (existing image URLs).
+- Content lives in MongoDB, collection `projects` — document shape is documented at the top of `lib/projects.ts` (`translations.es` / `translations.eu`, Markdown `content`, `published` flag).
+- Env: `MONGODB_URI` (required for projects to show), `MONGODB_DB` (optional, default `adimenai`). Without `MONGODB_URI` the site builds and shows no projects.
+- Reads are cached with `unstable_cache` under tag `projects` (5 min fallback). Anything that writes to the collection must call `revalidateTag("projects")` so changes appear immediately.
+- Images may be absolute URLs; they're rendered with `unoptimized` (`isRemoteImage` in `lib/utils.ts`).
+
+## Editable content & MCP server
+
+Non-developers edit the site from Claude through an MCP server at `/api/mcp` (`app/api/mcp/route.ts`, tools in `lib/mcp/server.ts`). Changes go to MongoDB and show up in seconds — no deploy.
+
+- **Texts**: `messages/{es,eu}.json` are the defaults; MongoDB `site_texts` stores per-key overrides (always both languages). `i18n.ts` merges them via `getSiteMessages()` (`lib/site-content.ts`). Editable sections are whitelisted in `EDITABLE_SECTIONS` (`lib/admin/texts.ts`) — add new home sections there. Edits must keep the default's `<hl>` tags and `{placeholders}`.
+- **Contact**: phone/email live in MongoDB `settings` and reach every component as the `contact` message namespace (`useTranslations("contact")`: `phone`, `phoneShort`, `phoneHref`, `email`). Never hardcode them; in message strings use `{phone}`. The contact-form recipient in `lib/mailer.ts` is intentionally fixed.
+- **Projects**: write logic in `lib/admin/projects.ts`, read logic in `lib/projects.ts`.
+- **Images**: Vercel Blob (public store, `BLOB_READ_WRITE_TOKEN`). The MCP tool `generar_enlace_subida` creates a one-time link to `/subir-imagen/[token]`, which uploads from the browser straight to Blob (`/api/upload-image/[token]`) and then attaches it (`.../complete`). Blob URLs are optimized by next/image (`images.remotePatterns`).
+- **Cache**: reads use `unstable_cache` with tags `projects` and `site-content`; writes call `revalidateTag(tag, { expire: 0 })`.
+- **SEO**: `app/sitemap.ts` and `app/robots.ts` are dynamic (no `next-sitemap`, no files in `public/`). Renamed project slugs are kept in `previousSlugs` and redirect.
+- **Auth**: `MCP_TOKENS` (comma-separated, ≥24 chars each). Connector URL: `https://www.adimenai.com/api/mcp?token=<token>` or header `Authorization: Bearer <token>`.
 
 ## Deploy
 
 - Vercel target. `CNAME` at repo root = `adimenai.com` (custom domain). Don't delete.
-- `.env*` is gitignored. Sanity env vars go in `sanity/env.ts` (read-only API version etc.) and the actual values come from project env. Never commit real env values.
+- `.env*` is gitignored. Never commit real env values. Required env: `MONGODB_URI`, `MONGODB_DB` (default `adimenai`), `MCP_TOKENS`, `BLOB_READ_WRITE_TOKEN` (added automatically when a Blob store is connected to the Vercel project).
 
 ## Common gotchas
 

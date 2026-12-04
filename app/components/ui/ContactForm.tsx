@@ -18,6 +18,7 @@ interface ContactFormProps {
 export function ContactForm({ defaultSubject = "" }: ContactFormProps = {}) {
   const t = useTranslations("contactForm");
   const tNav = useTranslations("nav");
+  const tContact = useTranslations("contact");
   const locale = useLocale();
 
   const [name, setName] = useState("");
@@ -152,7 +153,7 @@ export function ContactForm({ defaultSubject = "" }: ContactFormProps = {}) {
               value={phone}
               onChange={(e) => setPhone(e.target.value)}
               disabled={isSending}
-              placeholder={t("phonePlaceholder")}
+              placeholder={t("phonePlaceholder", { phone: tContact("phone") })}
               className="min-h-13 border-b border-zinc-300 bg-transparent text-zinc-900 outline-none transition focus:border-b-[#7252FF] focus:ring-0 disabled:opacity-50"
             />
           </label>
@@ -174,6 +175,7 @@ export function ContactForm({ defaultSubject = "" }: ContactFormProps = {}) {
                 <option value="graphic-solutions">{tNav("graphicSolutions")}</option>
                 <option value="management-software">{tNav("managementSoftware")}</option>
                 <option value="herrikonekt-apps">{tNav("herrikonektApps")}</option>
+                <option value="training">{tNav("training")}</option>
                 <option value="pos">{t("subjectPos")}</option>
                 <option value="other">{t("subjectOther")}</option>
               </select>

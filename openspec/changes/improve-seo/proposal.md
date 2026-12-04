@@ -9,7 +9,7 @@ A live audit of adimenai.com found that the site has almost no working SEO surfa
 - Add a `metadataBase` and site-wide default metadata in `app/layout.tsx` so relative OG/Twitter image URLs resolve correctly.
 - Fix `next-sitemap` generation so `public/sitemap.xml` actually lists every public route × locale with correct `hreflang` alternates, and make the committed sitemap/robots consistent with the canonical `www.adimenai.com` host (the apex domain 308-redirects to `www`).
 - Add JSON-LD structured data: `Organization`/`LocalBusiness` site-wide, `BreadcrumbList` on inner pages, `Article` on blog posts, `FAQPage` on the homepage FAQ section.
-- Add `generateMetadata` to blog post pages using Sanity's existing `title`/`excerpt`/`mainImage` fields (no schema change needed).
+- Add `generateMetadata` to blog post pages using the posts' existing frontmatter `title`/`excerpt`/`image` fields.
 - **BREAKING**: Remove the duplicate, non-locale-prefixed route tree (`app/page.tsx`, `app/blog/*`, `app/contactar/*`, `app/contacto/*`, `app/hosteleria/*`, `app/privacidad/*`, `app/terminos/*`) that duplicates `app/[locale]/*` and is normally shadowed by `proxy.ts` middleware, plus collapse `/contacto` and `/contactar` into one canonical contact route with a redirect from the other.
 - Convert the Hero section's raw CSS `background-image` to `next/image` with `priority`, and stop autoplaying/eagerly loading the two large marketing videos (19.4MB, 5.9MB) so they don't compete with LCP.
 
@@ -29,5 +29,5 @@ A live audit of adimenai.com found that the site has almost no working SEO surfa
 
 - **Code**: `app/layout.tsx`, every page under `app/[locale]/**`, `app/components/ui/Hero.tsx`, `app/components/ui/InfoSection.tsx`, `next-sitemap.config.js`, `messages/{es,en,eu}.json` (new `seo.*` / `metadata.*` keys), removal of `app/page.tsx`, `app/blog/*`, `app/contactar/*`, `app/contacto/*`, `app/hosteleria/*`, `app/privacidad/*`, `app/terminos/*`, and any internal links pointing at the removed root-level paths.
 - **Build**: `postbuild` (`next-sitemap`) output changes; `public/sitemap.xml` and `public/robots.txt` will differ from what's currently committed.
-- **Sanity**: no schema changes required; blog metadata reuses existing `post` fields.
+- **Blog content**: no changes required; blog metadata reuses existing frontmatter fields.
 - **No backend/API or dependency changes.**

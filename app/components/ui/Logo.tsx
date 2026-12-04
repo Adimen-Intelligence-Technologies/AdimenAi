@@ -2,9 +2,11 @@ interface LogoProps {
   className?: string;
   width?: number;
   height?: number;
+  /** Color de la palabra "Adimen" (negro por defecto; blanco sobre fondos oscuros). */
+  textFill?: string;
 }
 
-export function Logo({ className, width = 140, height = 23 }: LogoProps) {
+export function Logo({ className, width = 140, height = 23, textFill = "rgb(0,0,0)" }: LogoProps) {
   return (
     <svg
       width={width}
@@ -21,7 +23,7 @@ export function Logo({ className, width = 140, height = 23 }: LogoProps) {
             <text
               x="1572.598px"
               y="1394.749px"
-              style={{ fontFamily: "'Lato', sans-serif", fontWeight: 700, fontSize: "500px", fill: "rgb(0,0,0)" }}
+              style={{ fontFamily: "var(--font-lato), 'Lato', sans-serif", fontWeight: 700, fontSize: "500px", fill: textFill }}
             >
               A<tspan x="1914.598px" y="1394.749px">d</tspan>imen
             </text>
@@ -29,7 +31,7 @@ export function Logo({ className, width = 140, height = 23 }: LogoProps) {
             <text
               x="3293.098px"
               y="1394.749px"
-              style={{ fontFamily: "'Lato', sans-serif", fontWeight: 400, fontSize: "500px", fill: "rgb(108,71,255)" }}
+              style={{ fontFamily: "var(--font-lato), 'Lato', sans-serif", fontWeight: 400, fontSize: "500px", fill: "rgb(108,71,255)" }}
             >
               AI
             </text>

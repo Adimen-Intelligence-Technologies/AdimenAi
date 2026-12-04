@@ -1,4 +1,4 @@
-import { toLocaleAnchor } from "@/lib/locale-path";
+import { toLocalePath } from "@/lib/locale-path";
 
 export interface NavLink {
   id: string;
@@ -11,37 +11,44 @@ export interface NavLink {
  * enlaces son anclas a secciones de la home. La usan el header y el footer para que
  * ambos menús se mantengan sincronizados.
  *
- * `includeBlog` añade el blog al final. El header lo incluye; el footer lo
- * muestra en el bloque "Otras páginas".
+ * `includeProjects` añade la página de proyectos al final. El header lo incluye;
+ * el footer la muestra en el bloque "Otras páginas".
  */
 export function buildNavLinks(
   locale: string,
   t: (key: string) => string,
-  includeBlog = false,
+  includeProjects = false,
 ): NavLink[] {
   const links: NavLink[] = [
+    // Páginas propias de servicio (SEO): antes eran anclas de la home
     {
       id: "aiAutomation",
       label: t("pillars.aiAutomation"),
-      href: toLocaleAnchor(locale, "automatizacion"),
+      href: toLocalePath(locale, "/agentes-ia"),
     },
     {
       id: "digitalization",
       label: t("pillars.digitalization"),
-      href: toLocaleAnchor(locale, "digitalizacion"),
+      href: toLocalePath(locale, "/digitalizacion-empresas"),
     },
     {
       id: "apps",
       label: t("pillars.apps"),
-      href: toLocaleAnchor(locale, "apps"),
+      href: toLocalePath(locale, "/apps-moviles"),
+    },
+    // Página propia (no ancla): la formación en IA para empresas
+    {
+      id: "training",
+      label: t("training"),
+      href: toLocalePath(locale, "/formacion-ia-empresas"),
     },
   ];
 
-  if (includeBlog) {
+  if (includeProjects) {
     links.push({
-      id: "blog",
-      label: t("blog"),
-      href: toLocaleAnchor(locale, "blog"),
+      id: "projects",
+      label: t("projects"),
+      href: toLocalePath(locale, "/actualidad"),
     });
   }
 

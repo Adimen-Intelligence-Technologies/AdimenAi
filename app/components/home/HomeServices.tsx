@@ -1,38 +1,53 @@
 "use client";
 
-import { ArrowRight, Bot, Check, Smartphone, Store, type LucideIcon } from "lucide-react";
+import { ArrowRight, Bot, Check, GraduationCap, Smartphone, Store, type LucideIcon } from "lucide-react";
 import Link from "next/link";
 import { useLocale, useTranslations } from "next-intl";
-import { toLocalePath } from "@/lib/locale-path";
 import { Wrapper } from "../Wrapper";
+import { highlight } from "../ui/highlight";
+import { toLocalePath } from "@/lib/locale-path";
 import { SectionIntro } from "./SectionIntro";
-import { useRevealOnce } from "./useRevealOnce";
+import { revealClass, useRevealOnce } from "./useRevealOnce";
 
-/** `link` (opcional) enlaza el bloque con su página propia, p. ej. Apps web → /diseno-web */
-type Chapter = { title: string; description: string; items: string[]; link?: { href: string; label: string } };
+type Chapter = { title: string; description: string; items: string[]; linkLabel?: string };
 
-/** Cada bloque tiene su ancla: el menú de la cabecera baja directamente a él */
-const CHAPTERS: { id: string; icon: LucideIcon }[] = [
-  { id: "automatizacion", icon: Bot },
-  { id: "digitalizacion", icon: Store },
-  { id: "apps", icon: Smartphone },
+/**
+ * Cada bloque tiene su ancla. Los tres de servicio y el de formación son páginas propias
+ * (SEO): el bloque enlaza a ellas con "Ver más" y el ancla queda para la propia home.
+ */
+const CHAPTERS: { id: string; icon: LucideIcon; page?: string }[] = [
+  { id: "automatizacion", icon: Bot, page: "/agentes-ia" },
+  { id: "digitalizacion", icon: Store, page: "/digitalizacion-empresas" },
+  { id: "apps", icon: Smartphone, page: "/apps-moviles" },
+  { id: "formacion", icon: GraduationCap, page: "/formacion-ia-empresas" },
 ];
 
-function ChapterCard({ id, icon: Icon, chapter, index }: { id: string; icon: LucideIcon; chapter: Chapter; index: number }) {
+function ChapterCard({
+  id,
+  icon: Icon,
+  chapter,
+  index,
+  href,
+}: {
+  id: string;
+  icon: LucideIcon;
+  chapter: Chapter;
+  index: number;
+  href?: string;
+}) {
   const { ref, isVisible } = useRevealOnce<HTMLElement>();
-  const locale = useLocale();
 
   return (
     <article
       ref={ref}
       id={id}
       aria-labelledby={`${id}-titulo`}
-      className={`flex h-full scroll-mt-6 flex-col border p-6 sm:p-8 ${isVisible ? "animate-hero-fade" : "opacity-0"}`}
+      className={`flex h-full scroll-mt-6 flex-col border p-6 sm:p-8 ${revealClass(isVisible)}`}
       style={{
         borderColor: "rgba(255, 255, 255, 0.2)",
         backgroundColor: "rgba(255, 255, 255, 0.28)",
         borderRadius: 4,
-        animationDelay: isVisible ? `${index * 0.08}s` : undefined,
+        transitionDelay: `${index * 0.08}s`,
       }}
     >
       <div className="mb-8 flex h-12 w-12 items-center justify-center rounded-full bg-[#6C47FF] text-white">
@@ -50,21 +65,22 @@ function ChapterCard({ id, icon: Icon, chapter, index }: { id: string; icon: Luc
           </li>
         ))}
       </ul>
-      {chapter.link && (
+      {href && chapter.linkLabel ? (
         <Link
-          href={toLocalePath(locale, chapter.link.href)}
-          className="group mt-6 inline-flex items-center gap-2 text-base font-semibold text-[#6C47FF] transition-colors duration-200 hover:text-[#1C1135]"
+          href={href}
+          className="mt-6 inline-flex items-center gap-2 font-semibold text-[#6C47FF] transition-colors hover:text-[#7252FF]"
         >
-          {chapter.link.label}
-          <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" aria-hidden="true" />
+          {chapter.linkLabel}
+          <ArrowRight className="h-4 w-4" aria-hidden="true" />
         </Link>
-      )}
+      ) : null}
     </article>
   );
 }
 
 export function HomeServices() {
   const t = useTranslations("home.services");
+  const locale = useLocale();
   const chapters = t.raw("chapters") as Chapter[];
 
   return (
@@ -74,11 +90,18 @@ export function HomeServices() {
           className="bg-cover bg-center bg-no-repeat bg-white/80 px-4 py-12 sm:px-8 sm:py-16 lg:py-24"
           style={{ backgroundImage: "url('/background-05.jpg')" }}
         >
-          <SectionIntro badge={t("badge")} title={t("title")} description={t("description")} />
+          <SectionIntro badge={t("badge")} title={t.rich("title", { hl: highlight })} description={t("description")} />
 
-          <div className="mt-12 grid gap-2 lg:grid-cols-3">
+          <div className="mt-12 grid gap-2 md:grid-cols-2 xl:grid-cols-4">
             {CHAPTERS.map((c, index) => (
-              <ChapterCard key={c.id} id={c.id} icon={c.icon} chapter={chapters[index]} index={index} />
+              <ChapterCard
+                key={c.id}
+                id={c.id}
+                icon={c.icon}
+                chapter={chapters[index]}
+                index={index}
+                href={c.page ? toLocalePath(locale, c.page) : undefined}
+              />
             ))}
           </div>
         </div>

@@ -5,16 +5,16 @@
     "herrikonekt": "Herrikonekt",
     "herrikonektDesc": "App de comercio local",
     "herrikonektApps": "Apps móviles",
-    "herrikonektAppsDesc": "Gestione su negocio desde cualquier lugar",
+    "herrikonektAppsDesc": "Gestiona tu negocio desde cualquier lugar",
     "herrikonektAppsAndroid": "App Android",
     "herrikonektAppsIos": "App iOS",
-    "blog": "Blog",
+    "projects": "Actualidad",
     "contact": "Contactar",
     "menu": "Menú",
     "openMenu": "Abrir menú",
     "closeMenu": "Cerrar menú",
     "aiAutomation": "Automatización e IA",
-    "aiAutomationDesc": "Agentes IA, RPA y chatbots para optimizar su negocio",
+    "aiAutomationDesc": "Agentes IA, RPA y chatbots para optimizar tu negocio",
     "aiAutomationRpa": "Automatización de Procesos (RPA)",
     "aiAutomationChatbots": "Asistentes de IA",
     "aiAutomationCrm": "Sistemas CRM y CMS",
@@ -46,7 +46,8 @@
       "aiAutomation": "Automatización con IA",
       "digitalization": "Digitalización de empresas",
       "apps": "Apps web y móviles"
-    }
+    },
+    "training": "Formación IA"
   },
   "language": {
     "switch": "Cambiar idioma",
@@ -55,7 +56,7 @@
   },
   "hero": {
     "eyebrow": "Soluciones tecnológicas 360°",
-    "title": "Sea cual sea su negocio, transfórmelo con nuestras soluciones 360º",
+    "title": "Sea cual sea tu negocio, transfórmalo con nuestras soluciones 360º",
     "description": "Automatizaciones de IA industriales, Software de gestión empresarial, Ecommerce, páginas web, branding, apps móviles, TPV, gestión de redes sociales y publicidad. Todo en un solo lugar.",
     "ctaPrimary": "Llamada gratuita",
     "ctaSecondary": "Ver servicios",
@@ -67,31 +68,31 @@
   },
   "servicesSection": {
     "badge": "Nuestros servicios",
-    "title": "Soluciones para su empresa",
-    "description": "Desde automatización con IA hasta su TPV, web, app o marketing digital. Todas las soluciones que su negocio necesita en un solo lugar.",
+    "title": "Soluciones para tu empresa",
+    "description": "Desde automatización con IA hasta tu TPV, web, app o marketing digital. Todas las soluciones que tu negocio necesita en un solo lugar.",
     "cta": "Ver todos los servicios",
     "items": [
       {
         "title": "Automatizaciones con Inteligencia Artificial",
-        "description": "Eliminamos tareas repetitivas creando flujos automáticos que ahorran tiempo y conectan sus herramientas."
+        "description": "Eliminamos tareas repetitivas creando flujos automáticos que ahorran tiempo y conectan tus herramientas."
       },
       {
         "title": "Agentes y chatbots de Inteligencia Artificial",
-        "description": "Asistentes conversacionales a medida en euskera, castellano e inglés, integrados con sus sistemas y datos."
+        "description": "Asistentes conversacionales a medida en euskera, castellano e inglés, integrados con tus sistemas y datos."
       },
       {
         "title": "TPV y software de gestión empresarial",
-        "description": "Punto de venta y gestión para retail, hostelería, alimentación y belleza. Adaptado a su sector."
+        "description": "Punto de venta y gestión para retail, hostelería, alimentación y belleza. Adaptado a tu sector."
       },
       {
         "title": "Web, eCommerce y marketing digital",
-        "description": "Tiendas online, páginas web, SEO, SEM y campañas para hacer crecer su presencia en internet."
+        "description": "Tiendas online, páginas web, SEO, SEM y campañas para hacer crecer tu presencia en internet."
       }
     ]
   },
   "useCasesSection": {
     "badge": "Automatizaciones",
-    "title": "¿Qué puede automatizar tu empresa?",
+    "title": "¿Qué puede <hl>automatizar</hl> tu empresa?",
     "description": "Estos son algunos de los procesos más habituales que automatizamos para nuestros clientes.",
     "items": [
       {
@@ -130,9 +131,9 @@
   },
   "infoSection": {
     "eyebrow": "Por qué elegirnos",
-    "title": "Su socio en automatización inteligente",
-    "subtitle": "Creamos soluciones prácticas que funcionan con sus procesos y sistemas existentes.",
-    "text": "Desde la extracción automática de datos hasta la integración con ERP y CRM, ofrecemos una implementación rápida y totalmente adaptada a su equipo.",
+    "title": "Tu socio en automatización inteligente",
+    "subtitle": "Creamos soluciones prácticas que funcionan con tus procesos y sistemas existentes.",
+    "text": "Desde la extracción automática de datos hasta la integración con ERP y CRM, ofrecemos una implementación rápida y totalmente adaptada a tu equipo.",
     "items": [
       "Diseño de flujo de trabajo personalizado",
       "Integración segura con sus sistemas actuales",
@@ -143,13 +144,13 @@
     "button": "Ver cómo funciona"
   },
   "ctaSection": {
-    "title": "¿Estás listo para dar el siguiente paso?",
+    "title": "¿Estás listo para dar el <hl>siguiente paso</hl>?",
     "description": "Primera llamada gratuita. Sin compromiso. Con factura si decides seguir.",
     "button": "Reservar llamada gratuita"
   },
   "faqSection": {
     "badge": "Preguntas frecuentes",
-    "title": "Encuentra tus respuestas",
+    "title": "Encuentra tus <hl>respuestas</hl>",
     "description": "Respuestas rápidas sobre nuestras soluciones y cómo ayudamos a tu equipo.",
     "needHelp": "¿Todavía necesitas ayuda?",
     "button": "Contáctanos",
@@ -182,7 +183,7 @@
   },
   "contactBlock": {
     "badge": "¿Necesitas más información?",
-    "title": "Contacta con nosotros",
+    "title": "Contacta <hl>con nosotros</hl>",
     "description": "",
     "emailLabel": "Email",
     "phoneLabel": "Teléfono"
@@ -193,26 +194,26 @@
     "email": "Email",
     "emailPlaceholder": "jane@empresa.com",
     "phone": "Teléfono",
-    "phonePlaceholder": "+34 641 195184",
+    "phonePlaceholder": "{phone}",
     "subject": "Asunto",
     "subjectPlaceholder": "Selecciona un asunto...",
     "subjectOtherGroup": "Otro",
     "subjectOther": "Otra consulta",
     "subjectPos": "Puntos de venta (TPV)",
     "message": "Mensaje",
-    "messagePlaceholder": "¿Cómo podemos ayudarle?",
+    "messagePlaceholder": "¿Cómo podemos ayudarte?",
     "submit": "Enviar solicitud",
-    "legalPrefix": "Al enviar acepta nuestra",
+    "legalPrefix": "Al enviar aceptas nuestra",
     "legalPrivacy": "política de privacidad",
     "legalSuffix": "y términos.",
     "sending": "Enviando…",
     "successTitle": "¡Mensaje enviado!",
-    "successMessage": "Gracias por contactar con nosotros. Le responderemos lo antes posible.",
+    "successMessage": "Gracias por contactar con nosotros. Te responderemos lo antes posible.",
     "errorValidation": "Por favor, completa todos los campos obligatorios (mensaje mínimo 10 caracteres).",
     "errorEmail": "El email introducido no es válido.",
-    "errorRateLimit": "Ha realizado demasiados envíos. Inténtelo de nuevo en unos minutos.",
-    "errorNetwork": "No se pudo conectar con el servidor. Revise su conexión e inténtelo de nuevo.",
-    "errorGeneric": "No se pudo enviar el mensaje. Inténtelo de nuevo más tarde."
+    "errorRateLimit": "Has realizado demasiados envíos. Inténtalo de nuevo en unos minutos.",
+    "errorNetwork": "No se pudo conectar con el servidor. Revisa tu conexión e inténtalo de nuevo.",
+    "errorGeneric": "No se pudo enviar el mensaje. Inténtalo de nuevo más tarde."
   },
   "terminosPage": {
     "eyebrow": "Legal",
@@ -224,28 +225,29 @@
   },
   "contactPage": {
     "eyebrow": "Contacto",
-    "title": "Hablemos de su proyecto",
-    "subtitle": "y transforme su negocio",
-    "description": "Complete el formulario y nos pondremos en contacto con usted para una llamada inicial sin compromiso."
+    "title": "Hablemos de tu proyecto",
+    "subtitle": "y transforma tu negocio",
+    "description": "Completa el formulario y nos pondremos en contacto contigo para una llamada inicial sin compromiso."
   },
   "hosteleriaPage": {
-    "eyebrow": "Todo lo que necesita",
+    "eyebrow": "Todo lo que necesitas",
     "title": "Hostelería",
     "subtitle": "Puntos de venta (TPV), Comanderos electrónicos, Kioscos autoservicio, balanzas electrónicas, robots de cocina, Pantallas electrónicas, software de gestión... Descubre todos nuestros productos."
   },
-  "blogPage": {
-    "eyebrow": "Blog",
-    "title": "Blog de IA y automatización",
-    "description": "Descubre contenido pensado para líderes que quieren impulsar el negocio de su empresa con agentes inteligentes y automatización."
+  "projectsPage": {
+    "eyebrow": "Actualidad",
+    "title": "Nuestra actualidad",
+    "description": "Algunos de los trabajos que hemos hecho para empresas como la tuya: automatización con IA, webs, TPV, apps y más.",
+    "empty": "Todavía no hay novedades publicadas. Vuelve pronto."
   },
-  "blogPost": {
-    "back": "Volver al blog",
-    "readingTime": "{minutes} min de lectura",
-    "related": "Artículos relacionados",
-    "allPosts": "Ver todos los artículos",
-    "contactBadge": "¿Le encaja en su empresa?",
-    "contactTitle": "Hablemos de su caso",
-    "contactDescription": "Cuéntenos qué quiere mejorar y le respondemos en menos de 24 horas."
+  "projectPage": {
+    "breadcrumb": "Actualidad",
+    "back": "Volver a actualidad",
+    "related": "Más actualidad",
+    "allProjects": "Ver toda la actualidad",
+    "contactBadge": "¿Te encaja en tu empresa?",
+    "contactTitle": "Hablemos de tu caso",
+    "contactDescription": "Cuéntanos qué quieres mejorar y te respondemos en menos de 24 horas."
   },
   "webDesignPage": {
     "breadcrumb": "Diseño de páginas web",
@@ -253,19 +255,19 @@
       "kicker": "Diseño de páginas web en Gipuzkoa",
       "title": "Webs que convierten visitas en",
       "titleHighlight": "clientes",
-      "description": "Diseñamos páginas web rápidas, atractivas y preparadas para aparecer en Google. Para que quien busca lo que hace le encuentre… y le llame.",
-      "ctaCall": "Llámanos: 641 195184",
-      "ctaQuote": "Pida presupuesto gratis",
+      "description": "Diseñamos páginas web rápidas, atractivas y preparadas para aparecer en Google. Para que quien busca lo que haces te encuentre… y te llame.",
+      "ctaCall": "Llámanos: {phone}",
+      "ctaQuote": "Pide presupuesto gratis",
       "trust": [
         "Presupuesto cerrado, sin sorpresas",
         "SEO incluido desde el primer día",
         "Adaptada a móvil y muy rápida",
-        "Pensada para que le contacten"
+        "Pensada para que te contacten"
       ],
       "mockup": {
         "url": "tunegocio.com",
         "kicker": "Gipuzkoa",
-        "headline": "Su negocio, a un clic de sus clientes",
+        "headline": "Tu negocio, a un clic de tus clientes",
         "cta": "Llamar ahora",
         "chipMobile": "Adaptada a móvil",
         "chipSpeed": "Carga rápida",
@@ -275,32 +277,32 @@
       }
     },
     "pain": {
-      "badge": "¿Le suena?",
-      "title": "Su web debería traerle clientes, no solo estar ahí",
+      "badge": "¿Te suena?",
+      "title": "Tu web debería traerte clientes, no solo estar ahí",
       "items": [
         {
           "title": "No apareces en Google",
-          "description": "Si no sale cuando buscan su servicio en su zona, esos clientes acaban en la competencia."
+          "description": "Si no sales cuando buscan tu servicio en tu zona, esos clientes acaban en la competencia."
         },
         {
           "title": "En el móvil tarda y se ve mal",
-          "description": "La mayoría de visitas llegan desde el móvil. Si la web tarda o se descoloca, se van antes de leerle."
+          "description": "La mayoría de visitas llegan desde el móvil. Si la web tarda o se descoloca, se van antes de leerte."
         },
         {
           "title": "Entran, pero no llaman",
-          "description": "Sin un mensaje claro ni botones de contacto a mano, la visita se pierde aunque le interese lo que ofrece."
+          "description": "Sin un mensaje claro ni botones de contacto a mano, la visita se pierde aunque le interese lo que ofreces."
         }
       ],
       "solution": "Así lo solucionamos"
     },
     "features": {
       "badge": "Qué incluye",
-      "title": "Todo lo que necesita su web para vender",
+      "title": "Todo lo que necesita tu web para vender",
       "description": "Nada de plantillas a medio hacer: cada web sale completa, optimizada y lista para captar clientes.",
       "items": [
         {
           "title": "Diseño a medida",
-          "description": "Una web con la imagen de su marca, no una plantilla igual que la de su competencia."
+          "description": "Una web con la imagen de tu marca, no una plantilla igual que la de tu competencia."
         },
         {
           "title": "SEO on-page",
@@ -308,7 +310,7 @@
         },
         {
           "title": "SEO local y Google Maps",
-          "description": "Optimizamos su ficha de Google Business Profile para que le encuentren en su zona."
+          "description": "Optimizamos tu ficha de Google Business Profile para que te encuentren en tu zona."
         },
         {
           "title": "Velocidad",
@@ -319,7 +321,7 @@
           "description": "Se ve y funciona perfectamente en móvil, tablet y ordenador."
         },
         {
-          "title": "Hecha para que le contacten",
+          "title": "Hecha para que te contacten",
           "description": "Botones de llamada, WhatsApp y formularios justo donde el cliente los necesita."
         },
         {
@@ -335,10 +337,10 @@
     "seo": {
       "eyebrow": "SEO desde el primer día",
       "title": "Una web bonita que nadie encuentra no sirve de nada",
-      "subtitle": "Por eso cada web que hacemos nace preparada para posicionar en Google y en las búsquedas locales de su zona.",
-      "text": "Y si quiere ir a más, le acompañamos con contenidos y campañas.",
+      "subtitle": "Por eso cada web que hacemos nace preparada para posicionar en Google y en las búsquedas locales de tu zona.",
+      "text": "Y si quieres ir a más, te acompañamos con contenidos y campañas.",
       "items": [
-        "Estudio de palabras clave de su sector y su zona",
+        "Estudio de palabras clave de tu sector y tu zona",
         "Estructura y textos pensados para Google y para personas",
         "Ficha de Google Business Profile optimizada",
         "Alta en Google Search Console y analítica configurada",
@@ -346,33 +348,33 @@
       ],
       "button": "Quiero aparecer en Google",
       "serp": {
-        "label": "Así le encuentran sus clientes",
+        "label": "Así te encuentran tus clientes",
         "query": "peluquería en Donostia",
-        "business": "Su negocio",
+        "business": "Tu negocio",
         "location": "Donostia",
         "call": "Llamar",
         "directions": "Cómo llegar",
         "url": "tunegocio.com",
-        "title": "Su negocio · Donostia | Pide cita online",
-        "description": "Reserve su cita en un minuto. Servicios, precios y horarios actualizados en el centro de Donostia."
+        "title": "Tu negocio · Donostia | Pide cita online",
+        "description": "Reserva tu cita en un minuto. Servicios, precios y horarios actualizados en el centro de Donostia."
       }
     },
     "process": {
       "badge": "Cómo trabajamos",
-      "title": "Su nueva web en 4 pasos",
-      "description": "Un proceso claro, sin tecnicismos y con usted en cada decisión.",
+      "title": "Tu nueva web en 4 pasos",
+      "description": "Un proceso claro, sin tecnicismos y contigo en cada decisión.",
       "items": [
         {
           "title": "Llamada de diagnóstico",
-          "description": "Hablamos de su negocio, sus clientes y lo que necesita. Sin compromiso."
+          "description": "Hablamos de tu negocio, tus clientes y lo que necesitas. Sin compromiso."
         },
         {
           "title": "Propuesta y presupuesto cerrado",
-          "description": "Le enviamos qué vamos a hacer, en qué plazo y por cuánto. Sin letra pequeña."
+          "description": "Te enviamos qué vamos a hacer, en qué plazo y por cuánto. Sin letra pequeña."
         },
         {
           "title": "Diseño y desarrollo",
-          "description": "Diseñamos, escribimos los textos con SEO y le enseñamos la web antes de publicarla."
+          "description": "Diseñamos, escribimos los textos con SEO y te enseñamos la web antes de publicarla."
         },
         {
           "title": "Lanzamiento y seguimiento",
@@ -382,19 +384,17 @@
     },
     "plans": {
       "badge": "Tipos de web",
-      "title": "Elija la web que encaja con su negocio",
-      "description": "Todas incluyen diseño a medida, SEO, versión móvil y contacto directo. Le damos un presupuesto cerrado según lo que necesite.",
+      "title": "Elige la web que encaja con tu negocio",
+      "description": "Todas incluyen diseño a medida, SEO, versión móvil y contacto directo. Te damos un presupuesto cerrado según lo que necesites.",
       "recommended": "Recomendada",
       "cta": "Pedir presupuesto",
-      "priceNote": "¿Quiere hacerse una idea de precios?",
-      "priceGuide": "Lee nuestra guía: cuánto cuesta una web en 2026",
       "items": [
         {
           "name": "Web corporativa",
-          "description": "Para presentar su negocio y que le contacten.",
+          "description": "Para presentar tu negocio y que te contacten.",
           "features": [
             "Inicio, servicios, quiénes somos y contacto",
-            "Diseño a medida con su marca",
+            "Diseño a medida con tu marca",
             "SEO on-page desde el inicio",
             "Formulario, WhatsApp y botón de llamada",
             "Textos legales y cookies RGPD"
@@ -413,40 +413,36 @@
         },
         {
           "name": "Tienda online",
-          "description": "Para vender sus productos por internet.",
+          "description": "Para vender tus productos por internet.",
           "features": [
             "Catálogo y pasarela de pago",
             "Gestión de envíos y stock",
             "SEO para fichas de producto",
-            "Integración con su TPV o software",
-            "Formación para gestionarla usted"
+            "Integración con tu TPV o software",
+            "Formación para gestionarla tú"
           ]
         }
       ]
     },
     "cta": {
-      "title": "¿Hablamos de su nueva web?",
-      "description": "Cuéntenos qué necesita en una llamada y le decimos cómo lo haríamos y cuánto costaría. Sin compromiso.",
-      "button": "Llamar al 641 195184"
-    },
-    "related": {
-      "badge": "Blog",
-      "title": "Antes de decidir, échale un ojo a esto"
+      "title": "¿Hablamos de tu nueva web?",
+      "description": "Cuéntanos qué necesitas en una llamada y te decimos cómo lo haríamos y cuánto costaría. Sin compromiso.",
+      "button": "Llamar al {phone}"
     },
     "faq": {
       "badge": "Preguntas frecuentes",
       "title": "Lo que nos preguntan antes de empezar",
-      "description": "Si tiene otra duda, llámanos o escríbanos y se la resolvemos.",
-      "needHelp": "¿Necesita ayuda?",
+      "description": "Si tienes otra duda, llámanos o escríbenos y te la resolvemos.",
+      "needHelp": "¿Necesitas ayuda?",
       "button": "Contactar",
       "items": [
         {
           "question": "¿Cuánto cuesta una página web?",
-          "answer": "Depende del tipo de web y de lo que incluya. Tras una primera llamada le damos un presupuesto cerrado, sin costes ocultos. Si quiere una referencia, en nuestro blog tiene una guía con los precios del mercado en 2026."
+          "answer": "Depende del tipo de web y de lo que incluya. Tras una primera llamada te damos un presupuesto cerrado, sin costes ocultos."
         },
         {
           "question": "¿Cuánto se tarda en hacer una web?",
-          "answer": "Depende del proyecto: una web corporativa sencilla lleva bastante menos que una tienda online. Antes de empezar le indicamos un plazo concreto en la propuesta."
+          "answer": "Depende del proyecto: una web corporativa sencilla lleva bastante menos que una tienda online. Antes de empezar te indicamos un plazo concreto en la propuesta."
         },
         {
           "question": "¿La web incluye SEO?",
@@ -454,11 +450,11 @@
         },
         {
           "question": "¿Podré actualizar la web yo mismo?",
-          "answer": "Si lo necesita, le dejamos la web preparada para que pueda cambiar textos, fotos o publicar en el blog, y le enseñamos a hacerlo."
+          "answer": "Si lo necesitas, te dejamos la web preparada para que puedas cambiar textos, fotos o publicar en el blog, y te enseñamos a hacerlo."
         },
         {
           "question": "¿Me ayudáis con el dominio, el hosting y el correo?",
-          "answer": "Sí. Le asesoramos para elegir dominio y alojamiento y lo dejamos todo configurado para que no tenga que preocuparse de la parte técnica."
+          "answer": "Sí. Te asesoramos para elegir dominio y alojamiento y lo dejamos todo configurado para que no tengas que preocuparte de la parte técnica."
         },
         {
           "question": "¿Trabajáis solo en Gipuzkoa?",
@@ -475,7 +471,6 @@
       "explore": "Explora"
     },
     "other": {
-      "blog": "Blog",
       "cookies": "Cookies",
       "privacy": "Política de privacidad",
       "terminos": "Términos y condiciones"
@@ -491,16 +486,16 @@
   },
   "seo": {
     "home": {
-      "title": "AdimenAI | Automatización con IA y soluciones 360° para su negocio",
+      "title": "AdimenAI | Automatización con IA y soluciones 360° para tu negocio",
       "description": "Automatizaciones de IA industriales, software de gestión empresarial, ecommerce, páginas web, branding, apps móviles, TPV, gestión de redes sociales y publicidad. Todo en un solo lugar."
     },
-    "blog": {
-      "title": "Blog de IA y automatización | AdimenAI",
-      "description": "Descubre contenido pensado para líderes que quieren impulsar el negocio de su empresa con agentes inteligentes y automatización."
+    "projects": {
+      "title": "Actualidad | AdimenAI",
+      "description": "Proyectos de automatización con IA, páginas web, TPV, apps y branding que hemos hecho para empresas como la tuya."
     },
     "contacto": {
       "title": "Contacto | AdimenAI",
-      "description": "Cuéntenos su proyecto y le ayudamos a transformarlo con IA. Solicite una llamada gratuita sin compromiso."
+      "description": "Cuéntanos tu proyecto y te ayudamos a transformarlo con IA. Solicita una llamada gratuita sin compromiso."
     },
     "hosteleria": {
       "title": "Soluciones para hostelería | AdimenAI",
@@ -508,7 +503,7 @@
     },
     "privacidad": {
       "title": "Política de privacidad | AdimenAI",
-      "description": "Consulta cómo AdimenAI recoge, trata y protege sus datos personales conforme al RGPD."
+      "description": "Consulta cómo AdimenAI recoge, trata y protege tus datos personales conforme al RGPD."
     },
     "terminos": {
       "title": "Términos y condiciones | AdimenAI",
@@ -516,7 +511,11 @@
     },
     "webDesign": {
       "title": "Diseño de páginas web en Gipuzkoa con SEO | AdimenAI",
-      "description": "Diseño de páginas web en Gipuzkoa con SEO incluido: webs rápidas, adaptadas a móvil y pensadas para que le llamen. Presupuesto cerrado. Llama al 641 195184."
+      "description": "Diseño de páginas web en Gipuzkoa con SEO incluido: webs rápidas, adaptadas a móvil y pensadas para que te llamen. Presupuesto cerrado. Llama al {phone}."
+    },
+    "formacion": {
+      "title": "Formación en IA para empresas en el País Vasco | AdimenAI",
+      "description": "Cursos de IA para empresas: ChatGPT, Claude, Gemini, Copilot, agentes y n8n. Presencial en el País Vasco o en remoto. Bonificable por FUNDAE."
     }
   },
   "home": {
@@ -528,24 +527,29 @@
           "after": ""
         },
         {
-          "before": "Potenciamos su",
+          "before": "Potenciamos tu",
           "word": "marca",
           "after": ""
         },
         {
-          "before": "Aceleramos su",
+          "before": "Aceleramos tu",
           "word": "negocio",
           "after": ""
+        },
+        {
+          "before": "Formamos a",
+          "word": "tu equipo",
+          "after": "en IA"
         }
       ],
-      "full": "Optimizamos procesos, potenciamos su marca y aceleramos su negocio",
+      "full": "Optimizamos procesos, potenciamos tu marca y aceleramos tu negocio",
       "subtitle": "Construimos la industria del futuro"
     },
-    "tools": "Herramientas con las que trabajamos",
+    "trust": "Herramientas con las que trabajamos",
     "toolLogoAlt": "Logo de {name}",
     "services": {
       "badge": "Nuestros servicios",
-      "title": "¿Qué hacemos?",
+      "title": "¿Qué <hl>hacemos</hl>?",
       "description": "Unimos inteligencia artificial, software de gestión y apps a medida para que tu empresa trabaje menos, venda más y llegue más lejos.",
       "chapters": [
         {
@@ -556,7 +560,8 @@
             "Automatización de procesos RPA",
             "Integración con SAP, Holded, Sage",
             "IA privada en tu servidor"
-          ]
+          ],
+          "linkLabel": "Ver más"
         },
         {
           "title": "Digitalización de empresas",
@@ -566,7 +571,8 @@
             "TicketBAI y factura electrónica",
             "CRM",
             "Administraciones públicas"
-          ]
+          ],
+          "linkLabel": "Ver más"
         },
         {
           "title": "Apps web y móviles",
@@ -577,16 +583,23 @@
             "Diseño web con SEO",
             "Tiendas online"
           ],
-          "link": {
-            "href": "/diseno-web",
-            "label": "Ver diseño de páginas web"
-          }
+          "linkLabel": "Ver más"
+        },
+        {
+          "title": "Formación en IA",
+          "description": "Cursos para que tu equipo use la IA con criterio: ChatGPT, Claude, Gemini, Copilot, agentes y n8n. Presencial, remoto o mixto.",
+          "items": [
+            "14 paquetes por áreas",
+            "Contenidos, taller y resultado en cada paquete",
+            "Bonificable por FUNDAE"
+          ],
+          "linkLabel": "Ver formación en IA"
         }
       ]
     },
     "process": {
       "badge": "Cómo trabajamos",
-      "title": "Cuatro pasos claros, sin letra pequeña",
+      "title": "Cuatro pasos claros, <hl>sin letra pequeña</hl>",
       "description": "Sabes qué vamos a hacer, cuánto cuesta y cuándo estará.",
       "weeks": "semanas",
       "steps": [
@@ -619,7 +632,7 @@
     },
     "sectors": {
       "badge": "Sectores",
-      "title": "Sectores con los que trabajamos",
+      "title": "Sectores con los que <hl>trabajamos</hl>",
       "items": [
         {
           "name": "Industria",
@@ -651,11 +664,898 @@
         }
       ]
     },
-    "blog": {
-      "badge": "Blog",
-      "title": "Blog de IA y automatización",
-      "description": "Ideas prácticas para que tu empresa trabaje mejor con inteligencia artificial y automatización.",
-      "button": "Ver todos los artículos"
+    "projects": {
+      "badge": "Actualidad",
+      "title": "Nuestra <hl>actualidad</hl>",
+      "description": "Algunos de los trabajos que hemos hecho para empresas como la tuya.",
+      "button": "Ver toda la actualidad"
+    }
+  },
+  "formacionPage": {
+    "breadcrumb": "Formación en IA",
+    "hero": {
+      "eyebrow": "Formación en IA para empresas",
+      "title": "Forma a tu equipo en <hl>IA</hl> y ahorra horas cada semana",
+      "subtitle": "Cursos prácticos de ChatGPT, Claude, Gemini, Copilot, agentes y n8n, pensados para el trabajo real de tu empresa. Presencial en el País Vasco o en remoto, y bonificable por FUNDAE.",
+      "cta": "Reserva tu diagnóstico gratuito"
+    },
+    "why": {
+      "badge": "Por qué ahora",
+      "title": "La IA ya está en tu sector. <hl>Tu equipo</hl> tiene que saber usarla",
+      "items": [
+        {
+          "title": "La IA ya está aquí",
+          "text": "Tus clientes, competidores y proveedores ya la usan. Quien no la conoce pierde ritmo."
+        },
+        {
+          "title": "Horas cada semana",
+          "text": "Tareas repetitivas como correos, informes o datos se pueden hacer en una fracción del tiempo."
+        },
+        {
+          "title": "Riesgo sin pautas",
+          "text": "Sin normas claras, cada persona usa la IA a su manera: se filtran datos y se toman decisiones sin revisar."
+        },
+        {
+          "title": "Reglamento Europeo de IA",
+          "text": "El artículo 4 del Reglamento Europeo de IA exige a las empresas garantizar que su personal tenga conocimientos suficientes sobre IA. Es una obligación, no una opción."
+        }
+      ]
+    },
+    "tools": {
+      "badge": "Herramientas",
+      "title": "Las herramientas con las que <hl>formamos</hl>",
+      "description": "Trabajamos con las herramientas que usan las empresas hoy y elegimos la que encaja con cada equipo y cada proceso.",
+      "items": [
+        {
+          "name": "Claude",
+          "text": "Proyectos, documentos largos y análisis con criterio. Ideal para redactar, revisar y resumir información compleja."
+        },
+        {
+          "name": "ChatGPT",
+          "text": "El asistente más extendido. Útil para redactar, investigar, crear contenido y automatizar tareas del día a día."
+        },
+        {
+          "name": "Gemini",
+          "text": "Integrado con Google Workspace: Gmail, Docs, Sheets y Drive."
+        },
+        {
+          "name": "Copilot",
+          "text": "Integrado con Microsoft 365: Word, Excel, Outlook y Teams."
+        },
+        {
+          "name": "Grok",
+          "text": "Asistente de xAI integrado en X. Útil para seguir tendencias y monitorizar la conversación pública."
+        },
+        {
+          "name": "n8n",
+          "text": "Plataforma para conectar aplicaciones y crear flujos automáticos, con control total de tus datos."
+        },
+        {
+          "name": "Supabase",
+          "text": "Base de datos y backend para guardar la información de tus herramientas y aplicaciones con IA."
+        },
+        {
+          "name": "Lovable",
+          "text": "Creación de aplicaciones y prototipos web a partir de una descripción, para validar ideas rápido."
+        }
+      ]
+    },
+    "packages": {
+      "badge": "Paquetes",
+      "title": "14 paquetes formativos, <hl>por áreas</hl>",
+      "description": "Cada paquete indica horas, nivel y a quién va dirigido. El desplegable incluye los contenidos, el taller práctico y el resultado esperado.",
+      "labels": {
+        "hours": "horas",
+        "level": "Nivel",
+        "audience": "Dirigido a",
+        "contents": "Contenidos",
+        "workshop": "Taller",
+        "result": "Resultado",
+        "toggle": "Ver contenidos, taller y resultado"
+      },
+      "groups": [
+        {
+          "id": "fundamentos",
+          "title": "Fundamentos y seguridad",
+          "items": [
+            {
+              "name": "IA para directivos",
+              "hours": "8",
+              "level": "Inicial",
+              "audience": "Dirección y mandos intermedios que quieren entender qué puede aportar la IA a su empresa.",
+              "contents": [
+                "Qué es la IA generativa y qué no es",
+                "Casos de uso por función de la empresa",
+                "Cómo priorizar proyectos y medir el retorno"
+              ],
+              "workshop": "Mapa de oportunidades de IA para tu empresa",
+              "result": "Una lista priorizada de 3 casos de uso con impacto y coste estimados."
+            },
+            {
+              "name": "Uso seguro y responsable de la IA",
+              "hours": "6",
+              "level": "Inicial",
+              "audience": "Toda la plantilla. Imprescindible para cumplir el Reglamento Europeo de IA y el RGPD.",
+              "contents": [
+                "Riesgos: datos personales, secretos empresariales y errores de la IA",
+                "Qué información no debe introducirse en una IA",
+                "Política de uso interno y revisión humana"
+              ],
+              "workshop": "Redacción de una política de uso de IA para tu empresa",
+              "result": "Un documento de uso aceptable y una plantilla de formación para el equipo."
+            },
+            {
+              "name": "Prompting profesional",
+              "hours": "6",
+              "level": "Inicial",
+              "audience": "Cualquier persona que use IA a diario y quiera mejores resultados.",
+              "contents": [
+                "Estructura de un buen prompt",
+                "Contexto, ejemplos y formato de salida",
+                "Comparación entre ChatGPT, Claude, Gemini, Copilot y Grok"
+              ],
+              "workshop": "Biblioteca de prompts para tus tareas habituales",
+              "result": "Un conjunto de 10 prompts probados para tu trabajo."
+            }
+          ]
+        },
+        {
+          "id": "asistentes",
+          "title": "Asistentes de IA",
+          "items": [
+            {
+              "name": "ChatGPT para equipos",
+              "hours": "8",
+              "level": "Inicial",
+              "audience": "Equipos de administración, marketing y ventas que quieren ganar tiempo en textos y análisis.",
+              "contents": [
+                "Chats, proyectos y GPT personalizados",
+                "Análisis de documentos, hojas de cálculo e imágenes",
+                "Buenas prácticas de privacidad en la versión para empresas"
+              ],
+              "workshop": "Creación de un asistente propio para una tarea de tu departamento",
+              "result": "Un GPT en funcionamiento y el equipo con pautas de uso."
+            },
+            {
+              "name": "Claude para equipos",
+              "hours": "8",
+              "level": "Inicial",
+              "audience": "Equipos que trabajan con documentos largos, contratos, informes o propuestas.",
+              "contents": [
+                "Proyectos con documentos de referencia",
+                "Revisión y resumen de informes largos",
+                "Redacción de propuestas con el tono de tu empresa"
+              ],
+              "workshop": "Revisión de un documento real de tu empresa con Claude",
+              "result": "Un flujo de trabajo documentado para tus informes o propuestas."
+            },
+            {
+              "name": "Gemini y Google Workspace",
+              "hours": "6",
+              "level": "Inicial",
+              "audience": "Empresas que trabajan con Gmail, Docs, Sheets y Drive.",
+              "contents": [
+                "Gemini en Gmail, Docs y Sheets",
+                "Resumen de reuniones y de hojas de cálculo",
+                "Organización de archivos en Drive"
+              ],
+              "workshop": "Automatizar un informe mensual en Sheets con Gemini",
+              "result": "Plantillas de Docs y Sheets que el equipo puede reutilizar."
+            },
+            {
+              "name": "Microsoft Copilot en Microsoft 365",
+              "hours": "6",
+              "level": "Inicial",
+              "audience": "Empresas que trabajan con Word, Excel, Outlook y Teams.",
+              "contents": [
+                "Copilot en Word, Excel y PowerPoint",
+                "Resumen de correos y de reuniones de Teams",
+                "Límites y permisos de Copilot en la empresa"
+              ],
+              "workshop": "Preparar una presentación y un análisis de datos con Copilot",
+              "result": "Rutinas de trabajo en Microsoft 365 con IA."
+            }
+          ]
+        },
+        {
+          "id": "agentes",
+          "title": "Agentes y automatización",
+          "items": [
+            {
+              "name": "Agentes de IA para empresas",
+              "hours": "12",
+              "level": "Intermedio",
+              "audience": "Empresas que quieren que la IA ejecute tareas completas: atender, clasificar o responder.",
+              "contents": [
+                "Qué es un agente y en qué se diferencia de un chatbot",
+                "Herramientas, permisos y límites",
+                "Supervisión humana y registro de acciones"
+              ],
+              "workshop": "Diseño de un agente para una tarea real de tu empresa",
+              "result": "Especificación de un agente lista para construir y probar."
+            },
+            {
+              "name": "Automatización con n8n",
+              "hours": "12",
+              "level": "Intermedio",
+              "audience": "Equipos técnicos o de operaciones que quieren conectar sus aplicaciones.",
+              "contents": [
+                "Nodos, disparadores y flujos",
+                "Conexión con correo, hojas de cálculo y CRM",
+                "Uso de IA dentro de los flujos"
+              ],
+              "workshop": "Automatizar la entrada de pedidos o solicitudes",
+              "result": "Un flujo automático en funcionamiento en tu empresa."
+            },
+            {
+              "name": "Datos e IA con Supabase",
+              "hours": "8",
+              "level": "Avanzado",
+              "audience": "Equipos que necesitan guardar y consultar datos de sus herramientas de IA.",
+              "contents": [
+                "Tablas, usuarios y permisos",
+                "Conexión con aplicaciones y automatizaciones",
+                "Buenas prácticas de seguridad"
+              ],
+              "workshop": "Diseñar la base de datos de un proceso de tu empresa",
+              "result": "Una base de datos sencilla y segura conectada a tus herramientas."
+            },
+            {
+              "name": "Prototipos con Lovable",
+              "hours": "8",
+              "level": "Inicial",
+              "audience": "Personas con ideas de producto o herramientas internas que quieren probarlas rápido.",
+              "contents": [
+                "Describir una aplicación para crearla",
+                "Revisión, pruebas y publicación",
+                "Cuándo conviene y cuándo no"
+              ],
+              "workshop": "Prototipo de una herramienta interna de tu equipo",
+              "result": "Un prototipo funcional para validar la idea."
+            }
+          ]
+        },
+        {
+          "id": "areas",
+          "title": "IA por área",
+          "items": [
+            {
+              "name": "IA para administración y finanzas",
+              "hours": "8",
+              "level": "Intermedio",
+              "audience": "Departamentos de administración, contabilidad y facturación.",
+              "contents": [
+                "Clasificación y extracción de datos de facturas",
+                "Informes y análisis con hojas de cálculo",
+                "Controles y revisión humana"
+              ],
+              "workshop": "Automatizar un proceso administrativo repetitivo",
+              "result": "Un proceso documentado y parcialmente automatizado."
+            },
+            {
+              "name": "IA para marketing y ventas",
+              "hours": "8",
+              "level": "Intermedio",
+              "audience": "Equipos comerciales y de marketing que producen contenido y buscan clientes.",
+              "contents": [
+                "Contenido para web, redes y campañas",
+                "Preparación de propuestas y seguimiento de contactos",
+                "Análisis de resultados"
+              ],
+              "workshop": "Plan de contenidos del trimestre con IA",
+              "result": "Calendario de contenidos y plantillas de propuesta."
+            },
+            {
+              "name": "IA para atención al cliente",
+              "hours": "8",
+              "level": "Intermedio",
+              "audience": "Equipos de atención, soporte y postventa.",
+              "contents": [
+                "Respuestas y plantillas con el tono de tu marca",
+                "Clasificación de consultas",
+                "Cuándo pasar la consulta a una persona"
+              ],
+              "workshop": "Diseño de un flujo de atención con IA y escalado",
+              "result": "Plantillas de respuesta y criterios de escalado."
+            }
+          ]
+        }
+      ]
+    },
+    "packs": {
+      "badge": "Packs recomendados",
+      "title": "Empieza por el <hl>pack</hl> que encaja con tu empresa",
+      "description": "Combinaciones de paquetes pensadas para cada etapa. Las ajustamos en el diagnóstico gratuito.",
+      "labels": {
+        "includes": "Incluye",
+        "forWhom": "Para quién es"
+      },
+      "items": [
+        {
+          "name": "Pack Arranque",
+          "includes": [
+            "IA para directivos",
+            "Uso seguro y responsable de la IA",
+            "Prompting profesional"
+          ],
+          "audience": "Empresas que empiezan con la IA y necesitan criterio y pautas comunes."
+        },
+        {
+          "name": "Pack Asistentes",
+          "includes": [
+            "ChatGPT para equipos",
+            "Claude para equipos",
+            "Microsoft Copilot en Microsoft 365"
+          ],
+          "audience": "Equipos que ya usan IA de forma suelta y quieren aprovecharla de verdad."
+        },
+        {
+          "name": "Pack Productividad",
+          "includes": [
+            "Gemini y Google Workspace",
+            "Prompting profesional",
+            "IA para administración y finanzas"
+          ],
+          "audience": "Equipos administrativos que quieren ganar horas en tareas de oficina."
+        },
+        {
+          "name": "Pack Automatización",
+          "includes": [
+            "Automatización con n8n",
+            "Agentes de IA para empresas",
+            "Datos e IA con Supabase"
+          ],
+          "audience": "Empresas técnicas o de operaciones con procesos repetitivos y sistemas conectados."
+        },
+        {
+          "name": "Pack Comercial",
+          "includes": [
+            "IA para marketing y ventas",
+            "IA para atención al cliente",
+            "ChatGPT para equipos"
+          ],
+          "audience": "Equipos comerciales, de marketing y de atención al cliente."
+        },
+        {
+          "name": "Pack Transformación",
+          "includes": [
+            "IA para directivos",
+            "Agentes de IA para empresas",
+            "Prototipos con Lovable"
+          ],
+          "audience": "Dirección que quiere un plan completo de adopción de IA en la empresa."
+        }
+      ]
+    },
+    "modes": {
+      "badge": "Modalidades",
+      "title": "Elige cómo <hl>formamos</hl> a tu equipo",
+      "items": [
+        {
+          "title": "Presencial",
+          "text": "En tu empresa o en un espacio de formación en el País Vasco. Práctica en directo con los equipos."
+        },
+        {
+          "title": "Remoto",
+          "text": "Sesiones en directo por videollamada, con práctica guiada y material descargable. Ideal para equipos repartidos."
+        },
+        {
+          "title": "Mixto",
+          "text": "Combina sesiones presenciales para la práctica con sesiones remotas para repasar y aplicar lo aprendido."
+        },
+        {
+          "title": "Mentoría",
+          "text": "Acompañamiento personalizado durante semanas para aplicar la IA a tus procesos reales, con seguimiento de resultados."
+        }
+      ]
+    },
+    "fundae": {
+      "badge": "Bonificable",
+      "title": "Formación <hl>bonificable por FUNDAE</hl>",
+      "text": "Las empresas pueden bonificar esta formación a través de FUNDAE con el crédito de formación de su cuenta de cotización. En el diagnóstico gratuito revisamos qué paquetes encajan con el crédito disponible de tu empresa."
+    },
+    "method": {
+      "badge": "Metodología",
+      "title": "Cinco pasos, de la idea a la <hl>práctica</hl>",
+      "steps": [
+        {
+          "title": "Diagnóstico",
+          "text": "Hablamos de tu empresa, tus procesos y tus objetivos. Es gratuito y dura 45 minutos."
+        },
+        {
+          "title": "Plan a medida",
+          "text": "Elegimos paquetes, modalidad y calendario según tu equipo y tus necesidades."
+        },
+        {
+          "title": "Formación práctica",
+          "text": "Sesiones con ejemplos de tu sector y ejercicios sobre tus propias tareas."
+        },
+        {
+          "title": "Aplicación en tu trabajo",
+          "text": "Entre sesiones, cada persona aplica lo aprendido a un caso real."
+        },
+        {
+          "title": "Seguimiento",
+          "text": "Revisamos resultados, resolvemos dudas y ajustamos el plan para que la formación se mantenga."
+        }
+      ],
+      "receives": {
+        "title": "Qué recibe la empresa",
+        "items": [
+          "Formación impartida por profesionales que usan la IA en proyectos reales",
+          "Material y plantillas para cada paquete",
+          "Pautas de uso seguro de la IA para toda la plantilla",
+          "Certificado de asistencia por participante",
+          "Informe de seguimiento con los siguientes pasos"
+        ]
+      }
+    },
+    "faq": {
+      "badge": "Preguntas frecuentes",
+      "title": "Lo que nos preguntan <hl>antes de empezar</hl>",
+      "items": [
+        {
+          "question": "¿Necesitamos conocimientos previos de IA?",
+          "answer": "No. Los paquetes de nivel inicial parten de cero. Los de nivel intermedio piden haber usado alguna herramienta de IA."
+        },
+        {
+          "question": "¿Se puede bonificar con FUNDAE?",
+          "answer": "Sí. La formación puede bonificarse con el crédito de formación de tu empresa a través de FUNDAE. Revisamos tu caso en el diagnóstico."
+        },
+        {
+          "question": "¿Cuántas personas pueden asistir?",
+          "answer": "Depende del paquete y la modalidad. Los grupos pequeños funcionan mejor para la práctica. Lo concretamos en el diagnóstico."
+        },
+        {
+          "question": "¿Nuestros datos están seguros al usar la IA?",
+          "answer": "Enseñamos a usar las herramientas con criterio: qué información no introducir, qué versiones contratar para empresas y cómo revisar los resultados."
+        },
+        {
+          "question": "¿Dais formación en euskera?",
+          "answer": "Consúltanos si el grupo prefiere euskera: lo valoramos en el diagnóstico."
+        },
+        {
+          "question": "¿Qué pasa después de la formación?",
+          "answer": "Puedes contratar mentoría o seguimiento para aplicar lo aprendido y revisar los resultados."
+        }
+      ]
+    },
+    "cta": {
+      "title": "¿Empezamos con un <hl>diagnóstico gratuito</hl>?",
+      "text": "45 minutos para entender tu empresa, detectar dónde la IA te ahorra más tiempo y proponerte un plan de formación. Sin compromiso.",
+      "button": "Reserva tu diagnóstico gratuito"
+    }
+  },
+  "servicePages": {
+    "agentes": {
+      "seo": {
+        "title": "Agentes de IA y de voz para empresas en el País Vasco",
+        "description": "Creamos agentes de IA que atienden llamadas, WhatsApp y chat 24/7 y automatizan tareas conectados a tu ERP o CRM. Desde Eibar, para todo el País Vasco."
+      },
+      "breadcrumb": "Agentes de IA",
+      "hero": {
+        "eyebrow": "Agentes de IA",
+        "title": "Agentes de IA para empresas que <hl>trabajan por ti</hl>",
+        "subtitle": "Agentes de IA y de voz que atienden llamadas, WhatsApp y chat 24/7, clasifican correos y registran pedidos y facturas en tu ERP. Diseñados a medida para empresas del País Vasco.",
+        "cta": "Pide tu diagnóstico gratuito"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Un agente de IA no solo responde: <hl>actúa</hl>",
+          "text": "Un chatbot contesta preguntas. Un agente de IA entiende lo que le piden, decide qué pasos dar y los ejecuta en las herramientas de tu empresa: el correo, el calendario, el CRM o el ERP. Por ejemplo, cuando un cliente llama para pedir cita, el agente consulta la agenda, le da hora, la apunta en el calendario y le envía un recordatorio. Lo que no sabe resolver, lo pasa a una persona de tu equipo."
+        },
+        {
+          "type": "cards",
+          "title": "Agentes de IA para cada <hl>canal</hl>",
+          "items": [
+            {
+              "title": "Agentes de voz",
+              "text": "Atienden el teléfono 24/7: resuelven dudas frecuentes, dan citas, toman reservas y pedidos, y pasan la llamada a una persona cuando hace falta. Para que no vuelvas a perder una llamada."
+            },
+            {
+              "title": "Agentes de WhatsApp y chat web",
+              "text": "Responden a tus clientes al momento en WhatsApp y en tu web, con el tono de tu marca, y recogen los datos de cada contacto en tu CRM."
+            },
+            {
+              "title": "Agentes internos",
+              "text": "Trabajan para tu equipo: leen y clasifican correos, extraen datos de facturas y albaranes, registran pedidos y te avisan cuando algo importa."
+            },
+            {
+              "title": "IA privada en tu servidor",
+              "text": "Si tus datos no pueden salir de la empresa, instalamos la IA en tu propio servidor."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Qué puede hacer un agente de IA <hl>en tu sector</hl>",
+          "items": [
+            {
+              "title": "Hostelería",
+              "text": "Reservas y pedidos por teléfono o WhatsApp, también en hora punta."
+            },
+            {
+              "title": "Talleres",
+              "text": "Citas, presupuestos y aviso al cliente cuando el vehículo está listo."
+            },
+            {
+              "title": "Inmobiliarias",
+              "text": "Atención a interesados, cualificación de leads y organización de visitas."
+            },
+            {
+              "title": "Industria",
+              "text": "Pedidos, incidencias y documentación registrados en el ERP."
+            },
+            {
+              "title": "Comercio",
+              "text": "Atención al cliente, seguimiento de pedidos y consultas de stock."
+            },
+            {
+              "title": "Sector público",
+              "text": "Atención ciudadana más rápida y trámites guiados."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Conectados a las herramientas que <hl>ya usas</hl>",
+          "text": "Nuestros agentes se integran con SAP, Dynamics AX, Holded, Sage y cualquier sistema con API o acceso a base de datos, además de tu CRM, tu calendario, tu TPV, el correo y WhatsApp. Para conectarlo todo usamos herramientas como n8n y Supabase."
+        },
+        {
+          "type": "steps",
+          "title": "De la idea al agente en marcha, <hl>sin letra pequeña</hl>",
+          "items": [
+            {
+              "title": "Diagnóstico gratuito",
+              "text": "Llamada o visita a tus instalaciones para ver qué tarea tiene más sentido automatizar."
+            },
+            {
+              "title": "Propuesta cerrada",
+              "text": "Precio y plazo por escrito."
+            },
+            {
+              "title": "Desarrollo",
+              "text": "Una automatización sencilla, en unas 2 semanas; un agente completo integrado con tu ERP, entre 4 y 8 semanas."
+            },
+            {
+              "title": "Soporte y formación",
+              "text": "Mantenimiento, monitorización y formación para que tu equipo saque partido al agente."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "title": "Por qué <hl>Adimen</hl>",
+          "items": [
+            {
+              "title": "Cerca de ti:",
+              "text": "estamos en Eibar y nos desplazamos a empresas de todo el País Vasco."
+            },
+            {
+              "title": "A medida:",
+              "text": "cada agente se diseña para tu proceso, no es una plantilla genérica."
+            },
+            {
+              "title": "Sin conocimientos técnicos:",
+              "text": "nos encargamos de todo; tu equipo solo usa el resultado."
+            },
+            {
+              "title": "Y si quieres aprender:",
+              "text": "tenemos formación en agentes de IA para tu equipo."
+            }
+          ],
+          "link": {
+            "label": "Ver formación en IA para empresas",
+            "href": "/formacion-ia-empresas"
+          }
+        },
+        {
+          "type": "faq",
+          "title": "Lo que nos preguntan sobre <hl>agentes de IA</hl>",
+          "items": [
+            {
+              "question": "¿Qué diferencia hay entre un chatbot y un agente de IA?",
+              "answer": "Un chatbot responde preguntas a partir de un guion. Un agente de IA entiende cada caso, decide qué hacer y ejecuta acciones en tus herramientas, como dar una cita o registrar un pedido."
+            },
+            {
+              "question": "¿Se puede conectar con mi ERP?",
+              "answer": "Sí. Trabajamos con SAP, Dynamics AX, Holded, Sage y cualquier sistema con API o acceso a base de datos."
+            },
+            {
+              "question": "¿Qué pasa si el agente no sabe responder?",
+              "answer": "Pasa la conversación o la llamada a una persona de tu equipo. Tú decides qué puede hacer solo y qué tiene que validar una persona."
+            },
+            {
+              "question": "¿Mis datos están seguros?",
+              "answer": "Diseñamos cada agente con límites claros sobre qué información ve y qué puede hacer. Si tus datos no pueden salir de la empresa, instalamos la IA en tu propio servidor."
+            },
+            {
+              "question": "¿Cuánto se tarda en tenerlo funcionando?",
+              "answer": "Una automatización sencilla, unas 2 semanas. Un agente completo integrado con tu ERP, entre 4 y 8 semanas."
+            },
+            {
+              "question": "¿Necesito conocimientos técnicos?",
+              "answer": "No. Nos encargamos del desarrollo y la integración, y diseñamos el resultado para que sea lo más sencillo posible de usar."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "¿Qué tarea te gustaría <hl>dejar de hacer</hl>?",
+          "text": "Cuéntanosla en una llamada gratuita y sin compromiso, y te decimos si un agente de IA puede hacerla por ti.",
+          "button": "Pide tu diagnóstico gratuito",
+          "link": {
+            "label": "Qué es un agente de IA y qué puede hacer en una pyme",
+            "href": "/actualidad/que-es-un-agente-de-ia-pyme"
+          }
+        }
+      ]
+    },
+    "digitalizacion": {
+      "seo": {
+        "title": "Digitalización de empresas en el País Vasco: TPV y TicketBAI",
+        "description": "Software de gestión, TPV Hiopos, TicketBAI, factura electrónica y CRM para digitalizar tu empresa. Desde Eibar, para todo el País Vasco."
+      },
+      "breadcrumb": "Digitalización de empresas",
+      "hero": {
+        "eyebrow": "Digitalización de empresas",
+        "title": "Digitalización de empresas: <hl>gestión, ventas y facturación</hl> en un solo sistema",
+        "subtitle": "Software de gestión, TPV y facturación que cumple TicketBAI, instalado y configurado en tu negocio. Para comercio, hostelería, alimentación, belleza, industria y administraciones públicas del País Vasco.",
+        "cta": "Pide tu diagnóstico gratuito"
+      },
+      "blocks": [
+        {
+          "type": "text",
+          "title": "Todo tu negocio en <hl>un solo sistema</hl>",
+          "text": "Gestión, ventas, stock y facturación conectados, para que no tengas que pasar datos de un programa a otro ni perseguir papeles. Y cumpliendo TicketBAI desde el primer día."
+        },
+        {
+          "type": "cards",
+          "title": "Qué <hl>digitalizamos</hl>",
+          "items": [
+            {
+              "title": "Software de gestión y TPV",
+              "text": "TPV, kioscos de autoservicio, comanderos y software de gestión. Instalamos y configuramos Hiopos y lo dejamos funcionando en tu negocio."
+            },
+            {
+              "title": "TicketBAI y factura electrónica",
+              "text": "Facturas emitidas y enviadas en segundos, cumpliendo la normativa de facturación del País Vasco."
+            },
+            {
+              "title": "CRM",
+              "text": "Todos tus clientes, contactos y oportunidades en un mismo sitio, con el seguimiento al día."
+            },
+            {
+              "title": "Tienda física y online conectadas",
+              "text": "El mismo stock, las mismas ventas y los mismos clientes en tu tienda y en tu web."
+            },
+            {
+              "title": "Administraciones públicas",
+              "text": "Trámites digitales y una atención ciudadana más rápida y accesible."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Digitalización <hl>para tu sector</hl>",
+          "items": [
+            {
+              "title": "Retail y comercio",
+              "text": "TPV, stock y tienda online conectados."
+            },
+            {
+              "title": "Hostelería",
+              "text": "TPV, comanderos, kioscos de autoservicio y reservas."
+            },
+            {
+              "title": "Alimentación",
+              "text": "TPV y software de gestión adaptado al día a día de tu negocio."
+            },
+            {
+              "title": "Belleza y wellness",
+              "text": "Citas, ventas y facturación en un solo sistema."
+            },
+            {
+              "title": "Industria",
+              "text": "Pedidos y facturación conectados con tu ERP."
+            },
+            {
+              "title": "Sector público",
+              "text": "Trámites digitales y atención ciudadana."
+            }
+          ],
+          "link": {
+            "label": "Ver soluciones para hostelería",
+            "href": "/hosteleria"
+          }
+        },
+        {
+          "type": "steps",
+          "title": "Así digitalizamos tu empresa, <hl>sin letra pequeña</hl>",
+          "items": [
+            {
+              "title": "Diagnóstico gratuito",
+              "text": "Llamada o visita a tus instalaciones para ver qué necesitas."
+            },
+            {
+              "title": "Propuesta cerrada",
+              "text": "Precio y plazo por escrito."
+            },
+            {
+              "title": "Instalación y configuración",
+              "text": "Dejamos el sistema funcionando en tu negocio."
+            },
+            {
+              "title": "Soporte y formación",
+              "text": "Formamos a tu equipo y te acompañamos después."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "title": "Lo que nos preguntan sobre <hl>digitalización</hl>",
+          "items": [
+            {
+              "question": "¿Nos ayudáis a cumplir con TicketBAI?",
+              "answer": "Sí. Instalamos y configuramos Hiopos, un software de gestión y TPV preparado para TicketBAI, y lo dejamos funcionando en tu negocio para que factures cumpliendo la normativa del País Vasco."
+            },
+            {
+              "question": "¿Puedo tener la tienda física y la online conectadas?",
+              "answer": "Sí. Conectamos las dos para que compartan stock, ventas y clientes."
+            },
+            {
+              "question": "¿Hay ayudas para digitalizar mi empresa?",
+              "answer": "Sí, el Gobierno Vasco y las diputaciones convocan ayudas cada año. No las tramitamos, pero te acompañamos en el proceso para que llegues con un proyecto claro.",
+              "link": {
+                "label": "Más información en nuestra guía de ayudas",
+                "href": "/actualidad/ayudas-digitalizacion-empresas-pais-vasco"
+              }
+            },
+            {
+              "question": "¿Formáis a mi equipo?",
+              "answer": "Sí. Al instalar el sistema formamos a tu equipo para que lo use desde el primer día."
+            },
+            {
+              "question": "¿Os desplazáis a mi negocio?",
+              "answer": "Sí. Estamos en Eibar y trabajamos con empresas de todo el País Vasco."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "¿Empezamos a <hl>digitalizar</hl> tu empresa?",
+          "text": "Cuéntanos cómo trabajas hoy y te decimos qué sistema encaja con tu negocio. Primera llamada gratuita y sin compromiso.",
+          "button": "Pide tu diagnóstico gratuito"
+        }
+      ]
+    },
+    "apps": {
+      "seo": {
+        "title": "Desarrollo de apps móviles iOS y Android en el País Vasco",
+        "description": "Apps móviles nativas o multiplataforma para iOS y Android y aplicaciones web a medida. Nos encargamos de publicarlas y mantenerlas. Desde Eibar."
+      },
+      "breadcrumb": "Apps móviles y web",
+      "hero": {
+        "eyebrow": "Apps móviles y web",
+        "title": "Desarrollo de apps móviles y web <hl>a medida</hl>",
+        "subtitle": "Apps para tus clientes, tu equipo o tu municipio, en iOS y Android. Las diseñamos, las desarrollamos, las publicamos en App Store y Google Play y las mantenemos.",
+        "cta": "Pide tu diagnóstico gratuito"
+      },
+      "blocks": [
+        {
+          "type": "cards",
+          "title": "Apps para tus clientes, tu equipo o <hl>tu municipio</hl>",
+          "items": [
+            {
+              "title": "Apps para tus clientes",
+              "text": "Para que te pidan, reserven o contacten desde el móvil, con tu marca y en las tiendas de aplicaciones."
+            },
+            {
+              "title": "Apps para tu equipo",
+              "text": "Herramientas internas para gestionar tu negocio desde cualquier lugar."
+            },
+            {
+              "title": "Apps para municipios",
+              "text": "Aplicaciones para ayuntamientos y comercio local, como Herrikonekt, nuestra app de comercio local."
+            },
+            {
+              "title": "Aplicaciones web a medida",
+              "text": "Cuando no hace falta una app en la tienda, una aplicación web que funciona en cualquier navegador."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Nativa o multiplataforma: <hl>la que necesite tu proyecto</hl>",
+          "text": "Desarrollamos apps nativas o multiplataforma según lo que necesite cada proyecto. No partimos de una tecnología fija: elegimos la que mejor encaja con lo que tiene que hacer la app, su presupuesto y su mantenimiento."
+        },
+        {
+          "type": "list",
+          "title": "De la idea a la <hl>tienda de aplicaciones</hl>",
+          "items": [
+            {
+              "title": "Diseño y desarrollo",
+              "text": "de la app para iOS y Android."
+            },
+            {
+              "title": "Publicación",
+              "text": "en App Store y Google Play."
+            },
+            {
+              "title": "Mantenimiento",
+              "text": "para que la app siga funcionando con cada actualización."
+            },
+            {
+              "title": "Conexión",
+              "text": "con tus sistemas: ERP, CRM, TPV o base de datos."
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "title": "Así creamos tu app, <hl>sin letra pequeña</hl>",
+          "items": [
+            {
+              "title": "Diagnóstico gratuito",
+              "text": "Hablamos de tu idea y de para quién es la app."
+            },
+            {
+              "title": "Propuesta cerrada",
+              "text": "Precio y plazo por escrito."
+            },
+            {
+              "title": "Desarrollo",
+              "text": "Una app móvil, desde 12 semanas."
+            },
+            {
+              "title": "Publicación y mantenimiento",
+              "text": "La subimos a las tiendas y la mantenemos."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "¿Necesitas una web o una <hl>tienda online</hl>?",
+          "text": "También hacemos páginas web con SEO y tiendas online. Una tienda online para un comercio puede estar lista en 1-2 semanas.",
+          "link": {
+            "label": "Ver diseño de páginas web con SEO",
+            "href": "/diseno-web"
+          }
+        },
+        {
+          "type": "faq",
+          "title": "Lo que nos preguntan sobre <hl>apps móviles</hl>",
+          "items": [
+            {
+              "question": "¿Hacéis apps nativas o multiplataforma?",
+              "answer": "Las dos. Elegimos según lo que necesite tu proyecto."
+            },
+            {
+              "question": "¿Os encargáis de publicarla en App Store y Google Play?",
+              "answer": "Sí. También nos encargamos de su mantenimiento."
+            },
+            {
+              "question": "¿Cuánto se tarda en hacer una app?",
+              "answer": "Una app móvil, desde 12 semanas. Depende de lo que tenga que hacer."
+            },
+            {
+              "question": "¿Se puede conectar con mis sistemas?",
+              "answer": "Sí. Conectamos la app con tu ERP, CRM, TPV o base de datos."
+            },
+            {
+              "question": "¿Hacéis también páginas web y tiendas online?",
+              "answer": "Sí. Diseñamos webs con SEO y tiendas online; una tienda para un comercio, en 1-2 semanas."
+            }
+          ]
+        },
+        {
+          "type": "cta",
+          "title": "¿Tienes una <hl>idea de app</hl>?",
+          "text": "Cuéntanosla en una llamada gratuita y sin compromiso y te decimos cómo hacerla realidad.",
+          "button": "Pide tu diagnóstico gratuito"
+        }
+      ]
     }
   }
 }

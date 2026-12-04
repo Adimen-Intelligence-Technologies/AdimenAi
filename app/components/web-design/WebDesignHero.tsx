@@ -7,6 +7,7 @@ import { BrowserMockup } from "./BrowserMockup";
 
 export function WebDesignHero() {
   const t = useTranslations("webDesignPage.hero");
+  const tContact = useTranslations("contact");
   const trustItems = [t("trust.0"), t("trust.1"), t("trust.2"), t("trust.3")];
 
   return (
@@ -39,9 +40,9 @@ export function WebDesignHero() {
                 className="mt-8 flex flex-col gap-3 sm:flex-row animate-hero-fade"
                 style={{ animationDelay: "0.4s" }}
               >
-                <Button href="tel:+34641195184" color="purple" className="whitespace-nowrap text-base sm:text-lg">
+                <Button href={tContact("phoneHref")} color="purple" className="whitespace-nowrap text-base sm:text-lg">
                   <Phone className="mr-2 h-5 w-5" aria-hidden="true" />
-                  {t("ctaCall")}
+                  {t("ctaCall", { phone: tContact("phoneShort") })}
                 </Button>
                 <Button href="#contacto" color="white" className="whitespace-nowrap text-base sm:text-lg">
                   {t("ctaQuote")}

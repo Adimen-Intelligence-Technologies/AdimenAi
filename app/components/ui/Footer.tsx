@@ -10,6 +10,7 @@ import { buildNavLinks } from "@/lib/nav-links";
 export function Footer() {
   const t = useTranslations("footerSection");
   const tNav = useTranslations("nav");
+  const tContact = useTranslations("contact");
   const locale = useLocale();
   const pages = buildNavLinks(locale, tNav);
 
@@ -19,20 +20,21 @@ export function Footer() {
     { label: t("explore.automations"), href: toLocaleAnchor(locale, "automatizaciones") },
     { label: t("explore.process"), href: toLocaleAnchor(locale, "proceso") },
     { label: t("explore.sectors"), href: toLocaleAnchor(locale, "sectores") },
-    { label: t("other.blog"), href: toLocaleAnchor(locale, "blog") },
     { label: t("explore.faq"), href: toLocaleAnchor(locale, "faq") },
     { label: t("explore.contact"), href: toLocaleAnchor(locale, "contacto") },
   ];
 
   const otherPages = [
+    { label: tNav("projects"), href: toLocalePath(locale, "/actualidad") },
+    // La página de cookies solo existe en castellano (app/seleccionar-cookies)
     { label: t("other.cookies"), href: "/seleccionar-cookies" },
-    { label: t("other.privacy"), href: "/privacidad" },
-    { label: t("other.terminos"), href: "/terminos" },
+    { label: t("other.privacy"), href: toLocalePath(locale, "/privacidad") },
+    { label: t("other.terminos"), href: toLocalePath(locale, "/terminos") },
   ];
 
   const contactItems = [
-    { label: "info@adimenai.com", href: "mailto:info@adimenai.com" },
-    { label: "+34 641 195184", href: "tel:+34641195184" },
+    { label: tContact("email"), href: `mailto:${tContact("email")}` },
+    { label: tContact("phone"), href: tContact("phoneHref") },
   ];
 
   return (

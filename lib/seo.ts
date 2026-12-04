@@ -5,16 +5,16 @@ import { toLocalePath } from "@/lib/locale-path";
 export const SITE_URL = "https://www.adimenai.com";
 export const SITE_NAME = "AdimenAI";
 export const DEFAULT_OG_IMAGE = "/logo/adimenai-logo.png";
+/** @id of the company node (ProfessionalService in app/layout.tsx); reference it as provider/publisher. */
+export const ORGANIZATION_ID = `${SITE_URL}/#empresa`;
 
 const OG_LOCALE_MAP: Record<AppLocale, string> = {
   es: "es_ES",
   eu: "eu_ES",
 };
 
-// Absolute URLs (e.g. Vercel Blob: https://<store>.public.blob.vercel-storage.com/...) are
-// returned as-is; site-relative paths get the canonical host prepended.
-export function absoluteUrl(path: string): string {
-  if (/^https?:\/\//i.test(path)) return path;
+function absoluteUrl(path: string): string {
+  if (/^https?:\/\//.test(path)) return path;
   return `${SITE_URL}${path.startsWith("/") ? path : `/${path}`}`;
 }
 
@@ -24,7 +24,6 @@ type BuildMetadataOptions = {
   title: string;
   description: string;
   ogImage?: string;
-  ogImageAlt?: string;
   type?: "website" | "article";
   publishedTime?: string;
 };
@@ -35,7 +34,6 @@ export function buildMetadata({
   title,
   description,
   ogImage,
-  ogImageAlt,
   type = "website",
   publishedTime,
 }: BuildMetadataOptions): Metadata {
@@ -62,14 +60,14 @@ export function buildMetadata({
       siteName: SITE_NAME,
       locale: OG_LOCALE_MAP[locale],
       type,
-      images: [{ url: image, alt: ogImageAlt ?? title }],
+      images: [{ url: image }],
       ...(type === "article" && publishedTime ? { publishedTime } : {}),
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: [{ url: image, alt: ogImageAlt ?? title }],
+      images: [image],
     },
   };
 }

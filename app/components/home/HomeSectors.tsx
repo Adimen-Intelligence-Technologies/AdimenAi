@@ -5,6 +5,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { toLocalePath } from "@/lib/locale-path";
 import { Wrapper } from "../Wrapper";
 import { Card } from "../ui/Card";
+import { highlight } from "../ui/highlight";
 import { SectionIntro } from "./SectionIntro";
 
 /** `link` (opcional) enlaza el sector con su página propia, p. ej. Hostelería → /hosteleria */
@@ -24,7 +25,7 @@ export function HomeSectors() {
           className="bg-cover bg-center bg-no-repeat bg-white/80 px-4 py-12 sm:px-8 sm:py-16 lg:py-24"
           style={{ backgroundImage: "url('/background-06.jpg')" }}
         >
-          <SectionIntro badge={t("badge")} title={t("title")} />
+          <SectionIntro badge={t("badge")} title={t.rich("title", { hl: highlight })} />
 
           <div className="mt-12 grid gap-4 sm:grid-cols-2 sm:gap-5 xl:grid-cols-3">
             {sectors.map((sector, index) => (

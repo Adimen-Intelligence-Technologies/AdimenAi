@@ -4,6 +4,7 @@ import Image from "next/image";
 import Marquee from "react-fast-marquee";
 import { useTranslations } from "next-intl";
 import { Wrapper } from "../Wrapper";
+import { Reveal } from "./Reveal";
 
 // Official brand marks (monochrome, from Simple Icons) of the tools we work with.
 const tools = [
@@ -17,9 +18,10 @@ export function HeroMarquee() {
   const t = useTranslations("home");
 
   return (
-    <section aria-label={t("tools")} className="border border-zinc-200 ">
+    <section aria-label={t("trust")} className="border border-zinc-200 ">
       <Wrapper className="px-6">
-        <p className="pt-8 text-center text-base font-semibold tracking-tight text-zinc-500">{t("tools")}</p>
+        <Reveal>
+        <p className="pt-8 text-center text-base font-semibold tracking-tight text-zinc-500">{t("trust")}</p>
         <Marquee gradient={false} speed={40} pauseOnHover autoFill className="flex items-center">
           {tools.map((tool) => (
             <div
@@ -40,6 +42,7 @@ export function HeroMarquee() {
             </div>
           ))}
         </Marquee>
+        </Reveal>
       </Wrapper>
     </section>
   );

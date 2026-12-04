@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, type LucideIcon } from "lucide-react";
+import { revealClass } from "../home/useRevealOnce";
 
 interface CardProps {
   title: string;
@@ -54,7 +55,7 @@ export function Card({
   return (
     <div
       ref={cardRef}
-      className={`flex h-full flex-col justify-between border p-6 sm:p-7 ${isVisible ? "animate-hero-fade" : "opacity-0"}`}
+      className={`flex h-full flex-col justify-between border p-6 sm:p-7 ${revealClass(isVisible)}`}
       style={{
         borderWidth: 1,
         borderStyle: "solid",
@@ -62,7 +63,7 @@ export function Card({
         backgroundColor: "rgba(255, 255, 255, 0.28)",
         borderRadius: 4,
 
-        animationDelay: isVisible ? `${index * 0.08}s` : undefined,
+        transitionDelay: `${index * 0.08}s`,
       }}
     >
       <div className={iconContainerClass}>
