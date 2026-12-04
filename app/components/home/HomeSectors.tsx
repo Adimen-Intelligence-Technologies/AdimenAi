@@ -1,17 +1,20 @@
 "use client";
 
 import { Building2, Factory, Landmark, Store, UtensilsCrossed, Wrench } from "lucide-react";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import { toLocalePath } from "@/lib/locale-path";
 import { Wrapper } from "../Wrapper";
 import { Card } from "../ui/Card";
 import { SectionIntro } from "./SectionIntro";
 
-type Sector = { name: string; description: string };
+/** `link` (opcional) enlaza el sector con su página propia, p. ej. Hostelería → /hosteleria */
+type Sector = { name: string; description: string; link?: { href: string; label: string } };
 
 const ICONS = [Factory, UtensilsCrossed, Store, Building2, Wrench, Landmark];
 
 export function HomeSectors() {
   const t = useTranslations("home.sectors");
+  const locale = useLocale();
   const sectors = t.raw("items") as Sector[];
 
   return (
@@ -32,6 +35,7 @@ export function HomeSectors() {
                 description={sector.description}
                 icon={ICONS[index % ICONS.length]}
                 variant="icon"
+                link={sector.link && { href: toLocalePath(locale, sector.link.href), label: sector.link.label }}
               />
             ))}
           </div>
