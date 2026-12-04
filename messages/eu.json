@@ -675,27 +675,57 @@
       "items": [
         {
           "name": "Industria",
-          "description": "Ekoizpenaren kontrola, mantentze-lanak eta eskaerak zure ERParekin konektatuta."
+          "description": "Ekoizpenaren kontrola, mantentze-lanak eta eskaerak zure ERParekin konektatuta.",
+          "steps": [
+            "Ekoizpena",
+            "Mantentze-lanak",
+            "Eskaerak ERPan"
+          ]
         },
         {
           "name": "Ostalaritza",
-          "description": "TPVa, erreserbak eta eskaerak berez dabiltzanak, baita puntako orduetan ere."
+          "description": "TPVa, erreserbak eta eskaerak berez dabiltzanak, baita puntako orduetan ere.",
+          "steps": [
+            "Erreserbak",
+            "Eskaerak",
+            "TPVa"
+          ]
         },
         {
           "name": "Merkataritza",
-          "description": "Denda fisikoa eta online denda stock, salmenta eta bezero berberekin."
+          "description": "Denda fisikoa eta online denda stock, salmenta eta bezero berberekin.",
+          "steps": [
+            "Denda fisikoa",
+            "Stock bera",
+            "Online denda"
+          ]
         },
         {
           "name": "Higiezinak",
-          "description": "Leadak, bisitak eta dokumentazioa kudeatuta, paperen atzetik ibili gabe."
+          "description": "Leadak, bisitak eta dokumentazioa kudeatuta, paperen atzetik ibili gabe.",
+          "steps": [
+            "Lead berria",
+            "Bisita",
+            "Dokumentazioa"
+          ]
         },
         {
           "name": "Tailerrak",
-          "description": "Hitzorduak, aurrekontuak eta bezeroari abisua ibilgailua prest dagoen unean."
+          "description": "Hitzorduak, aurrekontuak eta bezeroari abisua ibilgailua prest dagoen unean.",
+          "steps": [
+            "Hitzordua",
+            "Aurrekontua",
+            "Bezeroari abisua"
+          ]
         },
         {
           "name": "Sektore publikoa",
-          "description": "Izapide digitalak eta herritarrentzako arreta azkarragoa eta irisgarriagoa."
+          "description": "Izapide digitalak eta herritarrentzako arreta azkarragoa eta irisgarriagoa.",
+          "steps": [
+            "Online izapidea",
+            "Kudeaketa digitala",
+            "Herritarra artatuta"
+          ]
         }
       ]
     },

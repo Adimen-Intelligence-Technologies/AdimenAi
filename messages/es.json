@@ -675,27 +675,57 @@
       "items": [
         {
           "name": "Industria",
-          "description": "Control de producción, mantenimiento y pedidos conectados con tu ERP."
+          "description": "Control de producción, mantenimiento y pedidos conectados con tu ERP.",
+          "steps": [
+            "Producción",
+            "Mantenimiento",
+            "Pedidos en tu ERP"
+          ]
         },
         {
           "name": "Hostelería",
-          "description": "TPV, reservas y pedidos que funcionan solos, también en hora punta."
+          "description": "TPV, reservas y pedidos que funcionan solos, también en hora punta.",
+          "steps": [
+            "Reservas",
+            "Pedidos",
+            "TPV"
+          ]
         },
         {
           "name": "Comercio",
-          "description": "Tienda física y online con el mismo stock, las mismas ventas y los mismos clientes."
+          "description": "Tienda física y online con el mismo stock, las mismas ventas y los mismos clientes.",
+          "steps": [
+            "Tienda física",
+            "Mismo stock",
+            "Tienda online"
+          ]
         },
         {
           "name": "Inmobiliarias",
-          "description": "Leads, visitas y documentación gestionados sin perseguir papeles."
+          "description": "Leads, visitas y documentación gestionados sin perseguir papeles.",
+          "steps": [
+            "Nuevo lead",
+            "Visita",
+            "Documentación"
+          ]
         },
         {
           "name": "Talleres",
-          "description": "Citas, presupuestos y aviso al cliente en cuanto el vehículo está listo."
+          "description": "Citas, presupuestos y aviso al cliente en cuanto el vehículo está listo.",
+          "steps": [
+            "Cita",
+            "Presupuesto",
+            "Aviso al cliente"
+          ]
         },
         {
           "name": "Sector público",
-          "description": "Trámites digitales y una atención ciudadana más rápida y accesible."
+          "description": "Trámites digitales y una atención ciudadana más rápida y accesible.",
+          "steps": [
+            "Trámite online",
+            "Gestión digital",
+            "Ciudadano atendido"
+          ]
         }
       ]
     },
