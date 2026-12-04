@@ -40,9 +40,9 @@ export async function HomeContent({ locale }: { locale: AppLocale }) {
       <HomeHero />
       <HeroMarquee />
       <HomeServices />
-      <CtaSection />
       <UseCasesSection />
       <HomeProcess />
+      <CtaSection />
       <HomeSectors />
       <FaqSection />
       {/* Se oculta sola mientras no haya proyectos publicados */}
