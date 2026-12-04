@@ -2,56 +2,59 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
-import { Bell, Box, FileText, Mail, MessageSquare, Truck, Users, BarChart3, Sparkles } from "lucide-react";
+import {
+  Activity,
+  BarChart3,
+  BellRing,
+  Bot,
+  CircleCheck,
+  Clock,
+  Database,
+  FileCheck,
+  Handshake,
+  Inbox,
+  Mail,
+  MessageSquare,
+  Package,
+  Receipt,
+  Reply,
+  ScanSearch,
+  Send,
+  ShoppingCart,
+  Sparkles,
+  TrendingDown,
+  Truck,
+  UserPlus,
+  Users,
+  Warehouse,
+  type LucideIcon,
+} from "lucide-react";
 import { Wrapper } from "../Wrapper";
-import { Card } from "./Card";
+import { UseCaseCard, type UseCaseStep } from "./UseCaseCard";
 import { highlight } from "./highlight";
 import { revealClass } from "../home/useRevealOnce";
 
 export function UseCasesSection() {
   const t = useTranslations("useCasesSection");
-  const useCases = [
-    {
-      title: t("items.0.title"),
-      description: t("items.0.description"),
-      icon: Truck,
-    },
-    {
-      title: t("items.1.title"),
-      description: t("items.1.description"),
-      icon: FileText,
-    },
-    {
-      title: t("items.2.title"),
-      description: t("items.2.description"),
-      icon: BarChart3,
-    },
-    {
-      title: t("items.3.title"),
-      description: t("items.3.description"),
-      icon: Mail,
-    },
-    {
-      title: t("items.4.title"),
-      description: t("items.4.description"),
-      icon: Users,
-    },
-    {
-      title: t("items.5.title"),
-      description: t("items.5.description"),
-      icon: Bell,
-    },
-    {
-      title: t("items.6.title"),
-      description: t("items.6.description"),
-      icon: Box,
-    },
-    {
-      title: t("items.7.title"),
-      description: t("items.7.description"),
-      icon: MessageSquare,
-    },
+  // Iconos de los 3 pasos de cada proceso; los textos van en useCasesSection.items.N.steps
+  const stepIcons: [LucideIcon, LucideIcon, LucideIcon][] = [
+    [ShoppingCart, CircleCheck, Warehouse],
+    [Receipt, FileCheck, Send],
+    [Database, BarChart3, Mail],
+    [Inbox, Sparkles, Reply],
+    [UserPlus, Clock, Handshake],
+    [Activity, ScanSearch, BellRing],
+    [Package, TrendingDown, Truck],
+    [MessageSquare, Bot, Users],
   ];
+  const useCases = stepIcons.map((icons, index) => {
+    const labels = t.raw(`items.${index}.steps`) as string[];
+    return {
+      title: t(`items.${index}.title`),
+      description: t(`items.${index}.description`),
+      steps: icons.map((icon, stepIndex) => ({ icon, label: labels[stepIndex] })) as [UseCaseStep, UseCaseStep, UseCaseStep],
+    };
+  });
   const sectionRef = useRef<HTMLDivElement | null>(null);
   const [isVisible, setIsVisible] = useState(false);
 
@@ -109,12 +112,11 @@ export function UseCasesSection() {
             <div className="flex gap-4 lg:grid lg:grid-cols-2 xl:grid-cols-3 sm:gap-5">
               {useCases.map((useCase, index) => (
                 <div key={useCase.title} className="shrink-0 w-64 sm:w-72 lg:w-auto">
-                  <Card
+                  <UseCaseCard
                     index={index}
                     title={useCase.title}
                     description={useCase.description}
-                    icon={useCase.icon}
-                    variant="icon"
+                    steps={useCase.steps}
                   />
                 </div>
               ))}

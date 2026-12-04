@@ -1,7 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import type { Metadata } from "next";
 import type { AppLocale } from "@/i18n/routing";
-import { buildMetadata, buildBreadcrumbJsonLd, SITE_NAME, SITE_URL } from "@/lib/seo";
+import { buildMetadata, buildBreadcrumbJsonLd, ORGANIZATION_REF, SITE_NAME, SITE_URL } from "@/lib/seo";
 import { toLocalePath } from "@/lib/locale-path";
 import { getContactSettings, phoneToE164, phoneWithoutPrefix } from "@/lib/site-content";
 import { JsonLd } from "@/app/components/seo/JsonLd";
@@ -54,9 +54,7 @@ export default async function WebDesignPage({ params }: Props) {
     description: tSeo("description", { phone: phoneWithoutPrefix(contact.phone) }),
     url: `${SITE_URL}${toLocalePath(locale, PATH)}`,
     provider: {
-      "@type": "Organization",
-      name: SITE_NAME,
-      url: SITE_URL,
+      ...ORGANIZATION_REF,
       telephone: phoneToE164(contact.phone),
       email: contact.email,
     },

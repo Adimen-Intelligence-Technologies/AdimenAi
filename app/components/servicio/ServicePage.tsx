@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import { ArrowRight, Check } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import type { AppLocale } from "@/i18n/routing";
-import { buildBreadcrumbJsonLd, buildMetadata, ORGANIZATION_ID, SITE_NAME, SITE_URL } from "@/lib/seo";
+import { buildBreadcrumbJsonLd, buildMetadata, ORGANIZATION_REF, SITE_NAME, SITE_URL } from "@/lib/seo";
 import { toLocalePath } from "@/lib/locale-path";
 import { JsonLd } from "../seo/JsonLd";
 import { FaqAccordionItem } from "../ui/FaqAccordionItem";
@@ -106,7 +106,7 @@ export async function ServicePage({ locale, service }: { locale: AppLocale; serv
     url: pageUrl,
     inLanguage: locale,
     areaServed: "País Vasco",
-    provider: { "@id": ORGANIZATION_ID },
+    provider: ORGANIZATION_REF,
   };
 
   const faqJsonLd = {

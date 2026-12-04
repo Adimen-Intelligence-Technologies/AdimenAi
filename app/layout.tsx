@@ -7,7 +7,7 @@ import "./globals.css";
 import { cn } from "@/lib/utils";
 import { ChromeLayout } from "./components/ChromeLayout";
 import { JsonLd } from "./components/seo/JsonLd";
-import { SITE_NAME, SITE_URL, DEFAULT_OG_IMAGE, ORGANIZATION_ID } from "@/lib/seo";
+import { SITE_NAME, SITE_URL, DEFAULT_OG_IMAGE, ORGANIZATION_ID, WEBSITE_ID } from "@/lib/seo";
 import { getContactSettings, phoneToE164 } from "@/lib/site-content";
 
 const baseOrganizationJsonLd = {
@@ -15,6 +15,7 @@ const baseOrganizationJsonLd = {
   "@type": "ProfessionalService",
   "@id": ORGANIZATION_ID,
   name: SITE_NAME,
+  legalName: "Adimen Intelligence Technologies S.L.",
   url: SITE_URL,
   logo: `${SITE_URL}${DEFAULT_OG_IMAGE}`,
   image: `${SITE_URL}${DEFAULT_OG_IMAGE}`,
@@ -90,11 +91,23 @@ export default async function RootLayout({
     email: contact.email,
     telephone: phoneToE164(contact.phone),
   };
+  // Lets Google show "AdimenAI" as the site name in results.
+  const websiteJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": WEBSITE_ID,
+    name: SITE_NAME,
+    alternateName: ["Adimen AI", "Adimen Intelligence Technologies"],
+    url: SITE_URL,
+    inLanguage: locale,
+    publisher: { "@id": ORGANIZATION_ID },
+  };
 
   return (
     <html lang={locale} data-scroll-behavior="smooth" className={cn("h-full", "antialiased", lato.variable, playfair.variable, "font-sans", inter.variable)}>
       <body className="min-h-full flex min-h-screen flex-col bg-zinc-50 text-zinc-900 font-sans">
         <JsonLd data={organizationJsonLd} />
+        <JsonLd data={websiteJsonLd} />
         <NextIntlClientProvider locale={locale} messages={messages}>
           <ChromeLayout>{children}</ChromeLayout>
         </NextIntlClientProvider>

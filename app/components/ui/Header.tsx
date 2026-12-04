@@ -168,7 +168,7 @@ export function Header() {
             aria-label="Principal"
             className="mx-auto grid max-w-[1440px] grid-cols-[1fr_auto] items-center gap-x-8 px-4 py-6 sm:px-6 lg:px-8 xl:grid-cols-[1fr_auto_1fr]"
           >
-            <Link href={toLocalePath(locale, '/')} aria-label="Ir a inicio" onClick={closeAll} className="justify-self-start">
+            <Link href={toLocalePath(locale, '/')} aria-label={`AdimenAI – ${t('home')}`} onClick={closeAll} className="justify-self-start">
               <Logo width={140} height={23} textFill="#ffffff" />
             </Link>
 
@@ -222,8 +222,8 @@ export function Header() {
             en una línea dentro de ella. Sin flex-wrap: en escritorio nunca baja a dos líneas. */}
         <div className="mx-auto flex w-full max-w-[1440px] items-center justify-between gap-4 px-4 py-5 sm:px-6 2xl:px-10">
           <div className="flex min-w-0 items-center gap-6">
-            <Link href={toLocalePath(locale, '/')} aria-label="Ir a inicio">
-              <Image src="/logo/adimenai-logo.png" alt="Adimenai logo" width={150} height={42} className="shrink-0 object-contain" />
+            <Link href={toLocalePath(locale, '/')} aria-label={`AdimenAI – ${t('home')}`}>
+              <Image src="/logo/adimenai-logo.png" alt="AdimenAI" width={150} height={42} className="shrink-0 object-contain" />
             </Link>
             <nav className="hidden xl:block">
               <ul className="flex items-center gap-1 text-sm text-gray-600">
