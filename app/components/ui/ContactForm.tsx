@@ -6,25 +6,26 @@ import { useLocale, useTranslations } from "next-intl";
 import { Button } from "./Button";
 import { CheckCircle2, AlertCircle } from "lucide-react";
 import { toLocalePath } from "@/lib/locale-path";
+import { CONTACT_SUBJECTS, type ContactSubject } from "@/lib/contact-subjects";
 
 type Status = "idle" | "sending" | "success" | "error";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
 interface ContactFormProps {
-  defaultSubject?: string;
+  /** Option preselected on service pages (one of CONTACT_SUBJECTS). */
+  defaultSubject?: ContactSubject | "";
 }
 
 export function ContactForm({ defaultSubject = "" }: ContactFormProps = {}) {
   const t = useTranslations("contactForm");
-  const tNav = useTranslations("nav");
   const tContact = useTranslations("contact");
   const locale = useLocale();
 
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
-  const [subject, setSubject] = useState(defaultSubject);
+  const [subject, setSubject] = useState<string>(defaultSubject);
   const [message, setMessage] = useState("");
   const [website, setWebsite] = useState("");
   const [status, setStatus] = useState<Status>("idle");
@@ -169,15 +170,11 @@ export function ContactForm({ defaultSubject = "" }: ContactFormProps = {}) {
                 className="min-h-13 w-full appearance-none border-b border-zinc-300 bg-transparent py-1 pr-8 text-sm text-zinc-900 outline-none transition focus:border-b-[#7252FF] focus:ring-0 disabled:opacity-50"
               >
                 <option value="">{t("subjectPlaceholder")}</option>
-                <option value="ai-automation">{tNav("aiAutomation")}</option>
-                <option value="web-presence">{tNav("webPresence")}</option>
-                <option value="digital-marketing">{tNav("digitalMarketing")}</option>
-                <option value="graphic-solutions">{tNav("graphicSolutions")}</option>
-                <option value="management-software">{tNav("managementSoftware")}</option>
-                <option value="herrikonekt-apps">{tNav("herrikonektApps")}</option>
-                <option value="training">{tNav("training")}</option>
-                <option value="pos">{t("subjectPos")}</option>
-                <option value="other">{t("subjectOther")}</option>
+                {CONTACT_SUBJECTS.map((id) => (
+                  <option key={id} value={id}>
+                    {t(`subjects.${id}`)}
+                  </option>
+                ))}
               </select>
               <svg
                 aria-hidden="true"

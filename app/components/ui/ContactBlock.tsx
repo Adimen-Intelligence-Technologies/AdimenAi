@@ -4,9 +4,10 @@ import { Sparkles } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { highlight } from "./highlight";
 import { Reveal } from "./Reveal";
+import type { ContactSubject } from "@/lib/contact-subjects";
 
 interface ContactBlockProps {
-  defaultSubject?: string;
+  defaultSubject?: ContactSubject | "";
 }
 
 export function ContactBlock({ defaultSubject }: ContactBlockProps = {}) {

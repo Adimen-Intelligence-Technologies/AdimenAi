@@ -1,4 +1,6 @@
 import nodemailer, { type Transporter } from "nodemailer";
+import esMessages from "@/messages/es.json";
+import { isContactSubject } from "@/lib/contact-subjects";
 
 let cachedTransporter: Transporter | null = null;
 
@@ -45,7 +47,10 @@ export async function sendContactEmail(payload: ContactPayload): Promise<void> {
   const transporter = getTransporter();
   const user = process.env.GMAIL_USER as string;
 
-  const subjectLabel = payload.subject || "Sin asunto";
+  // The form sends an id (e.g. "ai-agents"); the team reads the Spanish label of that option.
+  const subjectLabel = isContactSubject(payload.subject)
+    ? esMessages.contactForm.subjects[payload.subject]
+    : "Sin asunto";
 
   const html = `
     <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; max-width: 600px; color: #1a1a1a;">

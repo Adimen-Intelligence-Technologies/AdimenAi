@@ -6,6 +6,7 @@ import { getTranslations } from "next-intl/server";
 import type { AppLocale } from "@/i18n/routing";
 import { buildBreadcrumbJsonLd, buildMetadata, ORGANIZATION_REF, SITE_NAME, SITE_URL } from "@/lib/seo";
 import { toLocalePath } from "@/lib/locale-path";
+import type { ContactSubject } from "@/lib/contact-subjects";
 import { JsonLd } from "../seo/JsonLd";
 import { FaqAccordionItem } from "../ui/FaqAccordionItem";
 import { Wrapper } from "../Wrapper";
@@ -29,10 +30,10 @@ const SERVICE_PATHS: Record<ServiceKey, string> = {
 };
 
 /** Asunto preseleccionado en el formulario de la página (valores de ContactForm) */
-const DEFAULT_SUBJECT: Record<ServiceKey, string> = {
-  agentes: "",
-  digitalizacion: "management-software",
-  apps: "",
+const DEFAULT_SUBJECT: Record<ServiceKey, ContactSubject> = {
+  agentes: "ai-agents",
+  digitalizacion: "digitalization",
+  apps: "apps",
 };
 
 type LinkDef = { label: string; href: string };
