@@ -237,9 +237,14 @@
     "phonePlaceholder": "{phone}",
     "subject": "Asunto",
     "subjectPlaceholder": "Selecciona un asunto...",
-    "subjectOtherGroup": "Otro",
-    "subjectOther": "Otra consulta",
-    "subjectPos": "Puntos de venta (TPV)",
+    "subjects": {
+      "ai-agents": "Agentes de IA y automatización",
+      "digitalization": "Digitalización: software de gestión, TPV y TicketBAI",
+      "apps": "Apps móviles y aplicaciones web",
+      "web-design": "Diseño web y tiendas online",
+      "training": "Formación en IA para empresas",
+      "other": "Otra consulta"
+    },
     "message": "Mensaje",
     "messagePlaceholder": "¿Cómo podemos ayudarte?",
     "submit": "Enviar solicitud",

@@ -1,5 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { sendContactEmail, type ContactPayload } from "@/lib/mailer";
+import { isContactSubject } from "@/lib/contact-subjects";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -9,7 +10,6 @@ const RATE_LIMIT_MAX = 5;
 const MAX_NAME = 120;
 const MAX_EMAIL = 254;
 const MAX_PHONE = 40;
-const MAX_SUBJECT = 120;
 const MAX_MESSAGE = 5000;
 
 type Bucket = { count: number; resetAt: number };
@@ -90,7 +90,8 @@ export async function POST(request: NextRequest) {
     name: clean(body.name, MAX_NAME),
     email: clean(body.email, MAX_EMAIL).toLowerCase(),
     phone: clean(body.phone, MAX_PHONE),
-    subject: clean(body.subject, MAX_SUBJECT),
+    // Only the form's options; anything else (old values, tampering) is sent as "no subject".
+    subject: isContactSubject(body.subject) ? body.subject : "",
     message: clean(body.message, MAX_MESSAGE),
   };
 

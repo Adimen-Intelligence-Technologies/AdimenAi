@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { routing } from "@/i18n/routing";
+import { routing, type AppLocale } from "@/i18n/routing";
 import { toLocalePath } from "@/lib/locale-path";
 import { SITE_URL } from "@/lib/seo";
 import { getAllProjects, type Project } from "@/lib/projects";
@@ -52,14 +52,20 @@ function projectLastModified(project: Project): string | undefined {
   return latest(project.updatedAt, project.publishedAt);
 }
 
-function entry(path: string, lastModified: string): MetadataRoute.Sitemap[number][] {
+/** One <url> per language the page exists in, each listing the others as hreflang alternates. */
+function entry(
+  path: string,
+  lastModified: string,
+  locales: readonly AppLocale[] = routing.locales,
+): MetadataRoute.Sitemap[number][] {
   const languages: Record<string, string> = {};
-  for (const locale of routing.locales) {
+  for (const locale of locales) {
     languages[locale] = `${SITE_URL}${toLocalePath(locale, path)}`;
   }
-  languages["x-default"] = `${SITE_URL}${toLocalePath(routing.defaultLocale, path)}`;
+  const defaultLocale = locales.includes(routing.defaultLocale) ? routing.defaultLocale : locales[0];
+  languages["x-default"] = `${SITE_URL}${toLocalePath(defaultLocale, path)}`;
 
-  return routing.locales.map((locale) => ({
+  return locales.map((locale) => ({
     url: `${SITE_URL}${toLocalePath(locale, path)}`,
     lastModified,
     changeFrequency: path === "/" ? "weekly" : "monthly",
@@ -68,9 +74,30 @@ function entry(path: string, lastModified: string): MetadataRoute.Sitemap[number
   }));
 }
 
+/**
+ * Published news with the languages each one is really written in. A news item with no
+ * Basque translation is shown in Spanish at /eu/actualidad/<slug>, so that URL is left out:
+ * it would be a duplicate of the Spanish page marked as Basque.
+ */
+async function getNewsWithLocales(): Promise<{ project: Project; locales: AppLocale[] }[]> {
+  const perLocale = await Promise.all(routing.locales.map((locale) => getAllProjects(locale)));
+  const bySlug = new Map<string, { project: Project; locales: AppLocale[] }>();
+
+  routing.locales.forEach((locale, index) => {
+    for (const project of perLocale[index]) {
+      if (project.language !== locale) continue; // fallback to another language
+      const item = bySlug.get(project.slug);
+      if (item) item.locales.push(locale);
+      else bySlug.set(project.slug, { project, locales: [locale] });
+    }
+  });
+
+  return [...bySlug.values()];
+}
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const projects = await getAllProjects(routing.defaultLocale);
-  const latestProject = latest(...projects.map(projectLastModified));
+  const news = await getNewsWithLocales();
+  const latestProject = latest(...news.map(({ project }) => projectLastModified(project)));
 
   const staticEntries = await Promise.all(
     STATIC_ROUTES.map(async (route) => {
@@ -82,8 +109,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   return [
     ...staticEntries.flat(),
-    ...projects.flatMap((project) =>
-      entry(`/actualidad/${project.slug}`, projectLastModified(project) ?? BUILD_TIME),
+    ...news.flatMap(({ project, locales }) =>
+      entry(`/actualidad/${project.slug}`, projectLastModified(project) ?? BUILD_TIME, locales),
     ),
   ];
 }
