@@ -18,8 +18,7 @@ export async function ProjectsPage({ locale }: Props) {
     <div className="bg-zinc-50 text-zinc-900">
       <Wrapper className="px-4 py-16 sm:px-6 lg:px-10">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="text-sm font-semibold uppercase tracking-[0.35em] text-[#6C47FF]">{t('eyebrow')}</p>
-          <h1 className="mt-4 text-3xl font-semibold sm:text-4xl md:text-5xl tracking-tight">{t('title')}</h1>
+          <h1 className="text-3xl font-semibold sm:text-4xl md:text-5xl tracking-tight">{t('title')}</h1>
           <p className="mt-4 text-base text-zinc-600 sm:text-lg tracking-tight">{t('description')}</p>
         </div>
 
