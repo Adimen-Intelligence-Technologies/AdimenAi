@@ -257,7 +257,7 @@ export async function setProjectImage(slug: string, url: string): Promise<void> 
 
 /** Confirms that `url` is a blob in our store (and under the project's folder) before using it. */
 export async function assertOwnBlob(url: string, slug: string): Promise<void> {
-  if (!isBlobUrl(url) || !new URL(url).pathname.startsWith(`/actualidad/${slug}/`)) {
+  if (!isBlobUrl(url) || !new URL(url).pathname.startsWith(`/proyectos/${slug}/`)) {
     throw new UserError("La imagen no viene del almacén de la web.");
   }
   await head(url, { token: blobToken() }); // throws if the blob isn't in the store this token belongs to
